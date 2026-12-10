@@ -4,7 +4,7 @@
   const REPO="grazia-babys-site";
   const BRANCH="main";
   const API="https://api.github.com";
-  const REMOTE_IMAGES="https://grazimirian.pythonanywhere.com/static/";
+  const REMOTE_IMAGES="https://raw.githubusercontent.com/grazimirian30-bit/grazia-babys-site/main/";
   let token=null, doc=null, sha=null, changed=false, products=[], uploads=new Map(), busy=false;
   const $=id=>document.getElementById(id);
   const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
