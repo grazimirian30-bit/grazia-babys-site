@@ -1,6 +1,6 @@
 // Grazia Babys: cache somente da vitrine. O painel precisa carregar sempre direto da rede.
 const CACHE="grazia-babys-v2";
-const CORE=["./","./index.html","./assets/style.css","./catalogo.json","./grazia-hero-menina.jpg","./grazia-hero-menino.jpg","./bebe_loira_flores.jpg","./bebe_morena_casaco_coracao.jpg","./bebe_morena_vestido-1.jpg","./menino_casaco_urso.jpg"];
+const CORE=["./","./index.html","./assets/style.css","./catalogo.json"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",event=>{
