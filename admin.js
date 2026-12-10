@@ -103,7 +103,7 @@
     $("fQty").value=p?.estoque??1;
     $("fDescription").value=p?.descricao||"";
     const currentPhoto=p?.imagem_principal||"";const photoSelect=$("fImage");if(currentPhoto&&!Array.from(photoSelect.options).some(option=>option.value===currentPhoto)){const extra=document.createElement("option");extra.value=currentPhoto;extra.textContent=currentPhoto;photoSelect.appendChild(extra)}photoSelect.value=currentPhoto;
-    $("fFile").value="";
+    $("fFile").value="";$("galleryInfo").textContent=(Array.isArray(p?.imagens)?p.imagens.length:0)+(p?.imagem_principal?1:0)+" imagem(ns) já cadastrada(s). As novas fotos serão acrescentadas à galeria.";
     $("fSold").checked=p?.esgotado===true;
     $("fHidden").checked=p?.oculto===true;
     $("fFeatured").checked=!!p?.destaque;
@@ -119,8 +119,8 @@
     const name=$("fName").value.trim();
     const price=$("fPrice").value===""?null:Number($("fPrice").value),promo=$("fPromo").value===""?null:Number($("fPromo").value);
     if(!name||(price!==null&&(!Number.isFinite(price)||price<0))||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return}
-    const file=$("fFile").files[0];
-    if(file&&(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("A foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return}
+    const files=Array.from($("fFile").files||[]);
+    if(files.some(file=>!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("Cada foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return}
     p.nome=name;p.preco=price;p.preco_promocional=promo;
     p.categoria=$("fCategory").value;
     p.tamanho=$("fSize").value.trim();
@@ -130,23 +130,29 @@
     if(selectedImage&&products.some(item=>String(item.id)!==String(p.id)&&item.imagem_principal===selectedImage)){
       showMessage("Esta foto já está associada a outra peça. Escolha uma imagem diferente para não repetir no catálogo.",true);return;
     }
-    p.imagem_principal=selectedImage;
+    p.imagem_principal=selectedImage||p.imagem_principal||"";
+    p.imagens=Array.isArray(p.imagens)?p.imagens.slice():[];
+    if(p.imagem_principal&&!p.imagens.includes(p.imagem_principal))p.imagens.unshift(p.imagem_principal);
     p.esgotado=$("fSold").checked;p.oculto=$("fHidden").checked;p.destaque=$("fFeatured").checked?1:0;
     p.estoque=Math.max(0,Math.floor(number($("fQty").value)));
     if(p.esgotado)p.estoque=0;
     if(!p.esgotado&&p.estoque===0)p.estoque=1;
     if(isNew){p.slug="peca-"+p.id;p.promocao=0;products.unshift(p)}
-    if(file)uploads.set(String(p.id),file);
+    if(files.length)uploads.set(String(p.id),files);
     markDirty();closeEditor();render();showMessage("Produto atualizado na tela. Use Publicar alterações para atualizar o site.");
   }
   async function uploadPhotos(){
-    for(const [id,file] of uploads.entries()){
+    for(const [id,files] of uploads.entries()){
       const p=getProduct(id);if(!p)continue;
-      const ext=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
-      const filename="imagens/produtos/"+p.id+"-"+Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
-      const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(",")[1]);reader.onerror=()=>reject(new Error("Não foi possível ler a foto."));reader.readAsDataURL(file)});
-      await request("PUT",contentPath(filename),{message:"foto: atualizar produto "+p.id+" Grazia Babys",content:data,branch:BRANCH});
-      p.imagem_principal=filename;
+      if(!Array.isArray(p.imagens))p.imagens=[];
+      for(const file of files){
+        const ext=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
+        const filename="imagens/produtos/"+p.id+"-"+Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
+        const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(",")[1]);reader.onerror=()=>reject(new Error("Não foi possível ler uma das fotos."));reader.readAsDataURL(file)});
+        await request("PUT",contentPath(filename),{message:"foto: galeria do produto "+p.id+" Grazia Babys",content:data,branch:BRANCH});
+        if(!p.imagens.includes(filename))p.imagens.push(filename);
+        if(!p.imagem_principal)p.imagem_principal=filename;
+      }
     }
   }
   async function save(){
