@@ -55,6 +55,652 @@
   ],
   "produtos": [
     {
+      "id": 30,
+      "nome": "Conjunto infantil Be Happy",
+      "slug": "colecao-30",
+      "descricao": "Camiseta clara estampada e short azul-marinho.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461208.jpg"
+    },
+    {
+      "id": 31,
+      "nome": "Conjunto infantil tubarão",
+      "slug": "colecao-31",
+      "descricao": "Camiseta verde-água estampada de tubarão e short.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461209.jpg"
+    },
+    {
+      "id": 32,
+      "nome": "Conjunto infantil skate",
+      "slug": "colecao-32",
+      "descricao": "Camiseta preta estampada e short verde.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461211.jpg"
+    },
+    {
+      "id": 33,
+      "nome": "Conjunto infantil submarino",
+      "slug": "colecao-33",
+      "descricao": "Camiseta azul-clara estampada e short laranja.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461212.jpg"
+    },
+    {
+      "id": 34,
+      "nome": "Conjunto Cozy Pixies dinossauro",
+      "slug": "colecao-34",
+      "descricao": "Conjunto infantil com estampa de dinossauro.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461213.jpg"
+    },
+    {
+      "id": 35,
+      "nome": "Conjunto infantil caranguejo",
+      "slug": "colecao-35",
+      "descricao": "Camiseta clara estampada e short terracota.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461214.jpg"
+    },
+    {
+      "id": 36,
+      "nome": "Conjunto infantil dinossauro azul",
+      "slug": "colecao-36",
+      "descricao": "Camiseta estampada de dinossauros e short.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461215.jpg"
+    },
+    {
+      "id": 37,
+      "nome": "Conjunto infantil esportivo Brooklyn 67",
+      "slug": "colecao-37",
+      "descricao": "Conjunto preto e branco com inspiração esportiva.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461216.jpg"
+    },
+    {
+      "id": 38,
+      "nome": "Conjunto infantil animais da selva",
+      "slug": "colecao-38",
+      "descricao": "Conjunto verde-azulado com estampa de animais.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461217.jpg"
+    },
+    {
+      "id": 39,
+      "nome": "Conjunto infantil panda",
+      "slug": "colecao-39",
+      "descricao": "Camiseta estampada de panda e short preto.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461220.jpg"
+    },
+    {
+      "id": 40,
+      "nome": "Conjunto infantil dinossauro verde",
+      "slug": "colecao-40",
+      "descricao": "Conjunto em tons suaves com estampa de dinossauro.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461221.jpg"
+    },
+    {
+      "id": 41,
+      "nome": "Jardineira jeans com aplique de cachorrinho",
+      "slug": "colecao-41",
+      "descricao": "Jardineira jeans curta com aplique frontal.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Macacões",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461222.jpg"
+    },
+    {
+      "id": 42,
+      "nome": "Conjunto infantil menina com estampa",
+      "slug": "colecao-42",
+      "descricao": "Camiseta estampada e short preto.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461223.jpg"
+    },
+    {
+      "id": 43,
+      "nome": "Conjunto infantil gatinho",
+      "slug": "colecao-43",
+      "descricao": "Camiseta azul-marinho estampada e short rosa.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461224.jpg"
+    },
+    {
+      "id": 44,
+      "nome": "Conjunto infantil Be You",
+      "slug": "colecao-44",
+      "descricao": "Camiseta azul-marinho e short cinza.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461225.jpg"
+    },
+    {
+      "id": 45,
+      "nome": "Conjunto infantil cowgirl",
+      "slug": "colecao-45",
+      "descricao": "Camiseta turquesa estampada e short preto.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461226.jpg"
+    },
+    {
+      "id": 46,
+      "nome": "Conjunto infantil arco-íris",
+      "slug": "colecao-46",
+      "descricao": "Camiseta amarelo-clara e short estampado.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461228.jpg"
+    },
+    {
+      "id": 47,
+      "nome": "Conjunto feminino xadrez rosa",
+      "slug": "colecao-47",
+      "descricao": "Blusa sem mangas e short xadrez rosa.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461231.jpg"
+    },
+    {
+      "id": 48,
+      "nome": "Conjunto feminino floral",
+      "slug": "colecao-48",
+      "descricao": "Blusa floral e short claro.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461232.jpg"
+    },
+    {
+      "id": 49,
+      "nome": "Camiseta infantil coelhinha",
+      "slug": "colecao-49",
+      "descricao": "Camiseta rosa-clara com estampa de coelhinha.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461233.jpg"
+    },
+    {
+      "id": 50,
+      "nome": "Camiseta artesanal coral com pompons",
+      "slug": "colecao-50",
+      "descricao": "Camiseta coral com pompons e aplique floral.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461234.jpg"
+    },
+    {
+      "id": 51,
+      "nome": "Camiseta lilás com renda e flores",
+      "slug": "colecao-51",
+      "descricao": "Camiseta lilás com gola rendada, mangas rendadas e aplicações florais.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461235.jpg"
+    },
+    {
+      "id": 52,
+      "nome": "Blusa clara com renda e laço",
+      "slug": "colecao-52",
+      "descricao": "Blusa clara com mangas rendadas e aplique de laço e flor.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461236.jpg"
+    },
+    {
+      "id": 53,
+      "nome": "Blusa rosa com renda e pérolas",
+      "slug": "colecao-53",
+      "descricao": "Blusa rosa com mangas rendadas e detalhes delicados no colo.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461237.jpg"
+    },
+    {
+      "id": 54,
+      "nome": "Blusa marfim com laços e pérolas",
+      "slug": "colecao-54",
+      "descricao": "Blusa marfim de manga curta com laços e detalhes de pérolas.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461238.jpg"
+    },
+    {
+      "id": 55,
+      "nome": "Camiseta rosa com coração de pompons",
+      "slug": "colecao-55",
+      "descricao": "Camiseta rosa com coração em pompons e laço.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461239.jpg"
+    },
+    {
+      "id": 56,
+      "nome": "Conjunto floral marfim",
+      "slug": "colecao-56",
+      "descricao": "Blusa floral sem mangas e short coordenado.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461240.jpg"
+    },
+    {
+      "id": 57,
+      "nome": "Camiseta lilás com aplicações florais",
+      "slug": "colecao-57",
+      "descricao": "Camiseta lilás com aplicações de flores.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461241.jpg"
+    },
+    {
+      "id": 58,
+      "nome": "Vestido rosa com mangas bufantes",
+      "slug": "colecao-58",
+      "descricao": "Vestido rosa com mangas brancas bufantes e gola.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461242.jpg"
+    },
+    {
+      "id": 59,
+      "nome": "Vestido branco de corações",
+      "slug": "colecao-59",
+      "descricao": "Vestido branco sem mangas com estampa de corações.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461243.jpg"
+    },
+    {
+      "id": 60,
+      "nome": "Vestido preto com laço branco",
+      "slug": "colecao-60",
+      "descricao": "Vestido preto com mangas brancas bufantes e laço frontal.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461244.jpg"
+    },
+    {
+      "id": 61,
+      "nome": "Look infantil de corações",
+      "slug": "colecao-61",
+      "descricao": "Blusa branca de manga longa estampada e legging preta.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "CONJUNTOS",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461245.jpg"
+    },
+    {
+      "id": 62,
+      "nome": "Vestido azul com margaridas",
+      "slug": "colecao-62",
+      "descricao": "Vestido azul-claro com camadas e bordados de margaridas.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461246.jpg"
+    },
+    {
+      "id": 63,
+      "nome": "Vestido jeans com acabamento branco",
+      "slug": "colecao-63",
+      "descricao": "Vestido jeans sem mangas com acabamento branco e botões.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461247.jpg"
+    },
+    {
+      "id": 64,
+      "nome": "Vestido preto com estampa de laços",
+      "slug": "colecao-64",
+      "descricao": "Vestido preto e creme com estampa de laços.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461248.jpg"
+    },
+    {
+      "id": 65,
+      "nome": "Vestido jardineira rosa com ursinho",
+      "slug": "colecao-65",
+      "descricao": "Vestido jardineira rosa com alças de ursinho e blusa floral.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461249.jpg"
+    },
+    {
+      "id": 66,
+      "nome": "Camiseta preta com borboleta e pérolas",
+      "slug": "colecao-66",
+      "descricao": "Camiseta preta com aplique de borboleta rosa e detalhes de pérolas.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461250.jpg"
+    },
+    {
+      "id": 67,
+      "nome": "Camiseta pink com pompons e flor",
+      "slug": "colecao-67",
+      "descricao": "Camiseta pink com acabamento de pompons e aplique floral.",
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "esgotado": false,
+      "oculto": false,
+      "imagem_principal": "1000461251.jpg"
+    },
+    {
       "id": 10,
       "nome": "Bodies Artesanais",
       "slug": "bodies-artesanais",
@@ -68,7 +714,8 @@
       "promocao": 0,
       "categoria": "Bodies Artesanais",
       "esgotado": true,
-      "imagem_principal": "1000461238.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461238.jpg"
     },
     {
       "id": 9,
@@ -82,7 +729,8 @@
       "estoque": 0,
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Macacões",
+      "oculto": true
     },
     {
       "id": 8,
@@ -97,7 +745,8 @@
       "destaque": 1,
       "promocao": 0,
       "categoria": "CASACOS",
-      "imagem_principal": "1000461239.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461239.jpg"
     },
     {
       "id": 6,
@@ -111,7 +760,8 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 3,
@@ -126,7 +776,8 @@
       "destaque": 1,
       "promocao": 0,
       "categoria": "CASACOS",
-      "imagem_principal": "1000461245.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461245.jpg"
     },
     {
       "id": 2,
@@ -140,7 +791,8 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 1,
@@ -154,7 +806,8 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 29,
@@ -168,7 +821,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 28,
@@ -182,7 +836,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas"
+      "categoria": "Camisetas",
+      "oculto": true
     },
     {
       "id": 27,
@@ -197,7 +852,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "CONJUNTOS",
-      "imagem_principal": "1000461211.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461211.jpg"
     },
     {
       "id": 26,
@@ -212,7 +868,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "CONJUNTOS",
-      "esgotado": true
+      "esgotado": true,
+      "oculto": true
     },
     {
       "id": 25,
@@ -227,7 +884,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "CONJUNTOS",
-      "imagem_principal": "1000461216.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461216.jpg"
     },
     {
       "id": 24,
@@ -242,7 +900,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "CONJUNTOS",
-      "esgotado": true
+      "esgotado": true,
+      "oculto": true
     },
     {
       "id": 23,
@@ -258,7 +917,8 @@
       "promocao": 0,
       "categoria": "Macacões",
       "esgotado": true,
-      "imagem_principal": "1000461209.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461209.jpg"
     },
     {
       "id": 22,
@@ -273,7 +933,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "Macacões",
-      "esgotado": true
+      "esgotado": true,
+      "oculto": true
     },
     {
       "id": 21,
@@ -289,7 +950,8 @@
       "promocao": 0,
       "categoria": "Macacões",
       "esgotado": true,
-      "imagem_principal": "1000461240.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461240.jpg"
     },
     {
       "id": 20,
@@ -304,7 +966,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "Bodies Artesanais",
-      "esgotado": true
+      "esgotado": true,
+      "oculto": true
     },
     {
       "id": 19,
@@ -320,8 +983,8 @@
       "promocao": 0,
       "categoria": "Outros",
       "esgotado": true,
-      "oculto": false,
-      "imagem_principal": "1000461247.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461247.jpg"
     },
     {
       "id": 18,
@@ -337,8 +1000,8 @@
       "promocao": 0,
       "categoria": "Outros",
       "esgotado": true,
-      "oculto": false,
-      "imagem_principal": "1000461248.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461248.jpg"
     },
     {
       "id": 17,
@@ -354,8 +1017,8 @@
       "promocao": 0,
       "categoria": "Outros",
       "esgotado": true,
-      "oculto": false,
-      "imagem_principal": "1000461246.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461246.jpg"
     },
     {
       "id": 16,
@@ -369,7 +1032,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 15,
@@ -383,7 +1047,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 14,
@@ -397,7 +1062,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 13,
@@ -411,7 +1077,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 12,
@@ -426,7 +1093,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "Bodies Artesanais",
-      "imagem_principal": "1000461234.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461234.jpg"
     },
     {
       "id": 11,
@@ -441,7 +1109,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "Bodies Artesanais",
-      "imagem_principal": "1000461236.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461236.jpg"
     },
     {
       "id": 7,
@@ -455,7 +1124,8 @@
       "estoque": 1,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Macacões",
+      "oculto": true
     },
     {
       "id": 5,
@@ -470,7 +1140,8 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "CONJUNTOS",
-      "imagem_principal": "1000461213.jpg"
+      "oculto": true,
+      "imagem_anterior": "1000461213.jpg"
     },
     {
       "id": 4,
@@ -484,7 +1155,8 @@
       "estoque": 1,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     }
   ]
 }
