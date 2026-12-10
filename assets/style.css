@@ -379,3 +379,25 @@ img{height:auto}
 .logo-viewer-close{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));z-index:2;width:48px;height:48px;border:0;border-radius:50%;background:#fff8f4;color:#765044;font-size:2rem;line-height:1;cursor:pointer}
 body.logo-viewer-open{overflow:hidden}
 @media(max-width:600px){.logo-viewer{padding:12px}.logo-viewer img{width:96vw;height:88vh;border-radius:5px}.logo-viewer-close{top:max(10px,env(safe-area-inset-top));right:12px;width:44px;height:44px}}
+
+
+/* Fundo integrado à logo original em feltro pastel */
+:root{--brand-cream:#fbf3eb;--brand-blush:#f2e2df;--brand-pink:#e8c4c5;--brand-brown:#765044}
+body{background:#fbf5ef;color:#624b42}
+.top-strip{background:#806052;color:#fff8f1}
+.site-header{background:rgba(251,245,239,.97);border-bottom:1px solid #eadbd2;box-shadow:0 4px 18px rgba(118,80,68,.045)}
+.hero-no-image{background:radial-gradient(ellipse at 50% 35%,rgba(255,250,244,.96) 0%,rgba(248,237,229,.92) 48%,rgba(239,218,218,.96) 100%)}
+.hero-no-image:before,.hero-no-image:after{border-color:rgba(151,105,83,.13)}
+.fashion-message{background:#fbf5ef}
+.category-showcase{background:linear-gradient(180deg,#f8eee8 0%,#fbf6f0 100%)}
+.new-arrivals,.catalog-sections{background:#fbf7f2}
+.category-card-no-image{background:linear-gradient(145deg,#f7e9e4,#edd8d7)}
+.product-card{background:#fffaf5;border-color:#eee0d6}
+.product-card .product-image,.product-card .product-image img{background:#f8eee7}
+.product-card .product-image img{border-radius:0}
+.about.store-glass-section{background:linear-gradient(135deg,#f7e9e4 0%,#fbf4ed 55%,#f0dddd 100%)}
+.contact-visual{background:linear-gradient(145deg,#f7e9e4,#eee0d8)!important;box-shadow:inset 0 0 0 1px rgba(118,80,68,.08)}
+.site-footer{background:#745347;color:#fff8f1}
+.logo-viewer{background:rgba(77,52,44,.94)}
+.logo-viewer img{background:#fbf3eb}
+@media(max-width:760px){.hero-no-image{background:linear-gradient(155deg,#fbf4ec 0%,#f3e3df 100%)}.category-showcase{background:linear-gradient(180deg,#f7eae5,#fbf5ef)}}
