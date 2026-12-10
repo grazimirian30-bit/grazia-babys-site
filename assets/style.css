@@ -368,3 +368,14 @@ img{height:auto}
 .contact-visual{display:grid;place-items:center;padding:18px;background:linear-gradient(145deg,#fff8f4,#f3e1e1)!important}
 .contact-visual img{display:block;width:min(100%,360px);height:100%;max-height:100%;object-fit:contain;border-radius:14px}
 @media(max-width:760px){.brand-logo img{width:62px;height:58px}.hero-no-image .hero-brand-logo{width:min(260px,72vw);max-height:260px;margin-bottom:14px}.contact-visual{height:235px;padding:10px}}
+
+
+/* Ampliação da logo em tela cheia ao tocar/clicar */
+.zoomable-logo{cursor:zoom-in}
+.zoomable-logo:focus-visible{outline:3px solid #d99aaa;outline-offset:4px}
+.logo-viewer{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(39,25,22,.94);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.logo-viewer.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.logo-viewer img{display:block;width: min(94vw,1100px);height:min(92vh,1100px);object-fit:contain;border-radius:8px;background:#fff8f4;box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.logo-viewer-close{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right));z-index:2;width:48px;height:48px;border:0;border-radius:50%;background:#fff8f4;color:#765044;font-size:2rem;line-height:1;cursor:pointer}
+body.logo-viewer-open{overflow:hidden}
+@media(max-width:600px){.logo-viewer{padding:12px}.logo-viewer img{width:96vw;height:88vh;border-radius:5px}.logo-viewer-close{top:max(10px,env(safe-area-inset-top));right:12px;width:44px;height:44px}}
