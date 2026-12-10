@@ -70,7 +70,7 @@
         +'<div class="thumb">'+(photo(p.imagem_principal)?'<img src="'+esc(photo(p.imagem_principal))+'" alt="" loading="lazy">':'🧸')+'</div>'
         +'<div class="product-info"><h3>'+esc(p.nome||"Peça sem nome")+'</h3>'
         +'<p>'+esc(p.categoria||"Sem categoria")+' · '+esc(p.tamanho||"Tam. a confirmar")+'</p>'
-        +'<div class="price">'+reais(p.preco_promocional>0?p.preco_promocional:p.preco)+'</div>'
+        +'<div class="price">'+(p.preco_promocional>0||p.preco!==null&&p.preco!==undefined?reais(p.preco_promocional>0?p.preco_promocional:p.preco):'Preço a definir')+'</div>'
         +'<div class="pills"><span class="pill '+(sold?'bad':'ok')+'">'+(sold?'Esgotado':'Disponível')+'</span>'
         +(hidden?'<span class="pill gray">Oculto</span>':'')
         +(p.destaque?'<span class="pill">Destaque</span>':'')
@@ -118,7 +118,7 @@
     if(!p)return;
     const name=$("fName").value.trim();
     const price=Number($("fPrice").value),promo=$("fPromo").value===""?null:Number($("fPromo").value);
-    if(!name||!Number.isFinite(price)||price<0||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return}
+    if(!name||(price!==null&&(!Number.isFinite(price)||price<0))||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return}
     const file=$("fFile").files[0];
     if(file&&(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("A foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return}
     p.nome=name;p.preco=price;p.preco_promocional=promo;
