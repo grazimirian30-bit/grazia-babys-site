@@ -149,3 +149,116 @@ body{background:var(--store-bg,#FFF8F4)}.brand-text{font-family:Georgia,serif;fo
 
 /* Fotos dos produtos Grazia Babys */
 .product-card .product-image{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#fff8f4;border:0;padding:0;cursor:default}.product-card .product-image img{width:100%;height:100%;object-fit:contain;object-position:center;background:#fff8f4;transition:transform .35s}.product-card:hover .product-image img{transform:scale(1.025)}.product-card .product-placeholder{width:100%;height:100%;min-height:240px;display:grid;place-items:center;background:linear-gradient(135deg,#fff8f4,#f2e2e6);color:#6B4636;font:800 1.4rem Georgia,serif}.category-card-no-image{background:#e9d9d2}.category-card-no-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.category-card-no-image .category-copy{z-index:2}.category-card-no-image .category-shade{z-index:1}@media(max-width:760px){.products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-card .product-image{aspect-ratio:4/5}.product-body{padding:13px}.product-card .product-body h3{font-size:.95rem}}@media(max-width:480px){.products-grid{grid-template-columns:1fr}.product-card .product-image{aspect-ratio:4/4.5}}
+
+
+/* Redesign boutique Grazia Babys — dezembro/2026 */
+:root{
+  --store-primary:#765044;
+  --store-accent:#d99aaa;
+  --store-bg:#fff9f6;
+}
+body{color:#594941;background:#fffaf8;font-family:"Nunito Sans",Inter,ui-sans-serif,system-ui,sans-serif}
+.top-strip{background:#765044;color:#fff8f5;letter-spacing:.045em;font-size:.76rem}
+.site-header{background:rgba(255,250,247,.94);box-shadow:0 5px 24px rgba(94,62,52,.055);border-bottom:1px solid #f0e4df}
+.header-row{height:88px}
+.brand-text{font-size:1.95rem;letter-spacing:-.045em;color:#765044}
+.brand-text span{color:#d28da0}
+.main-menu{gap:30px;color:#70584e}
+.main-menu a{font-size:.91rem;transition:color .2s}
+.main-menu a:hover{color:#c77f94}
+.main-menu a:after{height:2px;border-radius:5px;background:#d99aaa}
+.menu-button{color:#765044}
+.hero-carousel{background:#fbefed}
+.hero-no-image{min-height:430px;height:min(560px,68vh);background:radial-gradient(circle at 82% 22%,#f4dce2 0,transparent 34%),linear-gradient(120deg,#fff8f4 0%,#f7e8e7 58%,#f0d9dd 100%)}
+.hero-no-image:before,.hero-no-image:after{content:"";position:absolute;border:1px solid rgba(190,128,145,.18);border-radius:50%;pointer-events:none}
+.hero-no-image:before{width:390px;height:390px;right:8%;top:-155px}
+.hero-no-image:after{width:250px;height:250px;right:18%;bottom:-160px}
+.hero-no-image .hero-carousel-content{align-self:center;margin:0 auto;text-align:center;padding:60px 24px}
+.hero-no-image .hero-logo{width:auto;margin:0 auto 12px;font-size:clamp(2.8rem,6vw,5rem);letter-spacing:-.055em;text-shadow:none}
+.hero-no-image .hero-message{font-family:Georgia,serif;font-size:clamp(1.15rem,2.3vw,1.55rem);font-weight:400;color:#795b50;background:transparent;padding:0;margin:0 auto 26px;max-width:520px}
+.btn{border-radius:999px;min-height:50px;padding:0 28px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.primary{background:#765044;box-shadow:0 9px 22px rgba(118,80,68,.17)}
+.btn.primary:hover{background:#5e3d34;transform:translateY(-2px);box-shadow:0 12px 26px rgba(118,80,68,.22)}
+.fashion-message{padding:48px 0 42px;background:#fff}
+.fashion-message p{color:#765044;letter-spacing:-.025em}
+.fashion-message span{color:#9a7b70;font-size:.98rem}
+.category-showcase{padding:64px 0 68px;background:linear-gradient(180deg,#fff9f6,#fff)}
+.section-title span,.catalog-category-title span,.new-arrivals span{color:#c17e91}
+.section-title h2{color:#68483e;letter-spacing:-.035em}
+.section-title p{color:#907d74}
+.visual-categories{gap:20px}
+.category-card{min-height:300px;border-radius:22px;background:#f4e6e4;box-shadow:0 12px 30px rgba(105,70,59,.09);transition:transform .25s,box-shadow .25s}
+.category-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(105,70,59,.14)}
+.category-card-no-image{background:linear-gradient(145deg,#f8e9e8,#eed9dd)}
+.category-card-no-image:before{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(118,80,68,.12);border-radius:50%;right:-45px;top:-55px}
+.category-card-no-image .category-copy{padding:26px;z-index:2}
+.category-card-no-image .category-copy b{font-size:1.8rem;color:#765044}
+.category-card-no-image .category-copy small{font-size:.8rem;color:#a16f79;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.new-arrivals{padding:35px 0 16px;background:#fff}
+.new-arrivals p{color:#8a746a}
+.catalog-sections{padding:14px 0 76px;background:#fff}
+.catalog-category{padding:58px 0;border-color:#f0e5e0}
+.catalog-category-title h2{color:#68483e;letter-spacing:-.035em}
+.products-grid{gap:22px}
+.product-card{border:1px solid #f0e4df;border-radius:20px;background:#fff;box-shadow:0 8px 26px rgba(105,70,59,.055);transition:transform .22s,box-shadow .22s,border-color .22s}
+.product-card:hover{transform:translateY(-4px);border-color:#e7cbd1;box-shadow:0 16px 34px rgba(105,70,59,.11)}
+.product-card .product-image{background:#fff9f7}
+.product-card .product-image img{background:#fff9f7}
+.product-body{padding:20px}
+.product-category{color:#bd8290;font-size:.68rem;letter-spacing:.13em}
+.product-body h3{color:#62483e;font-family:Georgia,serif;font-size:1.22rem;line-height:1.3}
+.product-body p{color:#8a7770;font-size:.9rem}
+.chips span{background:#fff2f3;color:#86635e;border:1px solid #f3e1e3}
+.product-footer{border-color:#f2e8e4;align-items:center}
+.product-footer small{color:#a18d85}
+.product-footer strong{color:#765044;font-size:1.35rem}
+.product-footer a.wa-product{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 17px;border-radius:999px;background:#765044;color:#fff;font-size:.84rem;transition:background .2s,transform .2s}
+.product-footer a.wa-product:hover{background:#5e3d34;transform:translateY(-1px)}
+.product-footer a.wa-product.is-disabled{background:#eee5e1!important;color:#806d64!important}
+.about.store-glass-section{padding:78px 0;background:#fff8f5}
+.contact-visual{height:390px;border-radius:28px;background:radial-gradient(circle at 80% 18%,rgba(255,255,255,.23),transparent 32%),linear-gradient(145deg,#765044,#c58a99);box-shadow:0 18px 40px rgba(118,80,68,.17);letter-spacing:-.05em}
+.about h2{color:#68483e;letter-spacing:-.03em}
+.about p{color:#806e65}
+.delivery-note,.payment-note{background:#fff;border-color:#d99aaa;box-shadow:0 7px 22px rgba(105,70,59,.045)}
+.delivery-note b,.payment-note b,.availability-note{color:#765044}
+.payment-note span{background:#fff8f7;border-color:#f0dfe1;color:#765044}
+.contact-card{background:#765044;color:#fff;border-radius:999px;box-shadow:0 8px 20px rgba(118,80,68,.14)}
+.site-footer{background:#65463c;color:#fff8f5;padding:52px 0}
+.footer-brand{color:#fff;font-size:1.9rem}
+.site-footer a{color:#f7e5e7}
+.whatsapp-floating{box-shadow:0 10px 28px rgba(31,130,76,.25);transition:transform .2s}
+.whatsapp-floating:hover{transform:translateY(-3px) scale(1.04)}
+@media(max-width:920px){
+ .header-row{height:76px}
+ .main-menu{top:76px;background:#fffaf8;border:1px solid #f0e4df}
+ .visual-categories{gap:14px}
+}
+@media(max-width:620px){
+ .top-strip{padding:8px 10px;font-size:.64rem}
+ .brand-text{font-size:1.65rem}
+ .hero-no-image{height:auto;min-height:350px}
+ .hero-no-image .hero-carousel-content{padding:68px 20px}
+ .hero-no-image .hero-logo{font-size:3rem}
+ .hero-no-image .hero-message{font-size:1.12rem}
+ .fashion-message{padding:32px 18px}
+ .fashion-message p{font-size:1.75rem;line-height:1.15}
+ .category-showcase{padding:48px 0}
+ .visual-categories{grid-template-columns:1fr 1fr;gap:11px}
+ .category-card{min-height:210px;border-radius:17px}
+ .category-card-no-image .category-copy{padding:16px}
+ .category-card-no-image .category-copy b{font-size:1.35rem}
+ .catalog-category{padding:38px 0}
+ .products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .product-card{border-radius:15px}
+ .product-body{padding:12px}
+ .product-body h3{font-size:.96rem}
+ .product-body p{font-size:.8rem}
+ .product-footer{align-items:flex-start;flex-direction:column;gap:9px}
+ .product-footer a.wa-product{width:100%;min-height:38px}
+ .product-footer strong{font-size:1.08rem}
+ .contact-visual{height:245px;border-radius:20px;font-size:2.8rem}
+ .about.store-glass-section{padding:54px 0}
+ .site-footer{padding:42px 0}
+}
+@media(max-width:370px){.products-grid{grid-template-columns:1fr}.product-footer{flex-direction:row;align-items:center}.product-footer a.wa-product{width:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
