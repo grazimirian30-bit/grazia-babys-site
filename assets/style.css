@@ -359,3 +359,12 @@ img{height:auto}
 
 /* Reversão da aplicação da logo recriada; manter tipografia da marca até receber arquivo original limpo */
 .brand-logo{display:none!important}.hero-no-image .hero-brand-logo{display:none!important}.contact-visual img{display:none!important}
+
+
+/* Exibição da logo original do repositório: sem redesenho */
+.brand-logo{display:flex;align-items:center;flex:0 0 auto}
+.brand-logo img{display:block;width:78px;height:72px;max-height:72px;object-fit:contain;border-radius:12px}
+.hero-no-image .hero-brand-logo{display:block;width:min(330px,72vw);max-height:330px;height:auto;object-fit:contain;margin:0 auto 16px;border-radius:16px;box-shadow:0 12px 30px rgba(118,80,68,.08)}
+.contact-visual{display:grid;place-items:center;padding:18px;background:linear-gradient(145deg,#fff8f4,#f3e1e1)!important}
+.contact-visual img{display:block;width:min(100%,360px);height:100%;max-height:100%;object-fit:contain;border-radius:14px}
+@media(max-width:760px){.brand-logo img{width:62px;height:58px}.hero-no-image .hero-brand-logo{width:min(260px,72vw);max-height:260px;margin-bottom:14px}.contact-visual{height:235px;padding:10px}}
