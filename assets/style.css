@@ -401,3 +401,29 @@ body{background:#fbf5ef;color:#624b42}
 .logo-viewer{background:rgba(77,52,44,.94)}
 .logo-viewer img{background:#fbf3eb}
 @media(max-width:760px){.hero-no-image{background:linear-gradient(155deg,#fbf4ec 0%,#f3e3df 100%)}.category-showcase{background:linear-gradient(180deg,#f7eae5,#fbf5ef)}}
+
+/* Harmonização final: uma única família de tons em todas as seções */
+:root{--brand-cream:#fbf5ee;--brand-ivory:#fffaf5;--brand-blush:#f2e3e1;--brand-rose:#e8c9cb;--brand-brown:#765044;--brand-text:#624b42}
+html,body{background:var(--brand-cream)!important;color:var(--brand-text)}
+.top-strip{background:#765044!important;color:#fff8f2!important}
+.site-header,.main-menu{background:#fbf5ee!important;border-color:#eadbd2!important}
+.hero-no-image{background:linear-gradient(135deg,#fbf5ee 0%,#f4e6e2 58%,#eedbdc 100%)!important}
+.fashion-message,.new-arrivals,.catalog-sections{background:#fbf5ee!important}
+.category-showcase{background:linear-gradient(180deg,#f5e9e5 0%,#fbf5ee 100%)!important}
+.category-card,.category-card-no-image{background:linear-gradient(145deg,#f3e4e1,#ead6d5)!important}
+.product-card{background:#fffaf5!important;border-color:#eadbd2!important}
+.product-card .product-image,.product-card .product-image img{background:#f6ece5!important}
+.about.store-glass-section{background:linear-gradient(135deg,#f3e4e1 0%,#fbf5ee 52%,#efdddd 100%)!important}
+.contact-visual{background:linear-gradient(145deg,#f6eae4,#efdddd)!important}
+.site-footer{background:#765044!important;color:#fff8f2!important}
+.product-image img,.category-card img,.zoomable-logo{cursor:zoom-in!important}
+.logo-viewer{z-index:100000!important;display:flex!important;opacity:0;visibility:hidden;pointer-events:none}
+.logo-viewer.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.logo-viewer img{max-width:96vw;max-height:92vh;object-fit:contain;background:#fbf5ee}
+@media(max-width:760px){
+ .top-strip,.site-header,.main-menu{background:#fbf5ee!important}
+ .hero-no-image{background:linear-gradient(155deg,#fbf5ee,#f0dfdf)!important}
+ .fashion-message,.new-arrivals,.catalog-sections{background:#fbf5ee!important}
+ .category-showcase{background:linear-gradient(180deg,#f5e9e5,#fbf5ee)!important}
+ .about.store-glass-section{background:linear-gradient(160deg,#f3e4e1,#fbf5ee)!important}
+}
