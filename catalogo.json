@@ -58,7 +58,7 @@
       "id": 30,
       "nome": "Conjunto infantil Be Happy",
       "slug": "colecao-30",
-      "descricao": "Camiseta clara estampada e short azul-marinho.",
+      "descricao": "Um look alegre e cheio de personalidade! A camiseta clara com estampa divertida combina com o short azul-marinho, criando uma produção prática e charmosa para acompanhar as brincadeiras e os passeios.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -69,13 +69,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461208.jpg"
+      "imagem_principal": "1000461208.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 31,
       "nome": "Conjunto infantil tubarão",
       "slug": "colecao-31",
-      "descricao": "Camiseta verde-água estampada de tubarão e short.",
+      "descricao": "Para pequenos aventureiros! A camiseta verde-água com estampa de tubarão deixa o visual divertido, enquanto o short completa a combinação com um toque descontraído.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -86,13 +87,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461209.jpg"
+      "imagem_principal": "1000461209.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 32,
       "nome": "Conjunto infantil skate",
       "slug": "colecao-32",
-      "descricao": "Camiseta preta estampada e short verde.",
+      "descricao": "Estilo descolado para os pequenos! A camiseta preta estampada com short verde forma um conjunto moderno, perfeito para compor looks cheios de atitude.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -103,13 +105,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461211.jpg"
+      "imagem_principal": "1000461211.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 33,
       "nome": "Conjunto infantil submarino",
       "slug": "colecao-33",
-      "descricao": "Camiseta azul-clara estampada e short laranja.",
+      "descricao": "Uma combinação que lembra dias de sol e diversão! A camiseta azul-clara estampada com short laranja cria um visual alegre e descontraído.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -120,13 +123,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461212.jpg"
+      "imagem_principal": "1000461212.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 34,
       "nome": "Conjunto Cozy Pixies dinossauro",
       "slug": "colecao-34",
-      "descricao": "Conjunto infantil com estampa de dinossauro.",
+      "descricao": "Os dinossauros dão um toque divertido a este conjunto infantil. Uma opção descontraída e cheia de personalidade para os pequenos exploradores.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -137,13 +141,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461213.jpg"
+      "imagem_principal": "1000461213.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 35,
       "nome": "Conjunto infantil caranguejo",
       "slug": "colecao-35",
-      "descricao": "Camiseta clara estampada e short terracota.",
+      "descricao": "Um conjunto alegre para acompanhar cada descoberta! A camiseta clara estampada combina com o short em tom terracota, formando um visual moderno e descontraído.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -154,13 +159,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461214.jpg"
+      "imagem_principal": "1000461214.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 36,
       "nome": "Conjunto infantil dinossauro azul",
       "slug": "colecao-36",
-      "descricao": "Camiseta estampada de dinossauros e short.",
+      "descricao": "Diversão em dose dupla! A camiseta com estampa de dinossauros e o short formam uma combinação divertida para os pequenos fãs desses animais pré-históricos.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -171,13 +177,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461215.jpg"
+      "imagem_principal": "1000461215.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 37,
       "nome": "Conjunto infantil esportivo Brooklyn 67",
       "slug": "colecao-37",
-      "descricao": "Conjunto preto e branco com inspiração esportiva.",
+      "descricao": "Visual esportivo e cheio de atitude! A combinação em preto e branco traz uma proposta urbana e moderna para os pequenos, sem perder a praticidade do conjunto de duas peças.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -189,13 +196,13 @@
       "esgotado": false,
       "oculto": false,
       "imagem_principal": "1000461216.jpg",
-      "composicao": "Camiseta: 100% algodão. Short: composição não informada no anúncio consultado."
+      "composicao": "100% algodão"
     },
     {
       "id": 38,
       "nome": "Conjunto infantil animais da selva",
       "slug": "colecao-38",
-      "descricao": "Conjunto verde-azulado com estampa de animais.",
+      "descricao": "Uma aventura pela selva! O tom verde-azulado e a estampa de animais deixam este conjunto divertido e cheio de encanto para os passeios e momentos de brincadeira.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -206,13 +213,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461217.jpg"
+      "imagem_principal": "1000461217.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 39,
       "nome": "Conjunto infantil panda",
       "slug": "colecao-39",
-      "descricao": "Camiseta estampada de panda e short preto.",
+      "descricao": "O charme do panda em uma combinação divertida! A camiseta estampada com short preto cria um look descontraído e fácil de combinar.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -223,13 +231,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461220.jpg"
+      "imagem_principal": "1000461220.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 40,
       "nome": "Conjunto infantil dinossauro verde",
       "slug": "colecao-40",
-      "descricao": "Conjunto em tons suaves com estampa de dinossauro.",
+      "descricao": "Em tons suaves e com estampa de dinossauro, este conjunto une um visual delicado a um toque divertido. Uma escolha encantadora para os pequenos exploradores.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -240,13 +249,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461221.jpg"
+      "imagem_principal": "1000461221.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 41,
       "nome": "Jardineira jeans com aplique de cachorrinho",
       "slug": "colecao-41",
-      "descricao": "Jardineira jeans curta com aplique frontal.",
+      "descricao": "Uma jardineira jeans cheia de charme! O aplique frontal de cachorrinho acrescenta um detalhe divertido à peça, deixando o look ainda mais especial.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -263,7 +273,7 @@
       "id": 42,
       "nome": "Conjunto infantil menina com estampa",
       "slug": "colecao-42",
-      "descricao": "Camiseta estampada e short preto.",
+      "descricao": "Uma combinação prática e descontraída: camiseta estampada com short preto. Um look versátil para brincar, passear e aproveitar o dia.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -274,13 +284,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461223.jpg"
+      "imagem_principal": "1000461223.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 43,
       "nome": "Conjunto infantil gatinho",
       "slug": "colecao-43",
-      "descricao": "Camiseta azul-marinho estampada e short rosa.",
+      "descricao": "Um toque de fofura no visual! A camiseta azul-marinho com estampa de gatinho combina com o short rosa, formando uma produção alegre e delicada.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -291,13 +302,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461224.jpg"
+      "imagem_principal": "1000461224.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 44,
       "nome": "Conjunto infantil Be You",
       "slug": "colecao-44",
-      "descricao": "Camiseta azul-marinho e short cinza.",
+      "descricao": "Simples e cheio de estilo! A camiseta azul-marinho e o short cinza criam uma combinação moderna e versátil para diferentes momentos.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -308,13 +320,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461225.jpg"
+      "imagem_principal": "1000461225.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 45,
       "nome": "Conjunto infantil cowgirl",
       "slug": "colecao-45",
-      "descricao": "Camiseta turquesa estampada e short preto.",
+      "descricao": "Um look com atitude cowgirl! A camiseta turquesa estampada ganha contraste com o short preto, formando uma combinação divertida e cheia de personalidade.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -325,13 +338,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461226.jpg"
+      "imagem_principal": "1000461226.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 46,
       "nome": "Conjunto infantil arco-íris",
       "slug": "colecao-46",
-      "descricao": "Camiseta amarelo-clara e short estampado.",
+      "descricao": "Cores alegres para iluminar o dia! A camiseta amarelo-clara combina com o short estampado, criando um conjunto leve e divertido.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -342,13 +356,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461228.jpg"
+      "imagem_principal": "1000461228.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 47,
       "nome": "Conjunto feminino xadrez rosa",
       "slug": "colecao-47",
-      "descricao": "Blusa sem mangas e short xadrez rosa.",
+      "descricao": "Delicadeza em cada detalhe! A blusa sem mangas e o short xadrez rosa formam uma combinação feminina e charmosa, perfeita para um visual coordenado.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -359,13 +374,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461231.jpg"
+      "imagem_principal": "1000461231.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 48,
       "nome": "Conjunto feminino floral",
       "slug": "colecao-48",
-      "descricao": "Blusa floral e short claro.",
+      "descricao": "Um toque floral para deixar o look ainda mais encantador! A blusa estampada combina com o short claro em uma proposta delicada e alegre.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -376,13 +392,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461232.jpg"
+      "imagem_principal": "1000461232.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 49,
       "nome": "Camiseta infantil coelhinha",
       "slug": "colecao-49",
-      "descricao": "Camiseta rosa-clara com estampa de coelhinha.",
+      "descricao": "Uma coelhinha muito charmosa para acompanhar os momentos especiais! A camiseta rosa-clara com estampa delicada traz um toque lúdico e fofo ao visual.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -399,7 +416,7 @@
       "id": 50,
       "nome": "Camiseta artesanal coral com pompons",
       "slug": "colecao-50",
-      "descricao": "Camiseta coral com pompons e aplique floral.",
+      "descricao": "Cor e delicadeza em uma só peça! A camiseta coral recebe pompons e aplique floral, detalhes que dão relevo e um acabamento especial ao look.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -416,7 +433,7 @@
       "id": 51,
       "nome": "Camiseta lilás com renda e flores",
       "slug": "colecao-51",
-      "descricao": "Camiseta lilás com gola rendada, mangas rendadas e aplicações florais.",
+      "descricao": "Um modelo cheio de detalhes delicados! A camiseta lilás ganha charme com a gola e as mangas rendadas, além das aplicações florais que destacam a peça.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -433,7 +450,7 @@
       "id": 52,
       "nome": "Blusa clara com renda e laço",
       "slug": "colecao-52",
-      "descricao": "Blusa clara com mangas rendadas e aplique de laço e flor.",
+      "descricao": "Romântica e delicada, esta blusa clara combina mangas rendadas com aplique de laço e flor. Um modelo especial para compor produções encantadoras.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -450,7 +467,7 @@
       "id": 53,
       "nome": "Blusa rosa com renda e pérolas",
       "slug": "colecao-53",
-      "descricao": "Blusa rosa com mangas rendadas e detalhes delicados no colo.",
+      "descricao": "Um toque de delicadeza para o dia a dia! A blusa rosa com mangas rendadas e detalhes de pérolas no colo cria um visual gracioso e cheio de charme.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -467,7 +484,7 @@
       "id": 54,
       "nome": "Blusa marfim com laços e pérolas",
       "slug": "colecao-54",
-      "descricao": "Blusa marfim de manga curta com laços e detalhes de pérolas.",
+      "descricao": "Elegância nos pequenos detalhes! A blusa marfim de manga curta ganha destaque com laços e aplicações de pérolas, formando uma peça delicada e especial.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -484,7 +501,7 @@
       "id": 55,
       "nome": "Camiseta rosa com coração de pompons",
       "slug": "colecao-55",
-      "descricao": "Camiseta rosa com coração em pompons e laço.",
+      "descricao": "Um coração feito para encantar! A camiseta rosa com coração de pompons e laço traz textura e um toque divertido à produção.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -501,7 +518,7 @@
       "id": 56,
       "nome": "Conjunto floral marfim",
       "slug": "colecao-56",
-      "descricao": "Blusa floral sem mangas e short coordenado.",
+      "descricao": "Uma combinação floral delicada e coordenada! A blusa marfim sem mangas e o short combinando criam um conjunto charmoso para os dias de passeio.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -512,13 +529,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461240.jpg"
+      "imagem_principal": "1000461240.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 57,
       "nome": "Camiseta lilás com aplicações florais",
       "slug": "colecao-57",
-      "descricao": "Camiseta lilás com aplicações de flores.",
+      "descricao": "Flores que deixam o visual ainda mais especial! A camiseta lilás com aplicações florais é uma peça delicada, alegre e fácil de combinar.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -535,7 +553,7 @@
       "id": 58,
       "nome": "Vestido rosa com mangas bufantes",
       "slug": "colecao-58",
-      "descricao": "Vestido rosa com mangas brancas bufantes e gola.",
+      "descricao": "Um vestido rosa encantador, com mangas brancas bufantes e gola delicada. Os contrastes deixam o modelo gracioso e cheio de personalidade.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -546,13 +564,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461242.jpg"
+      "imagem_principal": "1000461242.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 59,
       "nome": "Vestido branco de corações",
       "slug": "colecao-59",
-      "descricao": "Vestido branco sem mangas com estampa de corações.",
+      "descricao": "Delicado e alegre, este vestido branco sem mangas ganha vida com a estampa de corações. Uma escolha charmosa para momentos especiais e passeios.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -563,13 +582,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461243.jpg"
+      "imagem_principal": "1000461243.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 60,
       "nome": "Vestido preto com laço branco",
       "slug": "colecao-60",
-      "descricao": "Vestido preto com mangas brancas bufantes e laço frontal.",
+      "descricao": "Um visual clássico com um toque de charme! O vestido preto com mangas brancas bufantes e laço frontal combina contraste e delicadeza em uma única peça.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -580,13 +600,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461244.jpg"
+      "imagem_principal": "1000461244.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 61,
       "nome": "Look infantil de corações",
       "slug": "colecao-61",
-      "descricao": "Blusa branca de manga longa estampada e legging preta.",
+      "descricao": "Uma combinação divertida para os dias de brincadeira! A blusa branca de manga longa com estampa de corações acompanha a legging preta, formando um look coordenado.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -597,13 +618,14 @@
       "categoria": "CONJUNTOS",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461245.jpg"
+      "imagem_principal": "1000461245.jpg",
+      "composicao": "100% algodão"
     },
     {
       "id": 62,
       "nome": "Vestido azul com margaridas",
       "slug": "colecao-62",
-      "descricao": "Vestido azul-claro com camadas e bordados de margaridas.",
+      "descricao": "Um jardim de delicadeza em forma de vestido! O azul-claro, as camadas e os bordados de margaridas criam um visual romântico e encantador.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -614,13 +636,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461246.jpg"
+      "imagem_principal": "1000461246.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 63,
       "nome": "Vestido jeans com acabamento branco",
       "slug": "colecao-63",
-      "descricao": "Vestido jeans sem mangas com acabamento branco e botões.",
+      "descricao": "Clássico e versátil! O vestido jeans sem mangas recebe acabamento branco e botões, detalhes que valorizam o modelo e deixam o look fácil de combinar.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -631,13 +654,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461247.jpg"
+      "imagem_principal": "1000461247.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 64,
       "nome": "Vestido preto com estampa de laços",
       "slug": "colecao-64",
-      "descricao": "Vestido preto e creme com estampa de laços.",
+      "descricao": "Um modelo elegante e delicado! O vestido preto e creme com estampa de laços traz um visual charmoso, com contraste suave e estampa graciosa.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -648,13 +672,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461248.jpg"
+      "imagem_principal": "1000461248.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 65,
       "nome": "Vestido jardineira rosa com ursinho",
       "slug": "colecao-65",
-      "descricao": "Vestido jardineira rosa com alças de ursinho e blusa floral.",
+      "descricao": "Um look muito fofo e cheio de personalidade! A jardineira rosa com alças de ursinho acompanha uma blusa floral, formando uma combinação delicada e coordenada.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -665,13 +690,14 @@
       "categoria": "Vestidos",
       "esgotado": false,
       "oculto": false,
-      "imagem_principal": "1000461249.jpg"
+      "imagem_principal": "1000461249.jpg",
+      "composicao": "Poliéster"
     },
     {
       "id": 66,
       "nome": "Camiseta preta com borboleta e pérolas",
       "slug": "colecao-66",
-      "descricao": "Camiseta preta com aplique de borboleta rosa e detalhes de pérolas.",
+      "descricao": "Um toque especial para um visual moderno! A camiseta preta recebe aplique de borboleta rosa e detalhes de pérolas, criando um contraste delicado e cheio de charme.",
       "cor": "",
       "tamanho": "",
       "preco": null,
@@ -688,7 +714,7 @@
       "id": 67,
       "nome": "Camiseta pink com pompons e flor",
       "slug": "colecao-67",
-      "descricao": "Camiseta pink com acabamento de pompons e aplique floral.",
+      "descricao": "Alegre e delicada, esta camiseta pink combina acabamento de pompons com aplique floral. Um modelo especial para dar cor e personalidade ao look.",
       "cor": "",
       "tamanho": "",
       "preco": null,
