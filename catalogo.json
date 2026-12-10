@@ -1,6 +1,6 @@
 {
   "loja": {
-    "nome_loja": "Grazia Baby",
+    "nome_loja": "Grazia Babys",
     "whatsapp": "55(24)992640648",
     "telefone_exibicao": "(24)992640648",
     "instagram": "",
@@ -111,7 +111,7 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "CASACOS"
     },
     {
       "id": 3,
@@ -125,7 +125,7 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": null,
+      "categoria": "CASACOS",
       "imagem_principal": "1000461245.jpg"
     },
     {
@@ -140,7 +140,7 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "CASACOS"
     },
     {
       "id": 1,
@@ -154,7 +154,7 @@
       "estoque": 1,
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "CASACOS"
     },
     {
       "id": 29,
@@ -182,7 +182,7 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Camisetas"
     },
     {
       "id": 27,
@@ -256,7 +256,7 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null,
+      "categoria": "Macacões",
       "esgotado": true,
       "imagem_principal": "1000461209.jpg"
     },
@@ -272,7 +272,7 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null,
+      "categoria": "Macacões",
       "esgotado": true
     },
     {
@@ -287,7 +287,7 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null,
+      "categoria": "Macacões",
       "esgotado": true,
       "imagem_principal": "1000461240.jpg"
     },
@@ -303,7 +303,7 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null,
+      "categoria": "Bodies Artesanais",
       "esgotado": true
     },
     {
@@ -484,7 +484,7 @@
       "estoque": 1,
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "CASACOS"
     }
   ]
 }
