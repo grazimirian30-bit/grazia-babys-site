@@ -193,7 +193,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "CONJUNTOS",
+      "imagem_principal": "1000461208.jpg"
     },
     {
       "id": 26,
@@ -222,7 +223,8 @@
       "estoque": 0,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "CONJUNTOS",
+      "imagem_principal": "1000461216.jpg"
     },
     {
       "id": 24,
@@ -457,7 +459,8 @@
       "estoque": 1,
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "CONJUNTOS",
+      "imagem_principal": "1000461213.jpg"
     },
     {
       "id": 4,
