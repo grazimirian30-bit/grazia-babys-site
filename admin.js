@@ -126,7 +126,11 @@
     p.tamanho=$("fSize").value.trim();
     p.cor=$("fColor").value.trim();
     p.descricao=$("fDescription").value.trim();
-    p.imagem_principal=$("fImage").value.trim();
+    const selectedImage=$("fImage").value.trim();
+    if(selectedImage&&products.some(item=>String(item.id)!==String(p.id)&&item.imagem_principal===selectedImage)){
+      showMessage("Esta foto já está associada a outra peça. Escolha uma imagem diferente para não repetir no catálogo.",true);return;
+    }
+    p.imagem_principal=selectedImage;
     p.esgotado=$("fSold").checked;p.oculto=$("fHidden").checked;p.destaque=$("fFeatured").checked?1:0;
     p.estoque=Math.max(0,Math.floor(number($("fQty").value)));
     if(p.esgotado)p.estoque=0;
