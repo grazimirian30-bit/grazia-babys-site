@@ -2,6 +2,7 @@
 <body>
 <div class="top-strip"><span>Peças selecionadas • poucas unidades</span><span>Pix • Crédito • Débito</span><span>Petrópolis e região: entrega a combinar</span></div>
 <header class="site-header"><div class="container header-row"><a class="brand brand-logo" href="#inicio" aria-label="Grazia Babys — Moda com amor"><img src="Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png" alt="Logo original Grazia Babys — Moda com amor"></a><button class="menu-button" type="button" aria-label="Abrir menu">☰</button><nav class="main-menu"><a href="#inicio">Início</a><a href="#produtos">Catálogo</a><a href="#contato">Contato</a><a href="admin.html" aria-label="Acessar área administrativa" title="Área administrativa" style="display:inline-flex;align-items:center;gap:5px;white-space:nowrap">🔒 <span>Admin</span></a></nav></div></header>
+<div id="logoViewer" class="logo-viewer" aria-hidden="true" role="dialog" aria-label="Logo Grazia Babys ampliada"><button type="button" class="logo-viewer-close" aria-label="Fechar imagem">×</button><img src="Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png" alt="Logo Grazia Babys — Moda com amor ampliada"></div>
 <main style="--store-primary:#6B4636;--store-accent:#D89AAA;--store-bg:#FFF8F4">
 <section id="inicio" class="hero-carousel hero-no-image" aria-label="Destaques Grazia Babys"><div class="container hero-carousel-content"><img class="hero-brand-logo" src="Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png" alt="Grazia Babys — Moda com amor"><p class="hero-message">Pequenos detalhes, muito carinho.</p><a class="btn primary" href="#categorias">Ver coleção</a></div></section>
 <section class="fashion-message"><div class="container"><p>Poucas unidades. Escolhas especiais.</p><span>Porque o seu pequeno não precisa vestir o que todo mundo veste.</span></div></section><section id="categorias" class="category-showcase"><div class="container"><div class="section-title"><span>Grazia Babys</span><h2>Compre por categoria</h2><p>Escolha uma categoria ou continue descendo para ver toda a coleção.</p></div><div id="categoryCovers" class="visual-categories"></div></div></section>
@@ -27,6 +28,15 @@ let zap="";
 function productWhatsAppMessage(p){return ["Olá! Tenho interesse nesta peça da Grazia Babys:","Peça: "+p.name,"Tamanho: "+p.size,"Preço: "+p.price,"Pode confirmar a disponibilidade?"].join("\n")}
 function bindWhatsApp(){document.querySelectorAll(".wa-product").forEach(a=>{if(a.classList.contains("is-disabled")){a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.tabIndex=-1;return}a.href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent(productWhatsAppMessage(a.dataset)):"#"})}
 
+
+
+const logoViewer=document.getElementById("logoViewer");
+const openLogoViewer=()=>{logoViewer.classList.add("is-open");logoViewer.setAttribute("aria-hidden","false");document.body.classList.add("logo-viewer-open")};
+const closeLogoViewer=()=>{logoViewer.classList.remove("is-open");logoViewer.setAttribute("aria-hidden","true");document.body.classList.remove("logo-viewer-open")};
+document.querySelectorAll(".brand-logo img,.hero-brand-logo,.contact-visual img").forEach(img=>{img.classList.add("zoomable-logo");img.setAttribute("tabindex","0");img.setAttribute("role","button");img.setAttribute("aria-label","Ampliar logo Grazia Babys");img.addEventListener("click",openLogoViewer);img.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLogoViewer()}})});
+logoViewer.querySelector(".logo-viewer-close").addEventListener("click",closeLogoViewer);
+logoViewer.addEventListener("click",e=>{if(e.target===logoViewer)closeLogoViewer()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&logoViewer.classList.contains("is-open"))closeLogoViewer()});
 
 document.querySelector(".menu-button").onclick=()=>document.querySelector(".main-menu").classList.toggle("open");
 
