@@ -117,7 +117,7 @@
     const p=isNew?{id:Math.max(0,...products.map(x=>number(x.id)))+1}:getProduct(oldId);
     if(!p)return;
     const name=$("fName").value.trim();
-    const price=Number($("fPrice").value),promo=$("fPromo").value===""?null:Number($("fPromo").value);
+    const price=$("fPrice").value===""?null:Number($("fPrice").value),promo=$("fPromo").value===""?null:Number($("fPromo").value);
     if(!name||(price!==null&&(!Number.isFinite(price)||price<0))||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return}
     const file=$("fFile").files[0];
     if(file&&(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("A foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return}
