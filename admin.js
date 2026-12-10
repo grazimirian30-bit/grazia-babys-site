@@ -102,7 +102,7 @@
     $("fSize").value=p?.tamanho||"";$("fColor").value=p?.cor||"";
     $("fQty").value=p?.estoque??1;
     $("fDescription").value=p?.descricao||"";
-    $("fImage").value=p?.imagem_principal||"";
+    const currentPhoto=p?.imagem_principal||"";const photoSelect=$("fImage");if(currentPhoto&&!Array.from(photoSelect.options).some(option=>option.value===currentPhoto)){const extra=document.createElement("option");extra.value=currentPhoto;extra.textContent=currentPhoto;photoSelect.appendChild(extra)}photoSelect.value=currentPhoto;
     $("fFile").value="";
     $("fSold").checked=p?.esgotado===true;
     $("fHidden").checked=p?.oculto===true;
