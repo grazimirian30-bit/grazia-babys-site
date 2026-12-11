@@ -682,3 +682,17 @@ body{background:var(--gbcream)!important;color:#573c32!important}
 .gb-featured-card h3{font-size:.62rem!important;min-height:2.3em!important}
 }
 @media(max-width:380px){.gb-home-hero-inner{grid-template-columns:1fr!important}.gb-home-copy{padding:28px 22px!important}.gb-home-copy h1{font-size:2.5rem!important}.gb-home-photo{min-height:300px!important}.gb-home-photo .gb-hero-dress{max-height:330px!important}}
+
+
+/* Capa editorial: quatro peças reais, organizadas como vitrine */
+.gb-home-photo.gb-hero-composition{position:relative!important;isolation:isolate!important;display:grid!important;place-items:center!important;min-width:0!important;min-height:460px!important;height:100%!important;overflow:hidden!important;background:radial-gradient(ellipse at 52% 48%,rgba(255,251,244,.98) 0%,rgba(250,237,225,.88) 48%,rgba(231,203,186,.95) 100%)!important}
+.gb-home-photo.gb-hero-composition:before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.85) 0 2px,transparent 3px),radial-gradient(circle at 88% 20%,rgba(255,255,255,.8) 0 2px,transparent 3px),radial-gradient(ellipse at 50% 100%,rgba(183,135,106,.15),transparent 55%);pointer-events:none}
+.gb-home-photo.gb-hero-composition:after{content:"";position:absolute;z-index:0;inset:12px;border:1px solid rgba(160,111,88,.18);border-radius:48% 48% 8px 8px / 20% 20% 8px 8px;pointer-events:none}
+.gb-home-photo.gb-hero-composition .gb-hero-piece{position:absolute!important;z-index:1;display:block!important;width:46%!important;height:48%!important;object-fit:contain!important;object-position:center!important;padding:5px!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;mix-blend-mode:multiply!important;filter:drop-shadow(0 9px 9px rgba(105,73,55,.13))!important}
+.gb-home-photo.gb-hero-composition .gb-hero-blue{left:3%!important;top:2%!important}
+.gb-home-photo.gb-hero-composition .gb-hero-black{right:3%!important;top:2%!important}
+.gb-home-photo.gb-hero-composition .gb-hero-dog{left:3%!important;bottom:1%!important}
+.gb-home-photo.gb-hero-composition .gb-hero-pink{right:3%!important;bottom:1%!important}
+.gb-hero-sparkle{position:absolute;z-index:2;color:#c69b67;pointer-events:none;text-shadow:0 1px 5px rgba(255,255,255,.8)}
+.gb-sparkle-one{top:9%;left:48%;font-size:2rem}.gb-sparkle-two{right:7%;top:48%;font-size:1.5rem}.gb-sparkle-three{left:48%;bottom:8%;font-size:1.6rem}
+@media(max-width:760px){.gb-home-photo.gb-hero-composition{min-height:310px!important;height:310px!important}.gb-home-photo.gb-hero-composition:after{inset:7px}.gb-home-photo.gb-hero-composition .gb-hero-piece{width:49%!important;height:49%!important;padding:2px!important}.gb-home-photo.gb-hero-composition .gb-hero-blue{left:1%!important;top:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-black{right:1%!important;top:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-dog{left:1%!important;bottom:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-pink{right:1%!important;bottom:1%!important}.gb-sparkle-one{top:48%;left:48%;font-size:1.2rem}.gb-sparkle-two{right:4%;top:47%;font-size:1rem}.gb-sparkle-three{left:48%;bottom:47%;font-size:1rem}}
