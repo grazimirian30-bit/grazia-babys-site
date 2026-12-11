@@ -427,3 +427,59 @@ html,body{background:var(--brand-cream)!important;color:var(--brand-text)}
  .category-showcase{background:linear-gradient(180deg,#f5e9e5,#fbf5ee)!important}
  .about.store-glass-section{background:linear-gradient(160deg,#f3e4e1,#fbf5ee)!important}
 }
+
+/* Layout clássico editorial Grazia Babys */
+body{background:#fffaf6;color:#4a342d}
+.top-strip{background:#795748;color:#fff8f3}
+.site-header{background:#d7b4b3!important;border-bottom:1px solid rgba(91,59,49,.12);backdrop-filter:none}
+.header-row{height:92px}
+.site-header .brand-logo img{width:180px!important;height:68px!important;object-fit:contain!important}
+.main-menu{gap:28px;color:#3f302a}
+.main-menu a{font-size:.95rem;font-weight:750}
+.main-menu a:after{background:#795748}
+.hero-editorial{overflow:hidden;background:linear-gradient(115deg,#d9b8b7 0%,#e4c8c6 57%,#f6e9e5 100%);padding:48px 0 54px;min-height:610px}
+.hero-editorial-grid{display:grid;grid-template-columns:minmax(340px,.88fr) minmax(0,1.12fr);gap:44px;align-items:center}
+.hero-editorial-copy{padding:24px 0 24px 5.5%;max-width:590px}
+.hero-kicker{display:block;color:#795748;font-size:.74rem;font-weight:900;letter-spacing:.2em;margin-bottom:20px}
+.hero-editorial h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3.4rem,5.6vw,6rem);line-height:.96;letter-spacing:-.045em;color:#5a3c31;margin:0 0 26px}
+.hero-editorial h1 em{font-style:normal;color:#8a5d4c}
+.hero-editorial-copy>p{max-width:430px;font-size:1.14rem;line-height:1.75;color:#65544c;margin:0 0 28px}
+.hero-editorial-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-editorial-actions .btn{min-height:54px;border-radius:13px;padding:0 25px}
+.hero-editorial-actions .btn.primary{background:#76503f!important;color:#fff!important}
+.hero-editorial-actions .btn.outline{background:#fffaf7!important;border:1px solid #fffaf7!important;color:#76503f!important}
+.hero-editorial-note{margin-top:25px;color:#795748;font-size:.82rem;font-weight:700}
+.hero-editorial-visual{min-width:0;padding:12px 0}
+.hero-product-collage{height:510px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:10px;background:rgba(255,250,246,.58);border-radius:5px 26px 5px 26px;box-shadow:0 22px 55px rgba(83,55,47,.15);overflow:hidden}
+.hero-collage-item{min-width:0;min-height:0;overflow:hidden;background:#f8f0eb}
+.hero-collage-item img{width:100%;height:100%;object-fit:contain;display:block;padding:8px;mix-blend-mode:multiply}
+.hero-visual-caption{display:block;text-align:right;margin:12px 8px 0;color:#795748;font:italic 1rem Georgia,serif}
+.fashion-message{padding:28px 0;background:#fffaf6!important;text-align:center;border-bottom:1px solid #eadbd5}
+.fashion-message p{font:700 1.35rem Georgia,serif;color:#76503f;margin:0 0 5px}
+.fashion-message span{color:#826d62;font-size:.9rem}
+.category-showcase{padding:66px 0 76px;background:#f7eeeb!important}
+.category-showcase .section-title h2,.catalog-category-title h2{font-family:Georgia,serif;color:#654638;font-size:clamp(2rem,3vw,3rem)}
+.category-card,.category-card-no-image{min-height:280px;border-radius:18px;box-shadow:0 12px 30px rgba(79,53,43,.11)}
+.category-card-no-image .category-copy{position:absolute!important;left:18px!important;right:18px!important;bottom:18px!important;color:white!important}
+.new-arrivals{padding:34px 0;background:#e6cdca!important;text-align:center;color:#684b40}
+.new-arrivals span{font:700 1.6rem Georgia,serif}
+.catalog-sections{padding:62px 0;background:#fffaf6!important}
+.catalog-category{margin-bottom:58px}
+.catalog-category-title{margin-bottom:22px;border-bottom:1px solid #eadbd5;padding-bottom:13px}
+.catalog-category-title span{color:#a77e70;font-size:.72rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.products-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product-card{border:1px solid #eee0da!important;border-radius:15px;background:#fff!important;box-shadow:0 8px 25px rgba(78,54,45,.07)!important}
+.product-image{aspect-ratio:4/5!important;background:#f8f1ed!important}
+.product-image .product-main-photo{object-fit:contain!important;padding:8px}
+.product-body{padding:16px}
+.product-body h3{font-family:Georgia,serif;font-size:1.13rem;color:#553d33}
+.product-body p{font-size:.88rem;line-height:1.5}
+.product-category{color:#a47768!important;letter-spacing:.12em}
+.chips span{background:#f7eae7!important;color:#75574c!important}
+.product-footer a{display:inline-flex;padding:9px 18px;border-radius:999px;background:#76503f;color:white!important}
+.about.store-glass-section{background:#ead5d1!important;padding:76px 0}
+.contact-visual{background:#f7eae7!important;border:1px solid #e4c9c2}
+.site-footer{background:#654638!important}
+@media(max-width:980px){.hero-editorial-grid{grid-template-columns:1fr 1fr;gap:24px}.hero-editorial-copy{padding-left:0}.hero-editorial h1{font-size:clamp(3rem,6vw,4.7rem)}.hero-product-collage{height:430px}.products-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.top-strip{gap:8px;font-size:.66rem}.header-row{height:74px}.site-header .brand-logo img{width:145px!important;height:60px!important}.hero-editorial{padding:30px 0 38px;min-height:0}.hero-editorial-grid{grid-template-columns:1fr;gap:22px}.hero-editorial-copy{padding:10px 5px 0;max-width:none}.hero-kicker{font-size:.67rem;margin-bottom:12px}.hero-editorial h1{font-size:clamp(2.7rem,12vw,4.1rem);margin-bottom:16px}.hero-editorial-copy>p{font-size:1rem;line-height:1.6;margin-bottom:20px}.hero-editorial-actions .btn{min-height:48px;padding:0 18px}.hero-editorial-note{margin-top:16px;font-size:.74rem}.hero-product-collage{height:min(112vw,440px);gap:6px;padding:6px;border-radius:14px}.hero-collage-item img{padding:4px}.hero-visual-caption{text-align:center;font-size:.9rem}.fashion-message{padding:23px 0}.category-showcase{padding:48px 0}.visual-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-card,.category-card-no-image{min-height:205px}.category-copy b{font-size:1.35rem}.products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-body{padding:12px}.product-body h3{font-size:1rem}.product-body p{font-size:.78rem}.catalog-sections{padding:42px 0}.catalog-category{margin-bottom:40px}.about.store-glass-section{padding:48px 0}}
+@media(max-width:390px){.products-grid{grid-template-columns:1fr}.hero-editorial-actions{gap:8px}.hero-editorial-actions .btn{padding:0 14px;font-size:.86rem}}
