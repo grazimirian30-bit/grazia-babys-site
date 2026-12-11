@@ -494,3 +494,31 @@ body{background:#fffaf6;color:#4a342d}
 .hero-single-photo{display:block;width:100%;height:100%;min-height:630px;max-height:760px;object-fit:cover;object-position:center}
 .hero-product-collage,.hero-visual-caption{display:none!important}
 @media(max-width:700px){.hero-editorial{padding:0}.hero-editorial-grid{grid-template-columns:1fr;min-height:0}.hero-editorial-copy{padding:38px 24px 30px}.hero-editorial h1{font-size:clamp(2.8rem,11vw,4rem)}.hero-editorial-visual{min-height:0;height:auto}.hero-single-photo{height:auto;min-height:0;max-height:none;aspect-ratio:4/5;object-fit:cover;object-position:center}}
+
+/* Vitrine editorial com fotografias reais do catálogo */
+.hero-editorial{background:linear-gradient(110deg,#d4b0af 0%,#dfc0bd 42%,#ead5ce 100%)!important}
+.hero-editorial-grid{grid-template-columns:40% 60%!important;min-height:630px!important;max-width:1440px!important;gap:0!important}
+.hero-editorial-copy{padding:42px 32px 42px 12%!important}
+.hero-editorial h1{font-size:clamp(3.1rem,5.2vw,5.8rem)!important;line-height:.98!important;color:#624438!important}
+.hero-editorial h1 em{color:#8a5d4c!important}
+.hero-editorial-copy>p{color:#66564f!important;max-width:400px!important;font-size:1.08rem!important}
+.hero-editorial-visual.hero-real-pieces{position:relative!important;min-height:630px!important;height:100%!important;overflow:hidden!important;background:radial-gradient(ellipse at center,#f8eee5 0%,#e8d2c7 72%,#d9b9b1 100%)!important}
+.hero-real-pieces .hero-piece{position:absolute!important;display:block!important;object-fit:contain!important;mix-blend-mode:multiply!important;filter:drop-shadow(0 9px 12px rgba(70,45,35,.12))!important;border:0!important;border-radius:0!important;background:transparent!important;padding:0!important}
+.hero-piece-dress-blue{width:39%!important;height:54%!important;left:3%!important;top:3%!important;z-index:2}
+.hero-piece-dress-black{width:37%!important;height:55%!important;left:34%!important;top:0!important;z-index:3}
+.hero-piece-dog{width:38%!important;height:58%!important;right:0!important;top:8%!important;z-index:4}
+.hero-piece-artisan{width:34%!important;height:49%!important;left:2%!important;bottom:0!important;z-index:5}
+.hero-piece-pearls{width:34%!important;height:48%!important;left:34%!important;bottom:-1%!important;z-index:6}
+.hero-piece-lilac{width:34%!important;height:48%!important;right:0!important;bottom:0!important;z-index:7}
+.product-price,.price,.product-card .price,.product-card .product-price,.product-card .valor{display:none!important}
+@media(max-width:700px){
+.hero-editorial-grid{grid-template-columns:1fr!important;min-height:0!important}
+.hero-editorial-copy{padding:34px 24px 28px!important}
+.hero-editorial-visual.hero-real-pieces{min-height:470px!important;height:118vw!important;max-height:570px!important}
+.hero-piece-dress-blue{width:43%!important;height:52%!important;left:0!important;top:0!important}
+.hero-piece-dress-black{width:42%!important;height:53%!important;left:30%!important;top:0!important}
+.hero-piece-dog{width:40%!important;height:55%!important;right:-2%!important;top:8%!important}
+.hero-piece-artisan{width:38%!important;height:47%!important;left:0!important;bottom:0!important}
+.hero-piece-pearls{width:38%!important;height:46%!important;left:31%!important;bottom:0!important}
+.hero-piece-lilac{width:37%!important;height:45%!important;right:0!important;bottom:0!important}
+}
