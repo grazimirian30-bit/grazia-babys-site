@@ -52,7 +52,7 @@ const BASE="https://raw.githubusercontent.com/grazimirian30-bit/grazia-babys-sit
 const digits=v=>String(v||"").replace(/\D/g,"");
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const money=v=>v===null||v===undefined||v===""?"Preço a definir":Number(v).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-const img=v=>{if(!v)return "";const s=String(v);if(/^https?:\\/\\//i.test(s))return s;if(s.startsWith("uploads/"))return "https://grazimirian.pythonanywhere.com/static/"+s;return /^imagens\\//i.test(s)?s:BASE+s.replace(/^\\/+/,"")};
+const img=v=>{if(!v)return "";const s=String(v);if(/^https?:\/\//i.test(s))return s;if(s.startsWith("uploads/"))return "https://grazimirian.pythonanywhere.com/static/"+s;return /^imagens\//i.test(s)?s:BASE+s.replace(/^\/+/,"")};
 let all=[]; let activeCategory="todos";
 const pieceType=p=>{const s=((p.categoria||"")+" "+(p.nome||"")).toLowerCase();if(s.includes("body")||s.includes("bodies"))return "Bodys";if(s.includes("macac")||s.includes("jardineira"))return "Macacões";if(s.includes("casaco")||s.includes("moletom"))return "Casacos";if(s.includes("conjunto"))return "Conjuntos";if(s.includes("vestido"))return "Vestidos";if(s.includes("camisa")||s.includes("camiseta"))return "Camisetas";return "Outros"};
 const categoryOrder=["Bodys","Macacões","Conjuntos","Vestidos","Casacos","Camisetas","Outros"];
