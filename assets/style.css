@@ -522,3 +522,55 @@ body{background:#fffaf6;color:#4a342d}
 .hero-piece-pearls{width:38%!important;height:46%!important;left:31%!important;bottom:0!important}
 .hero-piece-lilac{width:37%!important;height:45%!important;right:0!important;bottom:0!important}
 }
+
+
+/* Capa reorganizada: seis peças em uma grade limpa e equilibrada */
+.hero-editorial{background:linear-gradient(120deg,#ead4cf 0%,#f5e9e4 100%)!important}
+.hero-editorial-grid{grid-template-columns:38% 62%!important;min-height:690px!important;align-items:center!important}
+.hero-editorial-copy{padding:48px 30px 48px 11%!important}
+.hero-editorial-visual.hero-real-pieces{
+ position:relative!important;display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ grid-template-rows:repeat(2,minmax(0,1fr))!important;
+ gap:14px!important;padding:24px!important;
+ min-height:650px!important;height:auto!important;
+ align-content:center!important;align-items:stretch!important;
+ background:transparent!important;overflow:visible!important
+}
+.hero-real-pieces .hero-piece{
+ position:relative!important;inset:auto!important;
+ width:100%!important;height:100%!important;min-width:0!important;
+ min-height:265px!important;max-height:310px!important;
+ object-fit:contain!important;object-position:center!important;
+ display:block!important;mix-blend-mode:normal!important;
+ background:#fffaf7!important;border:1px solid rgba(139,99,85,.12)!important;
+ border-radius:18px!important;padding:8px!important;
+ box-shadow:0 8px 22px rgba(91,61,48,.09)!important;
+ filter:none!important;z-index:auto!important
+}
+.hero-piece-dress-blue{grid-column:1;grid-row:1}
+.hero-piece-dress-black{grid-column:2;grid-row:1}
+.hero-piece-dog{grid-column:3;grid-row:1}
+.hero-piece-artisan{grid-column:1;grid-row:2}
+.hero-piece-pearls{grid-column:2;grid-row:2}
+.hero-piece-lilac{grid-column:3;grid-row:2}
+@media(max-width:700px){
+ .hero-editorial-grid{grid-template-columns:1fr!important;min-height:0!important}
+ .hero-editorial-copy{padding:34px 24px 24px!important}
+ .hero-editorial-visual.hero-real-pieces{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-template-rows:repeat(3,minmax(0,1fr))!important;
+  gap:10px!important;padding:12px!important;
+  min-height:0!important;height:auto!important
+ }
+ .hero-real-pieces .hero-piece{
+  min-height:210px!important;height:52vw!important;max-height:260px!important;
+  border-radius:14px!important;padding:5px!important
+ }
+ .hero-piece-dress-blue{grid-column:1;grid-row:1}
+ .hero-piece-dress-black{grid-column:2;grid-row:1}
+ .hero-piece-dog{grid-column:1;grid-row:2}
+ .hero-piece-artisan{grid-column:2;grid-row:2}
+ .hero-piece-pearls{grid-column:1;grid-row:3}
+ .hero-piece-lilac{grid-column:2;grid-row:3}
+}
