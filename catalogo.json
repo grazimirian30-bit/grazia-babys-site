@@ -31,7 +31,7 @@
   },
   "categorias": [
     {
-      "nome": "Bodies Artesanais",
+      "nome": "Blusas Artesanais",
       "descricao": "Peças delicadas com acabamento artesanal",
       "icone": "🧸",
       "imagem": "uploads/categorias/7dae242bf4e04bcd81938920df10b272.png"
@@ -43,7 +43,7 @@
       "imagem": "uploads/categorias/3d0ed8d9df1542278c0585e0ed121ad4.png"
     },
     {
-      "nome": "CONJUNTOS",
+      "nome": "Conjuntos",
       "descricao": "Combinações prontas para um look completo",
       "icone": "✦",
       "imagem": "uploads/categorias/f2c02195f66443c0bda33e01e06e8479.png"
@@ -55,18 +55,30 @@
       "imagem": "img/catalogo/categorias/acessorios.jpg"
     },
     {
-      "nome": "CASACOS",
+      "nome": "Casacos",
       "descricao": "Detalhes especiais para completar o visual",
       "icone": "🎀",
       "imagem": "uploads/categorias/b0e2440264ea4fbfb3556fb705b430fb.png"
+    },
+    {
+      "nome": "Vestidos",
+      "descricao": "Vestidos infantis delicados para diferentes ocasiões.",
+      "icone": "♡",
+      "imagem": null
+    },
+    {
+      "nome": "Jardineiras",
+      "descricao": "Jardineiras infantis confortáveis e cheias de charme.",
+      "icone": "✦",
+      "imagem": null
     }
   ],
   "produtos": [
     {
       "id": 10,
-      "nome": "Bodies Artesanais",
+      "nome": "Conjunto infantil panda",
       "slug": "bodies-artesanais",
-      "descricao": "body marfim flores manga comprida",
+      "descricao": "Conjunto de duas peças com camiseta branca estampada com pandas e bermuda preta. Uma combinação divertida e confortável para o dia a dia.",
       "composicao": null,
       "cor": "Marfim",
       "tamanho": "G",
@@ -76,13 +88,13 @@
       "imagem_principal": "1000461220.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Conjuntos"
     },
     {
       "id": 9,
-      "nome": "macacão infantil",
+      "nome": "Conjunto infantil tubarão",
       "slug": "macacao-infantil-184011",
-      "descricao": "macacão com estampa listrada versátil e fofo",
+      "descricao": "Conjunto com camiseta verde-água estampada com tubarão e bermuda cinza mescla. Visual descontraído para os pequenos.",
       "composicao": null,
       "cor": "branco,azul",
       "tamanho": "9-12 M",
@@ -92,13 +104,13 @@
       "imagem_principal": "1000461217.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Conjuntos"
     },
     {
       "id": 8,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto infantil Brooklyn 67",
       "slug": "casaco-moletom-coracoes",
-      "descricao": "Casaco de moletom cozy pixies, rosa chiclete,esmpa de coração",
+      "descricao": "Conjunto de camiseta preta com estampa Brooklyn 67 e bermuda preta combinando. Estilo esportivo e moderno.",
       "composicao": null,
       "cor": "branco,rosa chiclete",
       "tamanho": "6-9 M",
@@ -108,13 +120,13 @@
       "imagem_principal": "1000461216.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Conjuntos"
     },
     {
       "id": 6,
-      "nome": "casaco moletom com babado Schiffy na barra",
+      "nome": "Conjunto infantil caranguejo",
       "slug": "casaco-moletom-com-babado-schiffy-na-barra",
-      "descricao": "Moletom infantil rosa de manga longa com detalhe de babado, delicado para meia-estação e inverno.",
+      "descricao": "Conjunto com camiseta branca estampada com caranguejo e bermuda em tom terracota. Peças leves para compor um look casual.",
       "composicao": null,
       "cor": "Rosa",
       "tamanho": "12-18M",
@@ -124,13 +136,13 @@
       "imagem_principal": "1000461214.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 3,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto infantil Skateboard",
       "slug": "casaco-pulover",
-      "descricao": "casaco moletom pulôver ,estampa de coração para meninas, confortável e versátil, fofo ,estilo básico minimalista.\r\nCoração bordado",
+      "descricao": "Conjunto com camiseta preta estampada Skateboard e bermuda verde. Uma opção descontraída para brincar e passear.",
       "composicao": null,
       "cor": "Branco e rosa",
       "tamanho": "6-9 M",
@@ -140,13 +152,13 @@
       "imagem_principal": "1000461211.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 2,
-      "nome": "casaco moletom de corações",
+      "nome": "Conjunto infantil tubarão Be Cool",
       "slug": "casaco-rosa-babado",
-      "descricao": "Casaco de moletom cozy pixies, rosa ,babado e padrão de coração macio e tricotado",
+      "descricao": "Conjunto com camiseta verde-clara estampada com tubarão e bermuda cinza mescla. Conforto e estilo para o cotidiano.",
       "composicao": null,
       "cor": "rosa",
       "tamanho": "9-12 M",
@@ -156,13 +168,13 @@
       "imagem_principal": "1000461209.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 1,
-      "nome": "casaco moletom natalino",
+      "nome": "Conjunto infantil ursinho Be Happy",
       "slug": "casaco-moleton-natal",
-      "descricao": "Casaco de moletom cozy pixies, estampa fofa natalina, estampado",
+      "descricao": "Conjunto com camiseta branca e faixa azul-marinho estampada com ursinho, acompanhado de short branco com detalhes azul-marinho.",
       "composicao": null,
       "cor": "Branco e vermelho",
       "tamanho": "6-9 M",
@@ -172,13 +184,13 @@
       "imagem_principal": "1000461208.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 29,
-      "nome": "Casaco moletom ursinho",
+      "nome": "Vestido infantil azul com flores",
       "slug": "casaco-moletom-ursinho",
-      "descricao": "Moletom infantil cinza com temática de ursinho, manga longa e proposta casual e fofa.",
+      "descricao": "Vestido azul-claro com flores aplicadas na parte frontal, mangas com babados e saia rodada em camadas. Um visual delicado para ocasiões especiais.",
       "composicao": null,
       "cor": "Cinza",
       "tamanho": "9-12 M",
@@ -188,13 +200,13 @@
       "imagem_principal": "1000461246.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 28,
-      "nome": "camisa menino",
+      "nome": "Conjunto infantil corações preto e branco",
       "slug": "camisa-menino",
-      "descricao": "camisetas infantis versáteis para combinar com shorts, calças e outras peças.",
+      "descricao": "Conjunto com blusa branca de mangas longas e estampa de corações pretos, combinado com calça preta. Peças versáteis para dias mais fresquinhos.",
       "composicao": null,
       "cor": "azul / preto",
       "tamanho": "12-18M",
@@ -204,13 +216,13 @@
       "imagem_principal": "1000461245.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 27,
-      "nome": "conjunto menino",
+      "nome": "Vestido infantil preto com laço",
       "slug": "conjunto-menino-003516",
-      "descricao": "Conjunto infantil com camiseta e short, combinação prática e confortável para dias mais quentes.",
+      "descricao": "Vestido preto com mangas bufantes brancas e laço grande frontal. Modelo delicado com contraste clássico.",
       "composicao": null,
       "cor": "",
       "tamanho": "6-9 M",
@@ -220,13 +232,13 @@
       "imagem_principal": "1000461244.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 26,
-      "nome": "conjunto menino listrado",
+      "nome": "Vestido infantil de corações coloridos",
       "slug": "conjunto-menino-003425",
-      "descricao": "Conjunto infantil masculino com detalhe listrado e estilo casual para um look completo e confortável.",
+      "descricao": "Vestido branco sem mangas com estampa de corações em azul, vermelho e preto. Modelo leve e alegre.",
       "composicao": null,
       "cor": "",
       "tamanho": "12-18M",
@@ -236,13 +248,13 @@
       "imagem_principal": "1000461243.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 25,
-      "nome": "conjunto menino esportivo",
+      "nome": "Vestido infantil rosa com gola",
       "slug": "conjunto-menino-003342",
-      "descricao": "Conjunto infantil preto de inspiração esportiva, com proposta casual, moderna e confortável.",
+      "descricao": "Vestido rosa-claro com gola branca arredondada, mangas bufantes e detalhe de laço azul-marinho na parte frontal.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -252,13 +264,13 @@
       "imagem_principal": "1000461242.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 24,
-      "nome": "conjunto menino bolso coqueiro",
+      "nome": "Blusa lilás com flores aplicadas",
       "slug": "conjunto-menino",
-      "descricao": "Conjunto infantil de duas peças, prático para montar um look completo, confortável e coordenado.",
+      "descricao": "Blusa lilás de manga curta com flores aplicadas em relevo na parte frontal e acabamento delicado em renda nas mangas.",
       "composicao": null,
       "cor": "listrado coqueiro",
       "tamanho": "12-18M",
@@ -268,13 +280,13 @@
       "imagem_principal": "1000461241.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 23,
-      "nome": "jardineira tubarao",
+      "nome": "Conjunto infantil floral com babados",
       "slug": "jardineira-tubarao",
-      "descricao": "Jardineira/macacão infantil azul com proposta casual e charmosa, fácil de combinar com blusas e camisetas.",
+      "descricao": "Conjunto de blusa sem mangas com estampa floral delicada e gola com babado, acompanhado de short combinando com acabamento franzido.",
       "composicao": null,
       "cor": "azul",
       "tamanho": "2/3 anos",
@@ -284,13 +296,13 @@
       "imagem_principal": "1000461240.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     },
     {
       "id": 22,
-      "nome": "macacão fofo de laço rosa",
+      "nome": "Blusa rosa com coração de pompons",
       "slug": "jardineira",
-      "descricao": "Macaquinho infantil rosa, prático e delicado para um look completo e confortável.",
+      "descricao": "Blusa rosa-clara de manga curta com aplicação frontal de coração feito com pompons e laço decorativo. Acabamento delicado nas mangas.",
       "composicao": null,
       "cor": "Branco e rosa",
       "tamanho": "18-24M",
@@ -300,13 +312,13 @@
       "imagem_principal": "1000461239.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 21,
-      "nome": "macacão infantil menina damasco",
+      "nome": "Blusa marfim com pérolas e laço",
       "slug": "macacao002816",
-      "descricao": "Macacão infantil em tom damasco com detalhe de laço, trazendo um visual delicado e charmoso.",
+      "descricao": "Blusa marfim de manga curta com gola decorada com pérolas, laço de renda frontal e pequenos detalhes delicados nas mangas.",
       "composicao": null,
       "cor": "damasco",
       "tamanho": "18-24M",
@@ -316,13 +328,13 @@
       "imagem_principal": "1000461238.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 20,
-      "nome": "Body",
+      "nome": "Blusa marfim com flor e laço",
       "slug": "body",
-      "descricao": "",
+      "descricao": "Blusa marfim de manga curta com aplicação de flor em tecido e laço rosa na parte frontal, além de acabamento em renda nas mangas.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -332,13 +344,13 @@
       "imagem_principal": "1000461237.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 19,
-      "nome": "vestido",
+      "nome": "Blusa lilás com flores artesanais",
       "slug": "vestido-002553",
-      "descricao": "",
+      "descricao": "Blusa lilás de manga curta com aplicações de flores em tecido, folhas decorativas e acabamento em renda nas mangas.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -348,13 +360,13 @@
       "imagem_principal": "1000461236.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 18,
-      "nome": "vestido",
+      "nome": "Blusa rosa com flor de pompons",
       "slug": "vestido-laco",
-      "descricao": "",
+      "descricao": "Blusa rosa com manga curta, flor decorativa de pompons na parte frontal e acabamento de pompons brancos na barra e nas mangas.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -364,13 +376,13 @@
       "imagem_principal": "1000461235.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 17,
-      "nome": "vestido",
+      "nome": "Blusa rosa com coelhinha",
       "slug": "vestido",
-      "descricao": "",
+      "descricao": "Blusa rosa-clara com mangas decoradas com babados e estampa frontal de coelhinha com laço e buquê de flores.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -380,13 +392,13 @@
       "imagem_principal": "1000461234.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas Artesanais"
     },
     {
       "id": 16,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto infantil rosa xadrez",
       "slug": "casaco-moletom-pulover-001950",
-      "descricao": "",
+      "descricao": "Conjunto de duas peças em estampa xadrez rosa e branco, com blusa de alças amarradas nos ombros, babado na barra e short combinando.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -396,13 +408,13 @@
       "imagem_principal": "1000461233.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Conjuntos"
     },
     {
       "id": 15,
-      "nome": "casaco moletom",
+      "nome": "Conjunto infantil amarelo arco-íris",
       "slug": "casaco-moletom-001904",
-      "descricao": "",
+      "descricao": "Conjunto com camiseta amarela estampada com arco-íris e nuvens, acompanhado de short azul-claro com estampa colorida.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -412,13 +424,13 @@
       "imagem_principal": "1000461232.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Conjuntos"
     },
     {
       "id": 14,
-      "nome": "casaco moletom",
+      "nome": "Jardineira jeans com aplique de cachorrinho",
       "slug": "casaco-moletom-001715",
-      "descricao": "",
+      "descricao": "Jardineira infantil jeans clara com aplique de rostinho de cachorrinho e gravatinha na parte frontal. Modelo divertido e confortável.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -428,13 +440,13 @@
       "imagem_principal": "1000461231.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Jardineiras"
     },
     {
       "id": 13,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto infantil dinossauro",
       "slug": "casaco-moletom-pulover",
-      "descricao": "",
+      "descricao": "Conjunto com camiseta branca estampada com dinossauro e bolso decorativo, acompanhado de bermuda verde-oliva.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -444,13 +456,13 @@
       "imagem_principal": "1000461228.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Conjuntos"
     },
     {
       "id": 12,
-      "nome": "Bodies Artesanais",
+      "nome": "Jardineira jeans com cachorrinho",
       "slug": "bodies-artesanais-001323",
-      "descricao": "",
+      "descricao": "Jardineira jeans clara com alças ajustáveis, bolsos frontais e aplique de cachorrinho com gravata-borboleta.",
       "composicao": null,
       "cor": "Rosa",
       "tamanho": "M",
@@ -460,13 +472,13 @@
       "imagem_principal": "1000461222.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Jardineiras"
     },
     {
       "id": 11,
-      "nome": "Bodies Artesanais",
+      "nome": "Conjunto infantil dinossauros",
       "slug": "bodies-artesanais-221953",
-      "descricao": "body bordado a mão ursinha com laço manga curta",
+      "descricao": "Conjunto com camiseta verde-clara estampada com dinossauro e bermuda com estampa de dinossauros. Visual divertido para os pequenos.",
       "composicao": null,
       "cor": "branco",
       "tamanho": "G",
@@ -476,13 +488,13 @@
       "imagem_principal": "1000461221.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Conjuntos"
     },
     {
       "id": 7,
-      "nome": "macacão infantil menina",
+      "nome": "Conjunto infantil dinossauros azul",
       "slug": "macacao-infantil-menina",
-      "descricao": "macacão infantil menina, estampa colorida de laços,\r\ntecido amassado casual com bolso peça única",
+      "descricao": "Conjunto com camiseta azul estampada com dinossauros e bermuda verde-limão. Uma combinação colorida e descontraída.",
       "composicao": null,
       "cor": "Rosa",
       "tamanho": "6-9 M",
@@ -492,13 +504,13 @@
       "imagem_principal": "1000461215.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Conjuntos"
     },
     {
       "id": 5,
-      "nome": "Conjunto cozy pixies",
+      "nome": "Conjunto infantil dinossauro e bolso",
       "slug": "conjunto-piccolo",
-      "descricao": "Conjunto infantil  de duas peças com top pulôver de manga curta, gola redonda , bolso decorativo, estampa dinossauro, calça longa com cintura elástica e punhos",
+      "descricao": "Conjunto com camiseta branca estampada com dinossauro verde e bolso decorativo, acompanhado de bermuda verde-oliva.",
       "composicao": null,
       "cor": "branco,azul",
       "tamanho": "6-9 M",
@@ -508,13 +520,13 @@
       "imagem_principal": "1000461213.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos"
     },
     {
       "id": 4,
-      "nome": "Casaco moletom ursinho",
+      "nome": "Conjunto infantil aventura submarina",
       "slug": "casaco-moletom",
-      "descricao": "casaco moletom gola redonda tricotado macio",
+      "descricao": "Conjunto com camiseta azul-clara estampada com tubarão em traje de mergulho e bermuda laranja. Peças confortáveis para o dia a dia.",
       "composicao": null,
       "cor": "Cinza",
       "tamanho": "9-12 M",
@@ -524,7 +536,7 @@
       "imagem_principal": "1000461212.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos"
     }
   ]
 }
