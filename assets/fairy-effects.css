@@ -1,0 +1,46 @@
+/* Grazia Babys — brilho de conto de fadas, delicado e elegante */
+.hero-editorial{position:relative;isolation:isolate}
+.hero-editorial::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 78% 18%,rgba(255,250,226,.42),transparent 32%),
+    radial-gradient(ellipse at 96% 78%,rgba(255,255,255,.34),transparent 28%),
+    radial-gradient(ellipse at 8% 85%,rgba(255,236,226,.36),transparent 30%);
+}
+.hero-editorial-grid{position:relative;z-index:1}
+.hero-editorial-visual.hero-real-pieces{position:relative}
+.hero-editorial-visual.hero-real-pieces::before{
+  content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.7;
+  background:
+    radial-gradient(circle at 8% 15%,#fff 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 18% 72%,#fff7dc 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 30% 8%,#fff 0 1px,transparent 2px),
+    radial-gradient(circle at 48% 88%,#fff 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 65% 14%,#fff4d2 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 78% 55%,#fff 0 1px,transparent 2px),
+    radial-gradient(circle at 92% 28%,#fff5df 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 88% 90%,#fff 0 1px,transparent 2px);
+  animation:gb-fairy-twinkle 4.8s ease-in-out infinite alternate;
+}
+.hero-editorial-visual.hero-real-pieces::after{
+  content:"✧";position:absolute;z-index:8;pointer-events:none;
+  top:5%;right:5%;color:#fff9e9;font-size:clamp(22px,3vw,38px);
+  text-shadow:0 0 8px rgba(255,255,255,.95),0 0 22px rgba(226,187,129,.75);
+  animation:gb-fairy-float 5.5s ease-in-out infinite;
+}
+.hero-real-pieces .hero-piece{position:relative;z-index:1}
+.hero-real-pieces .hero-piece-dress-blue{z-index:1}
+.hero-real-pieces .hero-piece-dress-black{z-index:1}
+.hero-real-pieces .hero-piece-dog{z-index:1}
+.hero-real-pieces .hero-piece-artisan{z-index:1}
+.hero-real-pieces .hero-piece-pearls{z-index:1}
+.hero-real-pieces .hero-piece-lilac{z-index:1}
+@keyframes gb-fairy-twinkle{0%{opacity:.25;filter:blur(.2px)}50%{opacity:.85}100%{opacity:.4;filter:blur(.5px)}}
+@keyframes gb-fairy-float{0%,100%{transform:translate3d(0,0,0) rotate(-8deg);opacity:.55}50%{transform:translate3d(-7px,9px,0) rotate(8deg);opacity:1}}
+@media(max-width:700px){
+  .hero-editorial-visual.hero-real-pieces::before{opacity:.48}
+  .hero-editorial-visual.hero-real-pieces::after{top:2%;right:4%;font-size:25px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-editorial-visual.hero-real-pieces::before,.hero-editorial-visual.hero-real-pieces::after{animation:none}
+}
