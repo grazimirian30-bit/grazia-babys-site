@@ -136,7 +136,7 @@ function productCard(p){
   const gallery=[...new Set([p.imagem_principal,...(Array.isArray(p.imagens)?p.imagens:[])].filter(Boolean))];
   const promo=Number(p.preco_promocional)>0&&Number(p.preco_promocional)<Number(p.preco);
   const price=promo?Number(p.preco_promocional):Number(p.preco);
-  const priceText=price>0?price.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}):"Preço sob consulta";
+  const priceText=price.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
   const sizeText=p.tamanho?String(p.tamanho):"";
   const sold=p.esgotado===true;
   const photo=p.imagem_principal?'<img class="product-main-photo" src="'+esc(img(p.imagem_principal))+'" alt="'+esc(p.nome)+'" loading="lazy">':'<div class="product-placeholder" aria-label="Foto não cadastrada">Grazia <b>Babys</b></div>';
