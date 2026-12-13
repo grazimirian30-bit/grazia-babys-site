@@ -118,7 +118,7 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 const BASE="./";
 const digits=v=>String(v||"").replace(/\D/g,"");
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img=v=>{if(!v)return "";const s=String(v);if(/^https?:\/\//i.test(s))return s;if(s.startsWith("uploads/"))return "https://grazimirian.pythonanywhere.com/static/"+s.split("/").map(encodeURIComponent).join("/");return (s.startsWith("imagens/")?"":BASE)+s.replace(/^\/+/, "").split("/").map(encodeURIComponent).join("/")};
+const img=v=>{if(!v)return "";const s=String(v);if(/^https?:\/\//i.test(s))return s;if(s.startsWith("uploads/produtos_novos/"))return BASE+"imagens/produtos/"+encodeURIComponent(s.split("/").pop());if(s.startsWith("uploads/capas/"))return BASE+"Gemini_Generated_Image_hs4alzhs4alzhs4a.jpeg";return (s.startsWith("imagens/")?"":BASE)+s.replace(/^\/+/, "").split("/").map(encodeURIComponent).join("/")};
 let all=[]; let activeCategory="todos";
 const pieceType=p=>String(p.categoria||"").trim();
 const categoryOrder=["Conjuntos masculinos","Conjuntos femininos","Blusas bordadas","Blusas básicas","Vestidos","Calças","Shorts","Jardineiras e bodies"];
