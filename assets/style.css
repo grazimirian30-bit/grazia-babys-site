@@ -696,3 +696,26 @@ body{background:var(--gbcream)!important;color:#573c32!important}
 .gb-hero-sparkle{position:absolute;z-index:2;color:#c69b67;pointer-events:none;text-shadow:0 1px 5px rgba(255,255,255,.8)}
 .gb-sparkle-one{top:9%;left:48%;font-size:2rem}.gb-sparkle-two{right:7%;top:48%;font-size:1.5rem}.gb-sparkle-three{left:48%;bottom:8%;font-size:1.6rem}
 @media(max-width:760px){.gb-home-photo.gb-hero-composition{min-height:310px!important;height:310px!important}.gb-home-photo.gb-hero-composition:after{inset:7px}.gb-home-photo.gb-hero-composition .gb-hero-piece{width:49%!important;height:49%!important;padding:2px!important}.gb-home-photo.gb-hero-composition .gb-hero-blue{left:1%!important;top:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-black{right:1%!important;top:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-dog{left:1%!important;bottom:1%!important}.gb-home-photo.gb-hero-composition .gb-hero-pink{right:1%!important;bottom:1%!important}.gb-sparkle-one{top:48%;left:48%;font-size:1.2rem}.gb-sparkle-two{right:4%;top:47%;font-size:1rem}.gb-sparkle-three{left:48%;bottom:47%;font-size:1rem}}
+
+
+/* Capa principal Grazia Babys — banner completo com logo e crianças */
+.gb-home-hero.gb-home-cover{
+  width:100%!important;min-height:0!important;height:auto!important;
+  padding:0!important;margin:0!important;overflow:hidden!important;
+  background:#f4d9d6!important;
+}
+.gb-home-cover .gb-cover-link{
+  display:block!important;width:100%!important;max-width:1600px!important;
+  margin:0 auto!important;line-height:0!important;overflow:hidden!important;
+}
+.gb-home-cover .gb-cover-image{
+  display:block!important;width:100%!important;height:auto!important;
+  max-width:none!important;object-fit:contain!important;object-position:center!important;
+}
+@media(max-width:700px){
+  .gb-home-cover .gb-cover-link{width:100%!important}
+  .gb-home-cover .gb-cover-image{
+    width:100%!important;height:auto!important;max-height:none!important;
+    object-fit:contain!important;object-position:center!important;
+  }
+}
