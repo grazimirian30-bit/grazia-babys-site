@@ -32,19 +32,19 @@
   "categorias": [
     {
       "nome": "Conjuntos masculinos",
-      "descricao": "Conjuntos infantis para meninos",
+      "descricao": "Conjuntos infantis masculinos",
       "icone": "✦",
       "imagem": null
     },
     {
       "nome": "Conjuntos femininos",
-      "descricao": "Conjuntos infantis para meninas",
+      "descricao": "Conjuntos infantis femininos",
       "icone": "♡",
       "imagem": null
     },
     {
       "nome": "Blusas bordadas",
-      "descricao": "Blusas com detalhes bordados e aplicações",
+      "descricao": "Blusas com bordados e aplicações",
       "icone": "✿",
       "imagem": null
     },
@@ -93,7 +93,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461220.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Jardineiras e bodies",
+      "oculto": false
     },
     {
       "id": 9,
@@ -108,7 +109,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461217.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Macacões",
+      "oculto": true
     },
     {
       "id": 8,
@@ -123,7 +125,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461216.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 6,
@@ -138,7 +141,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461214.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 3,
@@ -153,7 +157,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461211.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 2,
@@ -168,7 +173,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461209.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 1,
@@ -183,7 +189,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461208.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 34,
@@ -198,7 +205,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461251.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas artesanais"
+      "categoria": "Blusas artesanais",
+      "oculto": true
     },
     {
       "id": 33,
@@ -207,13 +215,14 @@
       "descricao": "Cadastro provisório. Completar informações pelo painel administrativo.",
       "cor": null,
       "tamanho": null,
-      "preco": 0.0,
+      "preco": 0,
       "preco_promocional": null,
       "estoque": 0,
       "imagem_principal": "uploads/produtos_novos/1000461250.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 32,
@@ -222,13 +231,14 @@
       "descricao": "Cadastro provisório. Completar informações pelo painel administrativo.",
       "cor": null,
       "tamanho": null,
-      "preco": 0.0,
+      "preco": 0,
       "preco_promocional": null,
       "estoque": 0,
       "imagem_principal": "uploads/produtos_novos/1000461249.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 31,
@@ -237,13 +247,14 @@
       "descricao": "Cadastro provisório. Completar informações pelo painel administrativo.",
       "cor": null,
       "tamanho": null,
-      "preco": 0.0,
+      "preco": 0,
       "preco_promocional": null,
       "estoque": 0,
       "imagem_principal": "uploads/produtos_novos/1000461248.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 30,
@@ -252,13 +263,14 @@
       "descricao": "Cadastro provisório. Completar informações pelo painel administrativo.",
       "cor": null,
       "tamanho": null,
-      "preco": 0.0,
+      "preco": 0,
       "preco_promocional": null,
       "estoque": 0,
       "imagem_principal": "uploads/produtos_novos/1000461247.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 29,
@@ -273,7 +285,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461246_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 28,
@@ -288,7 +301,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461245_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Blusas básicas",
+      "oculto": false
     },
     {
       "id": 27,
@@ -303,7 +317,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461244_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos masculinos",
+      "oculto": false
     },
     {
       "id": 26,
@@ -318,7 +333,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461243_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos masculinos",
+      "oculto": false
     },
     {
       "id": 25,
@@ -333,7 +349,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461242_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos masculinos",
+      "oculto": false
     },
     {
       "id": 24,
@@ -348,7 +365,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461241_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos masculinos",
+      "oculto": false
     },
     {
       "id": 23,
@@ -363,7 +381,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461240.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Jardineiras e bodies",
+      "oculto": false
     },
     {
       "id": 22,
@@ -378,7 +397,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461239.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 21,
@@ -393,7 +413,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461238.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     },
     {
       "id": 20,
@@ -408,7 +429,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461237.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Jardineiras e bodies",
+      "oculto": false
     },
     {
       "id": 19,
@@ -423,7 +445,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461236.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos",
+      "oculto": false
     },
     {
       "id": 18,
@@ -438,7 +461,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461235.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos",
+      "oculto": false
     },
     {
       "id": 17,
@@ -453,7 +477,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461234.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos",
+      "oculto": false
     },
     {
       "id": 16,
@@ -468,7 +493,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461233.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 15,
@@ -483,7 +509,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461232.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 14,
@@ -498,7 +525,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461231.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 13,
@@ -513,7 +541,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461228.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "CASACOS",
+      "oculto": true
     },
     {
       "id": 12,
@@ -528,7 +557,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461222.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Jardineiras e bodies",
+      "oculto": false
     },
     {
       "id": 11,
@@ -543,7 +573,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461221.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Jardineiras e bodies",
+      "oculto": false
     },
     {
       "id": 7,
@@ -558,7 +589,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461215.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Macacões"
+      "categoria": "Macacões",
+      "oculto": true
     },
     {
       "id": 5,
@@ -573,7 +605,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461213.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos femininos",
+      "oculto": false
     },
     {
       "id": 4,
@@ -588,7 +621,8 @@
       "imagem_principal": "uploads/produtos_novos/1000461212.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": null,
+      "oculto": true
     }
   ]
 }
