@@ -760,3 +760,25 @@ body{background:var(--gbcream)!important;color:#573c32!important}
  .gb-featured-section .gb-featured-grid{max-width:390px!important;gap:6px!important}
  .gb-featured-section .gb-featured-card{max-width:108px!important}
 }
+
+
+/* Mostrar a criança inteira nas miniaturas, sem cortar nem esticar */
+.gb-featured-section .gb-featured-photo{
+  aspect-ratio:4/5!important;
+  overflow:hidden!important;
+  background:#f5e9df!important;
+}
+.gb-featured-section .gb-featured-photo img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  padding:3px!important;
+}
+@media(max-width:760px){
+  .gb-featured-section .gb-featured-photo{aspect-ratio:4/5!important}
+  .gb-featured-section .gb-featured-photo img{
+    object-fit:contain!important;
+    object-position:center center!important;
+  }
+}
