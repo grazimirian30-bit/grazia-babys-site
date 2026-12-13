@@ -31,34 +31,54 @@
   },
   "categorias": [
     {
-      "nome": "Bodies Artesanais",
-      "descricao": "Peças delicadas com acabamento artesanal",
-      "icone": "🧸",
-      "imagem": "uploads/categorias/7dae242bf4e04bcd81938920df10b272.png"
+      "nome": "Conjuntos masculinos",
+      "descricao": "Conjuntos infantis para meninos",
+      "icone": "👦"
+    },
+    {
+      "nome": "Conjuntos femininos",
+      "descricao": "Conjuntos infantis para meninas",
+      "icone": "🎀"
+    },
+    {
+      "nome": "Blusas bordadas",
+      "descricao": "Blusas com bordados e aplicações artesanais",
+      "icone": "🪡"
+    },
+    {
+      "nome": "Blusas básicas",
+      "descricao": "Blusas infantis para o dia a dia",
+      "icone": "👕"
+    },
+    {
+      "nome": "Vestidos",
+      "descricao": "Vestidos infantis",
+      "icone": "👗"
+    },
+    {
+      "nome": "Calças",
+      "descricao": "Calças infantis",
+      "icone": "👖"
+    },
+    {
+      "nome": "Shorts",
+      "descricao": "Shorts infantis",
+      "icone": "🩳"
+    },
+    {
+      "nome": "Jardineiras",
+      "descricao": "Jardineiras infantis",
+      "icone": "🧸"
+    },
+    {
+      "nome": "Bodies",
+      "descricao": "Bodies infantis",
+      "icone": "♡"
     },
     {
       "nome": "Macacões",
-      "descricao": "Conforto para acompanhar cada momento",
-      "icone": "♡",
-      "imagem": "uploads/categorias/3d0ed8d9df1542278c0585e0ed121ad4.png"
-    },
-    {
-      "nome": "CONJUNTOS",
-      "descricao": "Combinações prontas para um look completo",
-      "icone": "✦",
-      "imagem": "uploads/categorias/f2c02195f66443c0bda33e01e06e8479.png"
-    },
-    {
-      "nome": "Acessórios",
-      "descricao": "Detalhes especiais para completar o visual",
-      "icone": "🎀",
-      "imagem": "img/catalogo/categorias/acessorios.jpg"
-    },
-    {
-      "nome": "CASACOS",
-      "descricao": "Detalhes especiais para completar o visual",
-      "icone": "🎀",
-      "imagem": "uploads/categorias/b0e2440264ea4fbfb3556fb705b430fb.png"
+      "descricao": "Macacões infantis",
+      "icone": "✦"
     }
   ],
   "produtos": [
@@ -76,7 +96,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461220.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Bodies"
     },
     {
       "id": 9,
@@ -268,7 +288,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461241_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas femininas"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 23,
@@ -284,7 +304,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461240.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Jardineiras"
     },
     {
       "id": 22,
@@ -300,7 +320,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461239.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Macacões"
     },
     {
       "id": 21,
@@ -316,7 +336,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461238.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Macacões"
     },
     {
       "id": 20,
@@ -332,7 +352,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461237.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Bodies"
     },
     {
       "id": 19,
@@ -348,7 +368,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461236.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos"
     },
     {
       "id": 18,
@@ -364,7 +384,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461235.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos"
     },
     {
       "id": 17,
@@ -380,7 +400,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461234.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Vestidos"
     },
     {
       "id": 16,
@@ -460,7 +480,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461222.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Bodies"
     },
     {
       "id": 11,
@@ -476,7 +496,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461221.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Bodies Artesanais"
+      "categoria": "Bodies"
     },
     {
       "id": 7,
@@ -508,7 +528,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461213.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 4,
