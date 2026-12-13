@@ -446,7 +446,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": false
     },
     {
       "codigo": "GB-035",
