@@ -71,6 +71,30 @@
       "descricao": "Jardineiras infantis confortáveis e cheias de charme.",
       "icone": "✦",
       "imagem": null
+    },
+    {
+      "nome": "Camisetas",
+      "descricao": "Camisetas infantis básicas e delicadas.",
+      "icone": "♡",
+      "imagem": null
+    },
+    {
+      "nome": "Bodys",
+      "descricao": "Bodys infantis confortáveis para os primeiros meses.",
+      "icone": "🧸",
+      "imagem": null
+    },
+    {
+      "nome": "Calças",
+      "descricao": "Calças e leggings infantis para combinar com diferentes looks.",
+      "icone": "✦",
+      "imagem": null
+    },
+    {
+      "nome": "Shorts",
+      "descricao": "Shorts infantis leves e delicados para o dia a dia.",
+      "icone": "♡",
+      "imagem": null
     }
   ],
   "produtos": [
@@ -479,6 +503,424 @@
       "destaque": 0,
       "promocao": 0,
       "categoria": "Conjuntos"
+    },
+    {
+      "id": 30,
+      "nome": "Vestido jeans com flores",
+      "slug": "peca-1000462182",
+      "descricao": "Vestido jeans azul com flores aplicadas na barra e acabamento franzido.",
+      "composicao": null,
+      "cor": "Azul",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462182.jpg",
+      "imagens": [
+        "1000462182.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 31,
+      "nome": "Camiseta preta com ursinho",
+      "slug": "peca-1000462183",
+      "descricao": "Camiseta infantil preta de manga curta com pequeno aplique de ursinho no peito.",
+      "composicao": null,
+      "cor": "Preto",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462183.jpg",
+      "imagens": [
+        "1000462183.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 32,
+      "nome": "Camiseta caramelo com ursinho",
+      "slug": "peca-1000462184",
+      "descricao": "Camiseta infantil caramelo de manga curta com pequeno aplique de ursinho no peito.",
+      "composicao": null,
+      "cor": "Caramelo",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462184.jpg",
+      "imagens": [
+        "1000462184.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 33,
+      "nome": "Body rosa carneirinho",
+      "slug": "peca-1000462188",
+      "descricao": "Body rosa de manga longa com aplique de carneirinho, detalhes em pompons e laço xadrez.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462188.jpg",
+      "imagens": [
+        "1000462188.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Bodys",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 34,
+      "nome": "Vestido branco de cerejas",
+      "slug": "peca-1000462189",
+      "descricao": "Vestido infantil branco com estampa de cerejas vermelhas e alças finas.",
+      "composicao": null,
+      "cor": "Branco e vermelho",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462189.jpg",
+      "imagens": [
+        "1000462189.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 35,
+      "nome": "Body branco com ursinho",
+      "slug": "peca-1000462190",
+      "descricao": "Body branco de manga curta com aplique central de rosto de ursinho marrom.",
+      "composicao": null,
+      "cor": "Branco",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462190.jpg",
+      "imagens": [
+        "1000462190.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Bodys",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 36,
+      "nome": "Body branco ursinho com laço azul",
+      "slug": "peca-1000462191",
+      "descricao": "Body branco de manga curta com aplique de ursinho marrom e laço azul.",
+      "composicao": null,
+      "cor": "Branco e azul",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462191.jpg",
+      "imagens": [
+        "1000462191.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Bodys",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 37,
+      "nome": "Body branco ursinho com laço rosa",
+      "slug": "peca-1000462192",
+      "descricao": "Body branco de manga curta com aplique de ursinho marrom e laço rosa.",
+      "composicao": null,
+      "cor": "Branco e rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462192.jpg",
+      "imagens": [
+        "1000462192.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Bodys",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 38,
+      "nome": "Jardineira safari verde",
+      "slug": "peca-1000462193",
+      "descricao": "Jardineira verde-clara estampada com animais da selva, usada com camiseta branca.",
+      "composicao": null,
+      "cor": "Verde",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462193.jpg",
+      "imagens": [
+        "1000462193.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Jardineiras",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 39,
+      "nome": "Calça rosa texturizada",
+      "slug": "peca-1000462194",
+      "descricao": "Calça infantil rosa com cós elástico, cordão frontal e punhos franzidos.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462194.jpg",
+      "imagens": [
+        "1000462194.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 40,
+      "nome": "Calça amarela texturizada",
+      "slug": "peca-1000462195",
+      "descricao": "Calça infantil amarela com cós elástico, cordão frontal e punhos franzidos.",
+      "composicao": null,
+      "cor": "Amarelo",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462195.jpg",
+      "imagens": [
+        "1000462195.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 41,
+      "nome": "Short pink com laço",
+      "slug": "peca-1000462199",
+      "descricao": "Short infantil pink com cós elástico e laço aplicado na parte frontal.",
+      "composicao": null,
+      "cor": "Pink",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462199.jpg",
+      "imagens": [
+        "1000462199.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Shorts",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 42,
+      "nome": "Legging rosa estampada de pêssegos",
+      "slug": "peca-1000462200",
+      "descricao": "Legging infantil rosa-clara com estampa de pequenos pêssegos.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462200.jpg",
+      "imagens": [
+        "1000462200.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 43,
+      "nome": "Legging rosa de poá",
+      "slug": "peca-1000462201",
+      "descricao": "Legging infantil rosa-clara com estampa de poás brancos.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462201.jpg",
+      "imagens": [
+        "1000462201.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 44,
+      "nome": "Short rosa-claro com laço",
+      "slug": "peca-1000462202",
+      "descricao": "Short infantil rosa-claro com cós franzido e laço frontal.",
+      "composicao": null,
+      "cor": "Rosa-claro",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462202.jpg",
+      "imagens": [
+        "1000462202.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Shorts",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 45,
+      "nome": "Short rosa texturizado",
+      "slug": "peca-1000462203",
+      "descricao": "Short infantil rosa-claro com textura delicada, cós franzido e laço frontal.",
+      "composicao": null,
+      "cor": "Rosa-claro",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462203.jpg",
+      "imagens": [
+        "1000462203.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Shorts",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 46,
+      "nome": "Calça jeans estampada",
+      "slug": "peca-1000462204",
+      "descricao": "Calça jeans infantil azul-clara com estampas decorativas e detalhes destroyed.",
+      "composicao": null,
+      "cor": "Azul-claro",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462204.jpg",
+      "imagens": [
+        "1000462204.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 47,
+      "nome": "Short amarelo com laço",
+      "slug": "peca-1000462205",
+      "descricao": "Short infantil amarelo-claro com cós elástico e laço frontal.",
+      "composicao": null,
+      "cor": "Amarelo",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462205.jpg",
+      "imagens": [
+        "1000462205.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Shorts",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 48,
+      "nome": "Camiseta preta básica",
+      "slug": "peca-1000462206",
+      "descricao": "Camiseta infantil preta de manga curta com pequeno detalhe aplicado no peito.",
+      "composicao": null,
+      "cor": "Preto",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462206.jpg",
+      "imagens": [
+        "1000462206.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 49,
+      "nome": "Calça azul-clara",
+      "slug": "peca-1000462207",
+      "descricao": "Calça infantil azul-clara com cós elástico e punhos franzidos.",
+      "composicao": null,
+      "cor": "Azul-claro",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462207.jpg",
+      "imagens": [
+        "1000462207.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Calças",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 50,
+      "nome": "Camiseta bege com trevo",
+      "slug": "peca-1000462208",
+      "descricao": "Camiseta infantil bege de manga curta com pequeno aplique de trevo verde no peito.",
+      "composicao": null,
+      "cor": "Bege",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462208.jpg",
+      "imagens": [
+        "1000462208.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "preco": null,
+      "preco_promocional": null
+    },
+    {
+      "id": 51,
+      "nome": "Camiseta branca com trevo",
+      "slug": "peca-1000462209",
+      "descricao": "Camiseta infantil branca de manga curta com pequeno aplique de trevo verde no peito.",
+      "composicao": null,
+      "cor": "Branco",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000462209.jpg",
+      "imagens": [
+        "1000462209.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Camisetas",
+      "preco": null,
+      "preco_promocional": null
     }
   ]
 }
