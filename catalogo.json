@@ -116,9 +116,9 @@
     },
     {
       "id": 8,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto masculino Brooklyn 67",
       "slug": "casaco-moletom-coracoes",
-      "descricao": "Casaco de moletom cozy pixies, rosa chiclete,esmpa de coração",
+      "descricao": "Conjunto infantil masculino com camiseta preta e branca estampada Brooklyn 67 e short combinando.",
       "composicao": null,
       "cor": "branco,rosa chiclete",
       "tamanho": "6-9 M",
@@ -128,13 +128,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461216.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "CASACOS"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 6,
-      "nome": "casaco moletom com babado Schiffy na barra",
+      "nome": "Conjunto masculino camiseta caranguejo",
       "slug": "casaco-moletom-com-babado-schiffy-na-barra",
-      "descricao": "Moletom infantil rosa de manga longa com detalhe de babado, delicado para meia-estação e inverno.",
+      "descricao": "Conjunto infantil masculino com camiseta branca estampada de caranguejo e short terracota.",
       "composicao": null,
       "cor": "Rosa",
       "tamanho": "12-18M",
@@ -144,13 +144,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461214.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 3,
-      "nome": "casaco moletom pulôver",
+      "nome": "Conjunto masculino Skate Board",
       "slug": "casaco-pulover",
-      "descricao": "casaco moletom pulôver ,estampa de coração para meninas, confortável e versátil, fofo ,estilo básico minimalista.\r\nCoração bordado",
+      "descricao": "Conjunto infantil masculino com camiseta preta estampada Skate Board e short verde.",
       "composicao": null,
       "cor": "Branco e rosa",
       "tamanho": "6-9 M",
@@ -160,13 +160,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461211.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 2,
-      "nome": "casaco moletom de corações",
+      "nome": "Conjunto masculino tubarão",
       "slug": "casaco-rosa-babado",
-      "descricao": "Casaco de moletom cozy pixies, rosa ,babado e padrão de coração macio e tricotado",
+      "descricao": "Conjunto infantil masculino com camiseta verde-água estampada de tubarão e short cinza.",
       "composicao": null,
       "cor": "rosa",
       "tamanho": "9-12 M",
@@ -176,7 +176,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461209.jpg",
       "destaque": 1,
       "promocao": 0,
-      "categoria": null
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 1,
@@ -528,7 +528,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461213.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos femininos"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 4,
