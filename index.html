@@ -221,12 +221,17 @@ function renderFeatured(){
 }
 function productCard(p){
   const gallery=[...new Set([p.imagem_principal,...(Array.isArray(p.imagens)?p.imagens:[])].filter(Boolean))];
-  // Preços ocultos no catálogo público; serão inseridos manualmente.
+  // Exibe o preço diretamente no cartão do produto.
   const sold=p.esgotado===true;
+  const priceValue=Number(p.preco_promocional||p.preco);
+  const priceText=Number.isFinite(priceValue)&&priceValue>0
+    ? new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(priceValue)
+    : '';
+  const priceHtml=priceText?'<div class="gb-catalog-price-size"><strong>'+priceText+'</strong></div>':'';
   const photo=p.imagem_principal?'<img class="product-main-photo" src="'+esc(img(p.imagem_principal))+'" alt="'+esc(p.nome)+'" loading="lazy">':'<div class="product-placeholder" aria-label="Foto não cadastrada">Grazia <b>Babys</b></div>';
   const thumbs=gallery.length>1?'<div class="product-gallery-thumbs" aria-label="Outras fotos desta peça">'+gallery.map((src,i)=>'<button type="button" class="gallery-thumb'+(src===p.imagem_principal?' active':'')+'" data-gallery-src="'+esc(img(src))+'" aria-label="Ver foto '+(i+1)+'"><img src="'+esc(img(src))+'" alt="" loading="lazy"></button>').join('')+'</div>':'';
   const imageInfo='';
-  return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+thumbs+'</div><div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
+  return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+thumbs+'</div><div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+priceHtml+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
 }
 function renderCatalog(){const root=document.getElementById("catalogSections");root.innerHTML=groups().map(g=>{const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");const content=g.items.length?g.items.map(productCard).join(""):'<p class="category-empty">Novidades desta categoria em breve.</p>';return `<section class="catalog-category" id="${id}"><div class="catalog-category-title"><span>Coleção</span><h2>${g.name}</h2></div><div class="products-grid">${content}</div></section>`}).join("");bindWhatsApp()}
 let zap="";
