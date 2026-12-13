@@ -1,15 +1,159 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta http-equiv="refresh" content="0;url=https://grazimirian.pythonanywhere.com/login">
-<title>Entrando na área administrativa | Grazia Babys</title>
-<script>window.location.replace("https://grazimirian.pythonanywhere.com/login");</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#fff8f4">
+  <title>Área administrativa | Grazia Babys</title>
+  <link rel="stylesheet" href="admin.css?v=20261213-1">
+  <script src="admin.js?v=20261213-1" defer></script>
 </head>
 <body>
-<p>Redirecionando para o acesso seguro da Grazia Babys...</p>
-<p><a href="https://grazimirian.pythonanywhere.com/login">Clique aqui se não for redirecionada automaticamente.</a></p>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="./" aria-label="Voltar para a vitrine Grazia Babys">
+        <span class="bear" aria-hidden="true">🧸</span>
+        <span><strong>Grazia Babys</strong><small>Área administrativa</small></span>
+      </a>
+      <nav class="top-actions" aria-label="Navegação">
+        <a href="./">← Voltar à vitrine</a>
+        <button id="logoutBtn" class="ghost" type="button" hidden>Sair</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="loginArea" class="login">
+      <div class="login-card">
+        <div class="login-icon" aria-hidden="true">🔐</div>
+        <p class="eyebrow">Acesso restrito</p>
+        <h1>Bem-vinda à sua vitrine</h1>
+        <p>Entre com uma chave de acesso do GitHub autorizada somente para atualizar o catálogo da Grazia Babys. A chave fica apenas nesta aba enquanto você estiver usando o painel.</p>
+        <form id="loginForm">
+          <label for="token">Chave de acesso do GitHub</label>
+          <div class="token-row">
+            <input id="token" name="token" type="password" autocomplete="off" spellcheck="false" placeholder="Cole sua chave aqui" required>
+            <button id="showToken" class="ghost" type="button" aria-label="Mostrar ou ocultar chave">Ver</button>
+          </div>
+          <button id="loginBtn" class="primary full" type="submit">Entrar no painel</button>
+          <p id="loginMessage" class="message" role="status" aria-live="polite" hidden></p>
+        </form>
+        <div class="login-help">
+          <strong>Primeiro acesso?</strong>
+          <p>Crie uma chave <b>Fine-grained personal access token</b> na sua conta GitHub. Selecione apenas o repositório <code>grazia-babys-site</code> e permita <b>Contents: Read and write</b>.</p>
+          <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Abrir a criação da chave no GitHub</a></p>
+          <p class="fineprint">Não envie sua chave para ninguém, não a coloque em fotos ou mensagens e não marque permissões além das indicadas. Se a chave expirar, crie outra.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="dashboard-header">
+        <div>
+          <p class="eyebrow">Seu catálogo, do seu jeito</p>
+          <h1>Gerenciar produtos</h1>
+          <p>Edite preços, tamanhos, fotos e disponibilidade. Depois, publique para atualizar a vitrine.</p>
+        </div>
+        <button id="addBtn" class="primary" type="button">＋ Nova peça</button>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+      <div class="stats" aria-label="Resumo do catálogo">
+        <div><span>Total de peças</span><strong id="statTotal">0</strong></div>
+        <div><span>Disponíveis</span><strong id="statActive">0</strong></div>
+        <div><span>Esgotadas</span><strong id="statSold">0</strong></div>
+        <div><span>Ocultas</span><strong id="statHidden">0</strong></div>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Buscar por nome, categoria, cor ou tamanho" aria-label="Buscar produtos">
+        <select id="filter" aria-label="Filtrar produtos">
+          <option value="all">Todos os produtos</option>
+          <option value="available">Disponíveis</option>
+          <option value="sold">Esgotados</option>
+          <option value="hidden">Ocultos</option>
+        </select>
+        <button id="reloadBtn" class="ghost" type="button">Atualizar lista</button>
+      </div>
+
+      <p id="dirtyNotice" class="dirty-notice" hidden>Você tem alterações ainda não publicadas. Clique em “Publicar alterações” para atualizar a vitrine.</p>
+      <div id="products" class="product-grid" aria-live="polite"></div>
+
+      <div class="footer-actions">
+        <button id="saveBottomBtn" class="primary" type="button" disabled>Publicar alterações</button>
+        <span id="lastSync">Entre para carregar o catálogo.</span>
+      </div>
+    </section>
+
+    <dialog id="editorDialog">
+      <div class="modal">
+        <div class="modal-head">
+          <h2 id="formTitle">Cadastrar nova peça</h2>
+          <button id="closeModalBtn" class="ghost close" type="button" aria-label="Fechar">×</button>
+        </div>
+        <form id="productForm">
+          <input id="editId" type="hidden">
+          <div class="form-grid">
+            <label class="span2">Nome da peça
+              <input id="fName" type="text" maxlength="120" required>
+            </label>
+            <label>Preço (R$)
+              <input id="fPrice" type="number" min="0" step="0.01" inputmode="decimal">
+            </label>
+            <label>Preço promocional (R$)
+              <input id="fPromo" type="number" min="0" step="0.01" inputmode="decimal">
+            </label>
+            <label>Categoria
+              <select id="fCategory">
+                <option>Conjuntos masculinos</option>
+                <option>Conjuntos femininos</option>
+                <option>Blusas bordadas</option>
+                <option>Blusas básicas</option>
+                <option>Blusas artesanais</option>
+                <option>Vestidos</option>
+                <option>Calças</option>
+                <option>Shorts</option>
+                <option>Jardineiras e bodies</option>
+                <option>Macacões</option>
+                <option>CASACOS</option>
+                <option>Outros</option>
+              </select>
+            </label>
+            <label>Tamanho
+              <input id="fSize" type="text" maxlength="40" placeholder="Ex.: 6-9 meses">
+            </label>
+            <label>Cor
+              <input id="fColor" type="text" maxlength="60">
+            </label>
+            <label>Quantidade em estoque
+              <input id="fQty" type="number" min="0" step="1" value="1" inputmode="numeric">
+            </label>
+            <label class="span2">Descrição
+              <textarea id="fDescription" rows="3" maxlength="600"></textarea>
+            </label>
+            <label class="span2">Foto já cadastrada
+              <select id="fImage">
+                <option value="">Manter a foto atual / escolher uma nova abaixo</option>
+              </select>
+            </label>
+            <label class="span2">Adicionar fotos (JPG, PNG ou WebP — até 2 MB cada)
+              <input id="fFile" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+              <small id="galleryInfo"></small>
+            </label>
+          </div>
+          <div class="form-options">
+            <label><input id="fSold" type="checkbox"> Marcar como esgotado</label>
+            <label><input id="fHidden" type="checkbox"> Ocultar da vitrine</label>
+            <label><input id="fFeatured" type="checkbox"> Colocar em destaque</label>
+          </div>
+          <div class="modal-actions">
+            <button id="cancelModalBtn" class="ghost" type="button">Cancelar</button>
+            <button class="primary" type="submit">Salvar produto na lista</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+  </main>
 </body>
 </html>
