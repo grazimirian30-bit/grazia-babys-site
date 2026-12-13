@@ -61,25 +61,25 @@
       "imagem": null
     },
     {
-      "nome": "Conjunto masculino",
+      "nome": "Conjuntos masculinos",
       "descricao": "Conjuntos infantis masculinos para passeios e momentos especiais.",
       "icone": "✦",
       "imagem": null
     },
     {
-      "nome": "Conjunto feminino",
+      "nome": "Conjuntos femininos",
       "descricao": "Conjuntos infantis femininos com detalhes delicados e combinações especiais.",
       "icone": "♡",
       "imagem": null
     },
     {
-      "nome": "Blusa bordada",
+      "nome": "Blusas bordadas",
       "descricao": "Blusas infantis com aplicações e detalhes artesanais.",
       "icone": "🧵",
       "imagem": null
     },
     {
-      "nome": "Blusa básica",
+      "nome": "Blusas básicas",
       "descricao": "Blusas infantis versáteis para o dia a dia.",
       "icone": "♡",
       "imagem": null
@@ -98,7 +98,7 @@
       "imagem_principal": "1000461220.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 9,
@@ -112,7 +112,7 @@
       "imagem_principal": "1000461217.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 8,
@@ -126,7 +126,7 @@
       "imagem_principal": "1000461216.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 6,
@@ -140,7 +140,7 @@
       "imagem_principal": "1000461214.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 3,
@@ -154,7 +154,7 @@
       "imagem_principal": "1000461211.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 2,
@@ -168,7 +168,7 @@
       "imagem_principal": "1000461209.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 1,
@@ -182,7 +182,7 @@
       "imagem_principal": "1000461208.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 29,
@@ -210,7 +210,7 @@
       "imagem_principal": "1000461245.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 27,
@@ -266,7 +266,7 @@
       "imagem_principal": "1000461241.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 23,
@@ -280,7 +280,7 @@
       "imagem_principal": "1000461240.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 22,
@@ -294,7 +294,7 @@
       "imagem_principal": "Coração de Pompons na Camiseta Rosa.png",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 21,
@@ -308,7 +308,7 @@
       "imagem_principal": "1000461238.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 20,
@@ -322,7 +322,7 @@
       "imagem_principal": "1000461237.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 19,
@@ -336,7 +336,7 @@
       "imagem_principal": "1000461236.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 18,
@@ -350,7 +350,7 @@
       "imagem_principal": "1000461235.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 17,
@@ -364,7 +364,7 @@
       "imagem_principal": "1000461234.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 16,
@@ -378,7 +378,7 @@
       "imagem_principal": "1000461233.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 15,
@@ -392,7 +392,7 @@
       "imagem_principal": "1000461232.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 14,
@@ -406,7 +406,7 @@
       "imagem_principal": "1000461231.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 13,
@@ -420,7 +420,7 @@
       "imagem_principal": "1000461228.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 12,
@@ -448,7 +448,7 @@
       "imagem_principal": "1000461221.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 7,
@@ -462,7 +462,7 @@
       "imagem_principal": "1000461215.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 5,
@@ -476,7 +476,7 @@
       "imagem_principal": "1000461213.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 4,
@@ -490,7 +490,7 @@
       "imagem_principal": "1000461212.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto masculino"
+      "categoria": "Conjuntos masculinos"
     },
     {
       "id": 30,
@@ -526,7 +526,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa básica",
+      "categoria": "Blusas básicas",
       "preco": null,
       "preco_promocional": null
     },
@@ -545,7 +545,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa básica",
+      "categoria": "Blusas básicas",
       "preco": null,
       "preco_promocional": null
     },
@@ -849,7 +849,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa básica",
+      "categoria": "Blusas básicas",
       "preco": null,
       "preco_promocional": null
     },
@@ -887,7 +887,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa básica",
+      "categoria": "Blusas básicas",
       "preco": null,
       "preco_promocional": null
     },
@@ -906,7 +906,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa básica",
+      "categoria": "Blusas básicas",
       "preco": null,
       "preco_promocional": null
     },
@@ -922,7 +922,7 @@
       "imagem_principal": "1000461224.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 53,
@@ -936,7 +936,7 @@
       "imagem_principal": "1000461225.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 54,
@@ -950,7 +950,7 @@
       "imagem_principal": "1000461226.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjunto feminino"
+      "categoria": "Conjuntos femininos"
     },
     {
       "id": 55,
@@ -978,7 +978,7 @@
       "imagem_principal": "1000461250.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusa bordada"
+      "categoria": "Blusas bordadas"
     }
   ]
 }
