@@ -34,7 +34,47 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 .hero-no-image .hero-brand-logo{display:block!important;visibility:visible!important;opacity:1!important;width:min(330px,72vw)!important;height:auto!important;max-height:330px!important;object-fit:contain!important;margin:0 auto 16px!important}
 .contact-visual img{display:block!important;visibility:visible!important;opacity:1!important;width:min(100%,360px)!important;height:100%!important;max-height:100%!important;object-fit:contain!important}
 @media(max-width:760px){.site-header .brand-logo img{width:68px!important;height:62px!important}.hero-no-image .hero-brand-logo{width:min(260px,72vw)!important;max-height:260px!important}}
-</style></head>
+</style>
+<style id="gb-fairy-opening-style">
+/* Brilhos delicados na abertura da Grazia Babys */
+#gb-fairy-opening{
+  position:fixed;inset:0;z-index:99999;pointer-events:none;overflow:hidden;
+  display:block;opacity:1;visibility:visible;
+}
+#gb-fairy-opening span{
+  position:absolute;display:block;left:var(--x);top:var(--y);
+  color:var(--sparkle);font-family:Georgia,serif;font-size:var(--size);
+  line-height:1;text-shadow:0 0 7px rgba(255,255,255,.95),0 0 16px currentColor;
+  opacity:0;transform:translate3d(0,18px,0) scale(.45) rotate(0deg);
+  animation:gb-fairy-twinkle 3.8s ease-in-out var(--delay) both;
+}
+#gb-fairy-opening span:nth-child(1){--x:8%;--y:22%;--size:27px;--sparkle:#d9b56f;--delay:.05s}
+#gb-fairy-opening span:nth-child(2){--x:19%;--y:68%;--size:19px;--sparkle:#e9b6c8;--delay:.35s}
+#gb-fairy-opening span:nth-child(3){--x:31%;--y:14%;--size:22px;--sparkle:#fff8df;--delay:.2s}
+#gb-fairy-opening span:nth-child(4){--x:43%;--y:78%;--size:25px;--sparkle:#d9b56f;--delay:.6s}
+#gb-fairy-opening span:nth-child(5){--x:56%;--y:26%;--size:18px;--sparkle:#e9b6c8;--delay:.4s}
+#gb-fairy-opening span:nth-child(6){--x:68%;--y:61%;--size:28px;--sparkle:#fff8df;--delay:.15s}
+#gb-fairy-opening span:nth-child(7){--x:81%;--y:18%;--size:22px;--sparkle:#d9b56f;--delay:.7s}
+#gb-fairy-opening span:nth-child(8){--x:92%;--y:73%;--size:25px;--sparkle:#e9b6c8;--delay:.25s}
+#gb-fairy-opening span:nth-child(9){--x:13%;--y:88%;--size:17px;--sparkle:#fff8df;--delay:.8s}
+#gb-fairy-opening span:nth-child(10){--x:38%;--y:43%;--size:20px;--sparkle:#e9b6c8;--delay:.55s}
+#gb-fairy-opening span:nth-child(11){--x:73%;--y:88%;--size:18px;--sparkle:#d9b56f;--delay:.9s}
+#gb-fairy-opening span:nth-child(12){--x:87%;--y:42%;--size:20px;--sparkle:#fff8df;--delay:.45s}
+#gb-fairy-opening span:nth-child(13){--x:25%;--y:38%;--size:16px;--sparkle:#d9b56f;--delay:1s}
+#gb-fairy-opening span:nth-child(14){--x:62%;--y:10%;--size:17px;--sparkle:#e9b6c8;--delay:.75s}
+@keyframes gb-fairy-twinkle{
+  0%{opacity:0;transform:translate3d(0,18px,0) scale(.35) rotate(-25deg)}
+  22%{opacity:.9}
+  55%{opacity:.75;transform:translate3d(0,-12px,0) scale(1.15) rotate(20deg)}
+  100%{opacity:0;transform:translate3d(0,-42px,0) scale(.65) rotate(45deg)}
+}
+#gb-fairy-opening.is-leaving{opacity:0;transition:opacity .9s ease}
+@media(prefers-reduced-motion:reduce){
+ #gb-fairy-opening span{animation:none;opacity:.35}
+}
+</style>
+
+</head>
 <body>
 <div id="gb-fairy-opening" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
 
