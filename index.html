@@ -114,7 +114,7 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const img=v=>{if(!v)return "";const s=String(v);if(/^https?:\/\//i.test(s))return s;if(s.startsWith("uploads/"))return "https://grazimirian.pythonanywhere.com/static/"+s.split("/").map(encodeURIComponent).join("/");return (s.startsWith("imagens/")?"":BASE)+s.replace(/^\/+/, "").split("/").map(encodeURIComponent).join("/")};
 let all=[]; let activeCategory="todos";
 const pieceType=p=>String(p.categoria||"").trim();
-const categoryOrder=["Conjuntos masculinos","Conjuntos femininos","Blusas bordadas","Blusas básicas","Vestidos","Calças","Shorts","Jardineiras","Bodies"];
+const categoryOrder=["Conjuntos masculinos","Conjuntos femininos","Blusas bordadas","Blusas básicas","Vestidos","Calças","Shorts","Jardineiras e bodies","Peças para identificar"];
 function groups(){return categoryOrder.map(name=>({name,items:all.filter(p=>!p.oculto&&pieceType(p)===name)})).filter(g=>g.items.length)}
 function renderCategoryCovers(){const box=document.getElementById("categoryCovers");const icons={"Vestidos":"♧","Jardineiras":"♧","Conjuntos masculinos":"✦","Conjuntos femininos":"♡","Blusas bordadas":"🧵","Blusas básicas":"♡","Macacões":"♧","Casacos":"✿","Bodys":"♡","Calças":"✦","Shorts":"♡","Acessórios":"🎀","Outros":"✧"};box.innerHTML=groups().map(g=>{const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");return '<a class="gb-category-link" href="#'+id+'"><span class="gb-category-icon">'+(icons[g.name]||"♡")+'</span><b>'+esc(g.name)+'</b></a>'}).join("")+'<a class="gb-category-link" href="#produtos"><span class="gb-category-icon">✧</span><b>Novidades</b></a>'}
 function renderFeatured(){
