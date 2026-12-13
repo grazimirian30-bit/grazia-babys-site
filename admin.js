@@ -14,8 +14,10 @@
   function photo(path){
     const s=String(path||"");
     if(/^https:\/\//i.test(s))return s;
+    if(/^uploads\/produtos_novos\//i.test(s))return new URL("imagens/produtos/"+s.split("/").pop(),location.href).href;
+    if(/^uploads\/capas\//i.test(s))return new URL("Gemini_Generated_Image_hs4alzhs4alzhs4a.jpeg",location.href).href;
     if(/^imagens\//i.test(s)||/^\.?\//.test(s))return new URL(s,location.href).href;
-    if(/^(uploads\/|img\/)/i.test(s))return REMOTE_IMAGES+s;
+    if(/^(img\/)/i.test(s))return REMOTE_IMAGES+s;
     if(/^[a-z0-9_.\/-]+$/i.test(s))return REMOTE_IMAGES+s;
     return "";
   }
