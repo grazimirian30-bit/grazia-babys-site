@@ -719,3 +719,25 @@ body{background:var(--gbcream)!important;color:#573c32!important}
     object-fit:contain!important;object-position:center!important;
   }
 }
+
+
+/* Destaques maiores — fotos das crianças em evidência */
+.gb-featured-section .gb-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;max-width:980px!important;margin:0 auto!important}
+.gb-featured-section .gb-featured-card{padding:12px!important;border-radius:18px!important}
+.gb-featured-section .gb-featured-photo{aspect-ratio:4/5!important;border-radius:13px!important}
+.gb-featured-section .gb-featured-photo img{padding:2px!important;object-fit:cover!important}
+.gb-featured-section .gb-featured-card h3{font-size:1.05rem!important;line-height:1.3!important;margin:12px 5px 5px!important}
+.gb-featured-section .gb-featured-price{font-size:1rem!important;margin:5px 2px 3px!important}
+.gb-featured-section .gb-featured-size{font-size:.88rem!important;margin:3px 2px 8px!important}
+@media(max-width:760px){
+ .gb-featured-section{padding:18px 0 28px!important}
+ .gb-featured-section .gb-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .gb-featured-section .gb-featured-card{padding:7px!important}
+ .gb-featured-section .gb-featured-photo{aspect-ratio:3/4!important}
+ .gb-featured-section .gb-featured-card h3{font-size:.82rem!important;line-height:1.25!important;margin:8px 3px 4px!important;min-height:0!important}
+ .gb-featured-section .gb-featured-price{font-size:.8rem!important}
+ .gb-featured-section .gb-featured-size{font-size:.7rem!important}
+}
+@media(max-width:360px){
+ .gb-featured-section .gb-featured-grid{grid-template-columns:1fr!important;max-width:290px!important}
+}
