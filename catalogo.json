@@ -37,8 +37,7 @@
     "Vestidos",
     "Calças",
     "Shorts",
-    "Jardineiras e bodies",
-    "Peças para identificar"
+    "Jardineiras e bodies"
   ],
   "produtos": [
     {
@@ -307,21 +306,21 @@
     },
     {
       "codigo": "GB-023",
-      "nome": "Blusa branca com gola de pérolas",
-      "categoria": "Blusas bordadas",
-      "descricao": "Blusa infantil branca com gola de pérolas e laço de renda aplicado na parte frontal.",
+      "nome": "Conjunto floral marfim",
+      "categoria": "Conjuntos femininos",
+      "descricao": "Uma combinação floral delicada e coordenada! A blusa marfim sem mangas e o short combinando criam um conjunto charmoso para os dias de passeio.",
       "imagem_principal": "imagens/catalogo_novo/1000461240.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "100% algodão"
     },
     {
       "codigo": "GB-024",
-      "nome": "Blusa rosa com coração de pompons",
+      "nome": "Camiseta lilás com aplicações florais",
       "categoria": "Blusas bordadas",
-      "descricao": "Blusa infantil rosa com aplique de coração em pompons e acabamento rendado nas mangas.",
+      "descricao": "Flores que deixam o visual ainda mais especial! A camiseta lilás com aplicações florais é uma peça delicada, alegre e fácil de combinar.",
       "imagem_principal": "imagens/catalogo_novo/1000461241_lote2.jpg",
       "preco": 0,
       "estoque": 0,
@@ -355,81 +354,81 @@
     },
     {
       "codigo": "GB-027",
-      "nome": "Conjunto feminino blusa de corações e calça preta",
-      "categoria": "Conjuntos femininos",
-      "descricao": "Conjunto infantil com blusa branca de manga longa estampada com corações pretos e calça preta.",
+      "nome": "Vestido preto com laço branco",
+      "categoria": "Vestidos",
+      "descricao": "Um visual clássico com um toque de charme! O vestido preto com mangas brancas bufantes e laço frontal combina contraste e delicadeza em uma única peça.",
       "imagem_principal": "imagens/catalogo_novo/1000461244_lote2.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "Poliéster"
     },
     {
       "codigo": "GB-028",
-      "nome": "Vestido azul-claro com flores aplicadas",
-      "categoria": "Vestidos",
-      "descricao": "Vestido infantil azul-claro com flores brancas aplicadas no busto e saia franzida.",
+      "nome": "Look infantil de corações",
+      "categoria": "Conjuntos femininos",
+      "descricao": "Uma combinação divertida para os dias de brincadeira! A blusa branca de manga longa com estampa de corações acompanha a legging preta, formando um look coordenado.",
       "imagem_principal": "imagens/catalogo_novo/1000461245_lote2.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "100% algodão"
     },
     {
       "codigo": "GB-029",
-      "nome": "Vestido jeans com borboletas",
+      "nome": "Vestido azul com margaridas",
       "categoria": "Vestidos",
-      "descricao": "Vestido infantil jeans azul com aplicações de borboletas e acabamento franzido na barra.",
+      "descricao": "Um jardim de delicadeza em forma de vestido! O azul-claro, as camadas e os bordados de margaridas criam um visual romântico e encantador.",
       "imagem_principal": "imagens/catalogo_novo/1000461246_lote2.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "Poliéster"
     },
     {
       "codigo": "GB-030",
-      "nome": "Vestido preto e branco com laços",
+      "nome": "Vestido jeans com acabamento branco",
       "categoria": "Vestidos",
-      "descricao": "Vestido infantil com parte superior preta, mangas brancas bufantes e saia branca estampada com laços pretos.",
+      "descricao": "Clássico e versátil! O vestido jeans sem mangas recebe acabamento branco e botões, detalhes que valorizam o modelo e deixam o look fácil de combinar.",
       "imagem_principal": "imagens/catalogo_novo/1000461247.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "Poliéster"
     },
     {
       "codigo": "GB-031",
-      "nome": "Vestido jardineira rosa com blusa floral",
+      "nome": "Vestido preto com estampa de laços",
       "categoria": "Vestidos",
-      "descricao": "Look infantil com vestido jardineira rosa de veludo cotelê e blusa de manga longa estampada com pequenas flores.",
+      "descricao": "Um modelo elegante e delicado! O vestido preto e creme com estampa de laços traz um visual charmoso, com contraste suave e estampa graciosa.",
       "imagem_principal": "imagens/catalogo_novo/1000461248.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "Poliéster"
     },
     {
       "codigo": "GB-032",
-      "nome": "Blusa preta com borboleta de pérolas",
-      "categoria": "Blusas bordadas",
-      "descricao": "Blusa infantil preta com aplique de borboleta rosa contornada por pérolas e acabamento de pompons nas mangas.",
+      "nome": "Vestido jardineira rosa com ursinho",
+      "categoria": "Vestidos",
+      "descricao": "Um look muito fofo e cheio de personalidade! A jardineira rosa com alças de ursinho acompanha uma blusa floral, formando uma combinação delicada e coordenada.",
       "imagem_principal": "imagens/catalogo_novo/1000461249.jpg",
       "preco": 0,
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "Poliéster"
     },
     {
       "codigo": "GB-033",
-      "nome": "Blusa coral com flor e pompons",
+      "nome": "Camiseta preta com borboleta e pérolas",
       "categoria": "Blusas bordadas",
-      "descricao": "Blusa infantil coral com flor aplicada no peito e acabamento de pompons nas mangas e na barra.",
+      "descricao": "Um toque especial para um visual moderno! A camiseta preta recebe aplique de borboleta rosa e detalhes de pérolas, criando um contraste delicado e cheio de charme.",
       "imagem_principal": "imagens/catalogo_novo/1000461250.jpg",
       "preco": 0,
       "estoque": 0,
@@ -439,9 +438,9 @@
     },
     {
       "codigo": "GB-034",
-      "nome": "Identificar peça",
-      "categoria": "Peças para identificar",
-      "descricao": "",
+      "nome": "Camiseta pink com pompons e flor",
+      "categoria": "Blusas bordadas",
+      "descricao": "Alegre e delicada, esta camiseta pink combina acabamento de pompons com aplique floral. Um modelo especial para dar cor e personalidade ao look.",
       "imagem_principal": "imagens/catalogo_novo/1000461251.jpg",
       "preco": 0,
       "estoque": 0,
@@ -459,7 +458,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-036",
@@ -471,7 +471,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-037",
@@ -483,7 +484,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-038",
@@ -495,7 +497,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-039",
@@ -507,7 +510,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-040",
@@ -519,7 +523,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-041",
@@ -531,7 +536,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-042",
@@ -543,7 +549,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-043",
@@ -555,7 +562,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-044",
@@ -567,7 +575,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-045",
@@ -579,7 +588,8 @@
       "estoque": 0,
       "cor": "",
       "tamanho": "",
-      "composicao": ""
+      "composicao": "",
+      "oculto": true
     },
     {
       "codigo": "GB-046",
