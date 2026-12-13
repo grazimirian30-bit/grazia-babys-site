@@ -89,6 +89,24 @@
       "descricao": "Conjuntos infantis masculinos para passeios e momentos especiais.",
       "icone": "✦",
       "imagem": null
+    },
+    {
+      "nome": "Conjunto feminino",
+      "descricao": "Conjuntos infantis femininos com detalhes delicados e combinações especiais.",
+      "icone": "♡",
+      "imagem": null
+    },
+    {
+      "nome": "Blusa bordada",
+      "descricao": "Blusas infantis com aplicações e detalhes artesanais.",
+      "icone": "🧵",
+      "imagem": null
+    },
+    {
+      "nome": "Blusa básica",
+      "descricao": "Blusas infantis versáteis para o dia a dia.",
+      "icone": "♡",
+      "imagem": null
     }
   ],
   "produtos": [
