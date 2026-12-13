@@ -182,7 +182,7 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
  .product-card .product-body p.product-composition{font-size:.7rem}
 }
 </style>
-</head>
+<style id="gb-hide-category-shortcuts">#categorias,#categoryCovers,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style></head>
 <body>
 <div id="gb-fairy-opening" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
 
@@ -252,7 +252,7 @@ logoViewer.addEventListener("click",e=>{if(e.target===logoViewer)closeLogoViewer
 
 document.querySelector(".menu-button").onclick=()=>document.querySelector(".main-menu").classList.toggle("open");
 
-fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(data=>{const l=data.loja||{};all=Array.isArray(data.produtos)?data.produtos:[];zap=digits(l.whatsapp);if(l.nome_loja)document.getElementById("nome-loja").textContent=l.nome_loja;if(l.slogan){const s1=document.getElementById("slogan"),s2=document.getElementById("slogan2");if(s1)s1.textContent=l.slogan;if(s2)s2.textContent=l.slogan}if(l.titulo_produtos){const tp=document.getElementById("titulo-produtos");if(tp)tp.textContent=l.titulo_produtos;}if(l.texto_contato)document.getElementById("texto-contato").textContent=l.texto_contato;["whatsapp-contato","whatsapp-floating"].forEach(id=>document.getElementById(id).href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent("Olá! Vim pelo site da Grazia Babys e gostaria de informações sobre as peças."): "#");renderCategoryCovers();renderFeatured();renderCatalog()}).catch(()=>document.getElementById("catalogSections").innerHTML="<p>Não foi possível carregar o catálogo agora.</p>");
+fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(data=>{const l=data.loja||{};all=Array.isArray(data.produtos)?data.produtos:[];zap=digits(l.whatsapp);if(l.nome_loja)document.getElementById("nome-loja").textContent=l.nome_loja;if(l.slogan){const s1=document.getElementById("slogan"),s2=document.getElementById("slogan2");if(s1)s1.textContent=l.slogan;if(s2)s2.textContent=l.slogan}if(l.titulo_produtos){const tp=document.getElementById("titulo-produtos");if(tp)tp.textContent=l.titulo_produtos;}if(l.texto_contato)document.getElementById("texto-contato").textContent=l.texto_contato;["whatsapp-contato","whatsapp-floating"].forEach(id=>document.getElementById(id).href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent("Olá! Vim pelo site da Grazia Babys e gostaria de informações sobre as peças."): "#");renderFeatured();renderCatalog()}).catch(()=>document.getElementById("catalogSections").innerHTML="<p>Não foi possível carregar o catálogo agora.</p>");
 </script><!-- pages-redeploy-2026-10-01 -->
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
 <script id="gb-fairy-opening-script">
