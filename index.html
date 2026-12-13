@@ -134,8 +134,10 @@ function renderFeatured(){
 }
 function productCard(p){
   const gallery=[...new Set([p.imagem_principal,...(Array.isArray(p.imagens)?p.imagens:[])].filter(Boolean))];
-  const promo=Number(p.preco_promocional)>0&&Number(p.preco_promocional)<Number(p.preco);
-  const price=promo?Number(p.preco_promocional):Number(p.preco);
+  const basePrice=Number(p.preco)||0;
+  const promoPrice=Number(p.preco_promocional)||0;
+  const promo=promoPrice>0&&promoPrice<basePrice;
+  const price=promo?promoPrice:basePrice;
   const priceText=price.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
   const sizeText=p.tamanho?String(p.tamanho):"";
   const sold=p.esgotado===true;
