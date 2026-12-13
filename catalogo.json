@@ -208,9 +208,9 @@
     },
     {
       "id": 27,
-      "nome": "conjunto menino",
+      "nome": "Vestido preto com laço branco",
       "slug": "conjunto-menino-003516",
-      "descricao": "Conjunto infantil com camiseta e short, combinação prática e confortável para dias mais quentes.",
+      "descricao": "Vestido infantil preto com mangas bufantes brancas e laço branco na parte frontal.",
       "composicao": null,
       "cor": "",
       "tamanho": "6-9 M",
@@ -220,13 +220,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461244_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 26,
-      "nome": "conjunto menino listrado",
+      "nome": "Vestido branco de corações coloridos",
       "slug": "conjunto-menino-003425",
-      "descricao": "Conjunto infantil masculino com detalhe listrado e estilo casual para um look completo e confortável.",
+      "descricao": "Vestido infantil branco sem mangas, com estampa de pequenos corações coloridos.",
       "composicao": null,
       "cor": "",
       "tamanho": "12-18M",
@@ -236,13 +236,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461243_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 25,
-      "nome": "conjunto menino esportivo",
+      "nome": "Vestido rosa com gola branca",
       "slug": "conjunto-menino-003342",
-      "descricao": "Conjunto infantil preto de inspiração esportiva, com proposta casual, moderna e confortável.",
+      "descricao": "Vestido infantil rosa com mangas bufantes, gola branca e detalhe de laço escuro.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
@@ -252,13 +252,13 @@
       "imagem_principal": "uploads/produtos_novos/1000461242_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Vestidos"
     },
     {
       "id": 24,
-      "nome": "conjunto menino bolso coqueiro",
+      "nome": "Blusa lilás com flores aplicadas",
       "slug": "conjunto-menino",
-      "descricao": "Conjunto infantil de duas peças, prático para montar um look completo, confortável e coordenado.",
+      "descricao": "Blusa infantil lilás de manga curta com aplicação de flores na parte frontal.",
       "composicao": null,
       "cor": "listrado coqueiro",
       "tamanho": "12-18M",
@@ -268,7 +268,7 @@
       "imagem_principal": "uploads/produtos_novos/1000461241_lote2.jpg",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "CONJUNTOS"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 23,
