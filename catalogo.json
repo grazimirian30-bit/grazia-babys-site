@@ -32,20 +32,26 @@
   "categorias": [
     {
       "nome": "Conjuntos masculinos",
-      "descricao": "Combinações infantis para meninos",
+      "descricao": "Conjuntinhos infantis para meninos",
       "icone": "✦",
       "imagem": ""
     },
     {
       "nome": "Conjuntos femininos",
-      "descricao": "Combinações infantis para meninas",
+      "descricao": "Conjuntinhos infantis para meninas",
       "icone": "♡",
       "imagem": ""
     },
     {
-      "nome": "Blusas básicas",
-      "descricao": "Blusas infantis e peças com aplicações",
+      "nome": "Blusas lisas",
+      "descricao": "Blusas básicas e lisas para combinar",
       "icone": "♡",
+      "imagem": ""
+    },
+    {
+      "nome": "Blusas com detalhes",
+      "descricao": "Blusas com aplicações, flores e detalhes delicados",
+      "icone": "✿",
       "imagem": ""
     },
     {
@@ -55,9 +61,9 @@
       "imagem": ""
     },
     {
-      "nome": "Camisetas",
-      "descricao": "Camisetas infantis",
-      "icone": "♡",
+      "nome": "Camisetas estampadas",
+      "descricao": "Camisetas infantis com estampas",
+      "icone": "✧",
       "imagem": ""
     },
     {
@@ -318,27 +324,6 @@
       "categoria": "Conjuntos masculinos"
     },
     {
-      "id": 12,
-      "nome": "Conjunto jardineira jeans com ursinho",
-      "slug": "conjunto-jardineira-jeans-com-ursinho-12",
-      "descricao": "Conjunto infantil com jardineira jeans e camiseta branca com aplique de ursinho.",
-      "composicao": null,
-      "cor": "Rosa",
-      "tamanho": "M",
-      "preco": 59.9,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461222.jpg",
-      "imagens": [
-        "imagens/produtos/1000461222.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Conjuntos masculinos"
-    },
-    {
       "id": 13,
       "nome": "Conjunto amarelo e short estampado",
       "slug": "conjunto-amarelo-e-short-estampado-13",
@@ -402,6 +387,153 @@
       "categoria": "Conjuntos femininos"
     },
     {
+      "id": 28,
+      "nome": "Conjunto blusa de corações e calça",
+      "slug": "conjunto-blusa-de-coracoes-e-calca-28",
+      "descricao": "Conjunto infantil com blusa branca estampada de corações e calça preta.",
+      "composicao": null,
+      "cor": "azul / preto",
+      "tamanho": "12-18M",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461245_lote2.jpg",
+      "imagens": [
+        "imagens/produtos/1000461245_lote2.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
+    },
+    {
+      "id": 32,
+      "nome": "Conjunto blusa e saia rosa",
+      "slug": "conjunto-blusa-e-saia-rosa-32",
+      "descricao": "Conjunto infantil com blusa branca e saia rosa franzida.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461249.jpg",
+      "imagens": [
+        "imagens/produtos/1000461249.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
+    },
+    {
+      "id": 36,
+      "nome": "Camiseta preta básica com bolso",
+      "slug": "camiseta-preta-com-ursinho-36",
+      "descricao": "Camiseta infantil preta com pequeno aplique de ursinho no peito.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462183.jpg",
+      "imagens": [
+        "imagens/produtos/1000462183.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas lisas"
+    },
+    {
+      "id": 37,
+      "nome": "Camiseta caramelo básica",
+      "slug": "camiseta-caramelo-com-ursinho-37",
+      "descricao": "Camiseta infantil em tom caramelo com pequeno aplique de ursinho no peito.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462184.jpg",
+      "imagens": [
+        "imagens/produtos/1000462184.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas lisas"
+    },
+    {
+      "id": 53,
+      "nome": "Camiseta preta lisa",
+      "slug": "camiseta-preta-basica-53",
+      "descricao": "Camiseta infantil preta de manga curta com pequeno detalhe aplicado no peito.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462206.jpg",
+      "imagens": [
+        "imagens/produtos/1000462206.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas lisas"
+    },
+    {
+      "id": 55,
+      "nome": "Camiseta bege lisa",
+      "slug": "camiseta-bege-com-trevo-55",
+      "descricao": "Camiseta infantil bege com pequeno aplique de trevo verde no peito.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462208.jpg",
+      "imagens": [
+        "imagens/produtos/1000462208.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas lisas"
+    },
+    {
+      "id": 56,
+      "nome": "Camiseta branca lisa com pequeno detalhe",
+      "slug": "camiseta-branca-com-trevo-56",
+      "descricao": "Camiseta infantil branca com pequeno aplique de trevo verde no peito.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462209.jpg",
+      "imagens": [
+        "imagens/produtos/1000462209.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas lisas"
+    },
+    {
       "id": 16,
       "nome": "Blusa rosa com aplique",
       "slug": "blusa-rosa-com-aplique-16",
@@ -420,7 +552,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas básicas"
+      "categoria": "Blusas com detalhes"
     },
     {
       "id": 17,
@@ -441,7 +573,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas básicas"
+      "categoria": "Blusas com detalhes"
     },
     {
       "id": 18,
@@ -462,7 +594,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas básicas"
+      "categoria": "Blusas com detalhes"
     },
     {
       "id": 19,
@@ -483,7 +615,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas básicas"
+      "categoria": "Blusas com detalhes"
     },
     {
       "id": 20,
@@ -504,7 +636,70 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas básicas"
+      "categoria": "Blusas com detalhes"
+    },
+    {
+      "id": 22,
+      "nome": "Blusa rosa com aplique de coração",
+      "slug": "blusa-rosa-com-aplique-de-coracao-22",
+      "descricao": "Blusa infantil rosa com aplique decorativo de coração.",
+      "composicao": null,
+      "cor": "Branco e rosa",
+      "tamanho": "18-24M",
+      "preco": 64.9,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461239.jpg",
+      "imagens": [
+        "imagens/produtos/1000461239.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas com detalhes"
+    },
+    {
+      "id": 24,
+      "nome": "Blusa lilás com flores",
+      "slug": "blusa-lilas-com-flores-24",
+      "descricao": "Blusa infantil lilás com aplicações florais.",
+      "composicao": null,
+      "cor": "listrado coqueiro",
+      "tamanho": "12-18M",
+      "preco": 74.9,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461241_lote2.jpg",
+      "imagens": [
+        "imagens/produtos/1000461241_lote2.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas com detalhes"
+    },
+    {
+      "id": 34,
+      "nome": "Blusa pink com flor",
+      "slug": "blusa-pink-com-flor-34",
+      "descricao": "Blusa infantil pink com aplique de flor.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "preco": 49.9,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461251.jpg",
+      "imagens": [
+        "imagens/produtos/1000461251.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas com detalhes"
     },
     {
       "id": 21,
@@ -528,27 +723,6 @@
       "categoria": "Vestidos"
     },
     {
-      "id": 22,
-      "nome": "Blusa rosa com aplique de coração",
-      "slug": "blusa-rosa-com-aplique-de-coracao-22",
-      "descricao": "Blusa infantil rosa com aplique decorativo de coração.",
-      "composicao": null,
-      "cor": "Branco e rosa",
-      "tamanho": "18-24M",
-      "preco": 64.9,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461239.jpg",
-      "imagens": [
-        "imagens/produtos/1000461239.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Blusas básicas"
-    },
-    {
       "id": 23,
       "nome": "Vestido branco com laços",
       "slug": "vestido-branco-com-lacos-23",
@@ -568,27 +742,6 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Vestidos"
-    },
-    {
-      "id": 24,
-      "nome": "Blusa lilás com flores",
-      "slug": "blusa-lilas-com-flores-24",
-      "descricao": "Blusa infantil lilás com aplicações florais.",
-      "composicao": null,
-      "cor": "listrado coqueiro",
-      "tamanho": "12-18M",
-      "preco": 74.9,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461241_lote2.jpg",
-      "imagens": [
-        "imagens/produtos/1000461241_lote2.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Blusas básicas"
     },
     {
       "id": 25,
@@ -654,27 +807,6 @@
       "categoria": "Vestidos"
     },
     {
-      "id": 28,
-      "nome": "Conjunto blusa de corações e calça",
-      "slug": "conjunto-blusa-de-coracoes-e-calca-28",
-      "descricao": "Conjunto infantil com blusa branca estampada de corações e calça preta.",
-      "composicao": null,
-      "cor": "azul / preto",
-      "tamanho": "12-18M",
-      "preco": 29.9,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461245_lote2.jpg",
-      "imagens": [
-        "imagens/produtos/1000461245_lote2.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Conjuntos femininos"
-    },
-    {
       "id": 29,
       "nome": "Vestido azul com babados",
       "slug": "vestido-azul-com-babados-29",
@@ -738,69 +870,6 @@
       "categoria": "Vestidos"
     },
     {
-      "id": 32,
-      "nome": "Conjunto blusa e saia rosa",
-      "slug": "conjunto-blusa-e-saia-rosa-32",
-      "descricao": "Conjunto infantil com blusa branca e saia rosa franzida.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461249.jpg",
-      "imagens": [
-        "imagens/produtos/1000461249.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Conjuntos femininos"
-    },
-    {
-      "id": 33,
-      "nome": "Camiseta preta com borboleta",
-      "slug": "camiseta-preta-com-borboleta-33",
-      "descricao": "Camiseta infantil preta com aplique grande de borboleta rosa.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461250.jpg",
-      "imagens": [
-        "imagens/produtos/1000461250.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Camisetas"
-    },
-    {
-      "id": 34,
-      "nome": "Blusa pink com flor",
-      "slug": "blusa-pink-com-flor-34",
-      "descricao": "Blusa infantil pink com aplique de flor.",
-      "composicao": null,
-      "cor": "Rosa",
-      "tamanho": "",
-      "preco": 49.9,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461251.jpg",
-      "imagens": [
-        "imagens/produtos/1000461251.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Blusas básicas"
-    },
-    {
       "id": 35,
       "nome": "Vestido jeans com flores",
       "slug": "vestido-jeans-com-flores-35",
@@ -822,46 +891,46 @@
       "categoria": "Vestidos"
     },
     {
-      "id": 36,
-      "nome": "Camiseta preta com ursinho",
-      "slug": "camiseta-preta-com-ursinho-36",
-      "descricao": "Camiseta infantil preta com pequeno aplique de ursinho no peito.",
+      "id": 39,
+      "nome": "Vestido branco de cerejas",
+      "slug": "vestido-branco-de-cerejas-39",
+      "descricao": "Vestido branco com estampa de cerejas vermelhas e alças finas.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
       "preco": null,
       "preco_promocional": null,
       "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462183.jpg",
+      "imagem_principal": "imagens/produtos/1000462189.jpg",
       "imagens": [
-        "imagens/produtos/1000462183.jpg"
+        "imagens/produtos/1000462189.jpg"
       ],
       "destaque": 0,
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Camisetas"
+      "categoria": "Vestidos"
     },
     {
-      "id": 37,
-      "nome": "Camiseta caramelo com ursinho",
-      "slug": "camiseta-caramelo-com-ursinho-37",
-      "descricao": "Camiseta infantil em tom caramelo com pequeno aplique de ursinho no peito.",
+      "id": 33,
+      "nome": "Camiseta preta com borboleta",
+      "slug": "camiseta-preta-com-borboleta-33",
+      "descricao": "Camiseta infantil preta com aplique grande de borboleta rosa.",
       "composicao": null,
       "cor": "",
       "tamanho": "",
       "preco": null,
       "preco_promocional": null,
       "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462184.jpg",
+      "imagem_principal": "imagens/produtos/1000461250.jpg",
       "imagens": [
-        "imagens/produtos/1000462184.jpg"
+        "imagens/produtos/1000461250.jpg"
       ],
       "destaque": 0,
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Camisetas"
+      "categoria": "Camisetas estampadas"
     },
     {
       "id": 38,
@@ -883,27 +952,6 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Bodys"
-    },
-    {
-      "id": 39,
-      "nome": "Vestido branco de cerejas",
-      "slug": "vestido-branco-de-cerejas-39",
-      "descricao": "Vestido branco com estampa de cerejas vermelhas e alças finas.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462189.jpg",
-      "imagens": [
-        "imagens/produtos/1000462189.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Vestidos"
     },
     {
       "id": 40,
@@ -969,6 +1017,27 @@
       "categoria": "Bodys"
     },
     {
+      "id": 12,
+      "nome": "Conjunto jardineira jeans com ursinho",
+      "slug": "conjunto-jardineira-jeans-com-ursinho-12",
+      "descricao": "Conjunto infantil com jardineira jeans e camiseta branca com aplique de ursinho.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "M",
+      "preco": 59.9,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461222.jpg",
+      "imagens": [
+        "imagens/produtos/1000461222.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Jardineiras"
+    },
+    {
       "id": 43,
       "nome": "Jardineira safari verde",
       "slug": "jardineira-safari-verde-43",
@@ -1032,27 +1101,6 @@
       "categoria": "Calças"
     },
     {
-      "id": 46,
-      "nome": "Short pink com laço",
-      "slug": "short-pink-com-laco-46",
-      "descricao": "Short infantil pink com cós elástico e laço aplicado na parte frontal.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462199.jpg",
-      "imagens": [
-        "imagens/produtos/1000462199.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Shorts"
-    },
-    {
       "id": 47,
       "nome": "Legging rosa pêssego",
       "slug": "legging-rosa-pessego-47",
@@ -1093,6 +1141,69 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Calças"
+    },
+    {
+      "id": 51,
+      "nome": "Calça jeans estampada",
+      "slug": "calca-jeans-estampada-51",
+      "descricao": "Calça jeans infantil azul-clara com estampas decorativas e detalhes destroyed.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462204.jpg",
+      "imagens": [
+        "imagens/produtos/1000462204.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Calças"
+    },
+    {
+      "id": 54,
+      "nome": "Calça azul-clara",
+      "slug": "calca-azul-clara-54",
+      "descricao": "Calça infantil azul-clara com cós elástico e punhos franzidos.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462207.jpg",
+      "imagens": [
+        "imagens/produtos/1000462207.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Calças"
+    },
+    {
+      "id": 46,
+      "nome": "Short pink com laço",
+      "slug": "short-pink-com-laco-46",
+      "descricao": "Short infantil pink com cós elástico e laço aplicado na parte frontal.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000462199.jpg",
+      "imagens": [
+        "imagens/produtos/1000462199.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Shorts"
     },
     {
       "id": 49,
@@ -1137,27 +1248,6 @@
       "categoria": "Shorts"
     },
     {
-      "id": 51,
-      "nome": "Calça jeans estampada",
-      "slug": "calca-jeans-estampada-51",
-      "descricao": "Calça jeans infantil azul-clara com estampas decorativas e detalhes destroyed.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462204.jpg",
-      "imagens": [
-        "imagens/produtos/1000462204.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Calças"
-    },
-    {
       "id": 52,
       "nome": "Short amarelo com laço",
       "slug": "short-amarelo-com-laco-52",
@@ -1177,90 +1267,6 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Shorts"
-    },
-    {
-      "id": 53,
-      "nome": "Camiseta preta básica",
-      "slug": "camiseta-preta-basica-53",
-      "descricao": "Camiseta infantil preta de manga curta com pequeno detalhe aplicado no peito.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462206.jpg",
-      "imagens": [
-        "imagens/produtos/1000462206.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Camisetas"
-    },
-    {
-      "id": 54,
-      "nome": "Calça azul-clara",
-      "slug": "calca-azul-clara-54",
-      "descricao": "Calça infantil azul-clara com cós elástico e punhos franzidos.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462207.jpg",
-      "imagens": [
-        "imagens/produtos/1000462207.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Calças"
-    },
-    {
-      "id": 55,
-      "nome": "Camiseta bege com trevo",
-      "slug": "camiseta-bege-com-trevo-55",
-      "descricao": "Camiseta infantil bege com pequeno aplique de trevo verde no peito.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462208.jpg",
-      "imagens": [
-        "imagens/produtos/1000462208.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Camisetas"
-    },
-    {
-      "id": 56,
-      "nome": "Camiseta branca com trevo",
-      "slug": "camiseta-branca-com-trevo-56",
-      "descricao": "Camiseta infantil branca com pequeno aplique de trevo verde no peito.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000462209.jpg",
-      "imagens": [
-        "imagens/produtos/1000462209.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Camisetas"
     }
   ]
 }
