@@ -101,6 +101,67 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 .gb-photo-info span{font-weight:700;white-space:nowrap}
 @media(max-width:480px){.gb-photo-info{left:7px;right:7px;bottom:7px;padding:7px 8px;font-size:.78rem}.gb-photo-info strong{font-size:.9rem}}
 </style>
+<style id="gb-featured-final-layout">
+/* Destaques: cinco fotos alinhadas, sem cortar os bebês */
+.gb-featured-section{padding:22px 0 30px!important;background:#fff8f1!important}
+.gb-featured-section .gb-featured-grid{
+  display:grid!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  align-items:start!important;
+  justify-items:center!important;
+  gap:12px!important;
+  width:100%!important;
+  max-width:1120px!important;
+  margin:0 auto!important;
+}
+.gb-featured-section .gb-featured-card{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  padding:5px!important;
+  margin:0!important;
+  border:1px solid #ead8cb!important;
+  border-radius:13px!important;
+  background:#fffaf5!important;
+  box-shadow:0 3px 10px rgba(100,66,49,.07)!important;
+}
+.gb-featured-section .gb-featured-photo{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:4/5!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:9px!important;
+  background:#f5e9df!important;
+}
+.gb-featured-section .gb-featured-photo img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  padding:5px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.gb-featured-section .gb-featured-card h3,
+.gb-featured-section .gb-featured-description,
+.gb-featured-section .gb-featured-meta,
+.gb-featured-section .gb-featured-price,
+.gb-featured-section .gb-featured-size{display:none!important}
+@media(max-width:900px){
+ .gb-featured-section .gb-featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:650px!important;gap:10px!important}
+}
+@media(max-width:600px){
+ .gb-featured-section{padding:16px 0 22px!important}
+ .gb-featured-section .gb-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:440px!important;gap:10px!important}
+ .gb-featured-section .gb-featured-card{padding:4px!important}
+ .gb-featured-section .gb-featured-photo{aspect-ratio:4/5!important}
+ .gb-featured-section .gb-featured-photo img{padding:3px!important}
+ .gb-featured-section .gb-featured-card:nth-child(5){grid-column:1/-1!important;width:calc(50% - 5px)!important}
+}
+</style>
 </head>
 <body>
 <div id="gb-fairy-opening" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
