@@ -108,7 +108,7 @@ function renderFeatured(){
   ];
   const root=document.getElementById("featuredProducts");
   root.innerHTML=looks.map(look=>{
-    const photo="https://grazimirian30-bit.github.io/grazia-babys-site/"+look.file.split("/").map(encodeURIComponent).join("/");
+    const photo="https://raw.githubusercontent.com/grazimirian30-bit/grazia-babys-site/main/"+look.file.split("/").map(encodeURIComponent).join("/")+"?v=20261213";
     return '<article class="gb-featured-card"><button class="gb-featured-photo" type="button" data-featured-zoom="'+esc(photo)+'" aria-label="Ampliar '+esc(look.title)+'"><img src="'+esc(photo)+'" alt="'+esc(look.title)+': '+esc(look.description)+'" loading="eager" onerror="this.closest(\'.gb-featured-card\').classList.add(\'image-missing\')"></button><h3>'+esc(look.title)+'</h3><p class="gb-featured-description">'+esc(look.description)+'</p><div class="gb-featured-meta"><span>Preço e tamanho: consulte a peça no catálogo.</span></div></article>';
   }).join("");
 }
