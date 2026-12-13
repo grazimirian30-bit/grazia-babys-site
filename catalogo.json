@@ -73,9 +73,9 @@
       "imagem": null
     },
     {
-      "nome": "Blusas bordadas",
-      "descricao": "Blusas infantis com aplicações e detalhes artesanais.",
-      "icone": "🧵",
+      "nome": "Blusas femininas",
+      "descricao": "Blusas infantis femininas com aplicações, bordados e detalhes artesanais.",
+      "icone": "♡",
       "imagem": null
     },
     {
@@ -266,7 +266,7 @@
       "imagem_principal": "1000461241.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 23,
@@ -294,7 +294,7 @@
       "imagem_principal": "Coração de Pompons na Camiseta Rosa.png",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 21,
@@ -308,7 +308,7 @@
       "imagem_principal": "1000461238.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 20,
@@ -322,7 +322,7 @@
       "imagem_principal": "1000461237.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 19,
@@ -336,7 +336,7 @@
       "imagem_principal": "1000461236.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 18,
@@ -350,7 +350,7 @@
       "imagem_principal": "1000461235.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 17,
@@ -364,7 +364,7 @@
       "imagem_principal": "1000461234.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 16,
@@ -378,7 +378,7 @@
       "imagem_principal": "1000461233.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     },
     {
       "id": 15,
@@ -978,7 +978,7 @@
       "imagem_principal": "1000461250.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas bordadas"
+      "categoria": "Blusas femininas"
     }
   ]
 }
