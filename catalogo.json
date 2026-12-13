@@ -31,12 +31,6 @@
   },
   "categorias": [
     {
-      "nome": "Blusas Artesanais",
-      "descricao": "Peças delicadas com acabamento artesanal",
-      "icone": "🧸",
-      "imagem": "uploads/categorias/7dae242bf4e04bcd81938920df10b272.png"
-    },
-    {
       "nome": "Macacões",
       "descricao": "Conforto para acompanhar cada momento",
       "icone": "♡",
@@ -73,12 +67,6 @@
       "imagem": null
     },
     {
-      "nome": "Camisetas",
-      "descricao": "Camisetas infantis básicas e delicadas.",
-      "icone": "♡",
-      "imagem": null
-    },
-    {
       "nome": "Bodys",
       "descricao": "Bodys infantis confortáveis para os primeiros meses.",
       "icone": "🧸",
@@ -95,6 +83,12 @@
       "descricao": "Shorts infantis leves e delicados para o dia a dia.",
       "icone": "♡",
       "imagem": null
+    },
+    {
+      "name": "Conjunto masculino",
+      "descricao": "Conjuntos infantis masculinos para passeios e momentos especiais.",
+      "icone": "✦",
+      "imagem": null
     }
   ],
   "produtos": [
@@ -110,7 +104,7 @@
       "imagem_principal": "1000461220.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 9,
@@ -124,7 +118,7 @@
       "imagem_principal": "1000461217.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 8,
@@ -138,7 +132,7 @@
       "imagem_principal": "1000461216.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 6,
@@ -152,7 +146,7 @@
       "imagem_principal": "1000461214.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 3,
@@ -166,7 +160,7 @@
       "imagem_principal": "1000461211.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 2,
@@ -180,7 +174,7 @@
       "imagem_principal": "1000461209.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 1,
@@ -194,7 +188,7 @@
       "imagem_principal": "1000461208.webp",
       "destaque": 1,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 29,
@@ -222,7 +216,7 @@
       "imagem_principal": "1000461245.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto feminino"
     },
     {
       "id": 27,
@@ -278,7 +272,7 @@
       "imagem_principal": "1000461241.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 23,
@@ -292,7 +286,7 @@
       "imagem_principal": "1000461240.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto feminino"
     },
     {
       "id": 22,
@@ -306,7 +300,7 @@
       "imagem_principal": "1000461239.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 21,
@@ -320,7 +314,7 @@
       "imagem_principal": "1000461238.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 20,
@@ -334,7 +328,7 @@
       "imagem_principal": "1000461237.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 19,
@@ -348,7 +342,7 @@
       "imagem_principal": "1000461236.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 18,
@@ -362,7 +356,7 @@
       "imagem_principal": "1000461235.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 17,
@@ -376,7 +370,7 @@
       "imagem_principal": "1000461234.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 16,
@@ -390,7 +384,7 @@
       "imagem_principal": "1000461233.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Blusas Artesanais"
+      "categoria": "Blusa bordada"
     },
     {
       "id": 15,
@@ -404,7 +398,7 @@
       "imagem_principal": "1000461232.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto feminino"
     },
     {
       "id": 14,
@@ -418,7 +412,7 @@
       "imagem_principal": "1000461231.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto feminino"
     },
     {
       "id": 13,
@@ -432,7 +426,7 @@
       "imagem_principal": "1000461228.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto feminino"
     },
     {
       "id": 12,
@@ -460,7 +454,7 @@
       "imagem_principal": "1000461221.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 7,
@@ -474,7 +468,7 @@
       "imagem_principal": "1000461215.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 5,
@@ -488,7 +482,7 @@
       "imagem_principal": "1000461213.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 4,
@@ -502,7 +496,7 @@
       "imagem_principal": "1000461212.webp",
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Conjuntos"
+      "categoria": "Conjunto masculino"
     },
     {
       "id": 30,
@@ -538,7 +532,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas",
+      "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
     },
@@ -557,7 +551,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas",
+      "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
     },
@@ -861,7 +855,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas",
+      "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
     },
@@ -899,7 +893,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas",
+      "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
     },
@@ -918,7 +912,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "categoria": "Camisetas",
+      "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
     }
