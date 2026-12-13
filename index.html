@@ -182,7 +182,7 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
  .product-card .product-body p.product-composition{font-size:.7rem}
 }
 </style>
-<style id="gb-hide-category-shortcuts">#categorias,#categoryCovers,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style></head>
+<style id="gb-hide-category-shortcuts">#categorias,#categoryCovers,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style><style id="gb-catalog-size-inline">.gb-catalog-price-size{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px!important}.gb-catalog-price-size .gb-catalog-size{display:inline-block;color:#765d50;font-size:.82rem;font-weight:700;line-height:1.2}@media(max-width:620px){.gb-catalog-price-size{gap:6px!important}.gb-catalog-price-size .gb-catalog-size{font-size:.72rem}}</style></head>
 <body>
 <div id="gb-fairy-opening" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
 
@@ -227,7 +227,10 @@ function productCard(p){
   const priceText=Number.isFinite(priceValue)&&priceValue>0
     ? new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(priceValue)
     : '';
-  const priceHtml=priceText?'<div class="gb-catalog-price-size"><strong>'+priceText+'</strong></div>':'';
+  const sizeText=String(p.tamanho||'').trim();
+  const priceHtml=(priceText||sizeText)
+    ? '<div class="gb-catalog-price-size">'+(priceText?'<strong>'+priceText+'</strong>':'')+(sizeText?'<span class="gb-catalog-size">Tam.: '+esc(sizeText)+'</span>':'')+'</div>'
+    : '';
   const photo=p.imagem_principal?'<img class="product-main-photo" src="'+esc(img(p.imagem_principal))+'" alt="'+esc(p.nome)+'" loading="lazy">':'<div class="product-placeholder" aria-label="Foto não cadastrada">Grazia <b>Babys</b></div>';
   const thumbs=gallery.length>1?'<div class="product-gallery-thumbs" aria-label="Outras fotos desta peça">'+gallery.map((src,i)=>'<button type="button" class="gallery-thumb'+(src===p.imagem_principal?' active':'')+'" data-gallery-src="'+esc(img(src))+'" aria-label="Ver foto '+(i+1)+'"><img src="'+esc(img(src))+'" alt="" loading="lazy"></button>').join('')+'</div>':'';
   const imageInfo='';
