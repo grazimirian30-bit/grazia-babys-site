@@ -31,30 +31,6 @@
   },
   "categorias": [
     {
-      "nome": "Macacões",
-      "descricao": "Conforto para acompanhar cada momento",
-      "icone": "♡",
-      "imagem": "uploads/categorias/3d0ed8d9df1542278c0585e0ed121ad4.png"
-    },
-    {
-      "nome": "Conjuntos",
-      "descricao": "Combinações prontas para um look completo",
-      "icone": "✦",
-      "imagem": "uploads/categorias/f2c02195f66443c0bda33e01e06e8479.png"
-    },
-    {
-      "nome": "Acessórios",
-      "descricao": "Detalhes especiais para completar o visual",
-      "icone": "🎀",
-      "imagem": "img/catalogo/categorias/acessorios.jpg"
-    },
-    {
-      "nome": "Casacos",
-      "descricao": "Detalhes especiais para completar o visual",
-      "icone": "🎀",
-      "imagem": "uploads/categorias/b0e2440264ea4fbfb3556fb705b430fb.png"
-    },
-    {
       "nome": "Vestidos",
       "descricao": "Vestidos infantis delicados para diferentes ocasiões.",
       "icone": "♡",
@@ -933,6 +909,76 @@
       "categoria": "Blusa básica",
       "preco": null,
       "preco_promocional": null
+    },
+    {
+      "id": 52,
+      "nome": "Conjunto feminino Summer Vibes",
+      "slug": "conjunto-feminino-summer-vibes",
+      "descricao": "Conjunto infantil com camiseta azul-marinho estampada com lhama e short pink com cordão azul-marinho.",
+      "composicao": null,
+      "cor": "Azul-marinho e pink",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000461224.jpg",
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Conjunto feminino"
+    },
+    {
+      "id": 53,
+      "nome": "Conjunto feminino Be You",
+      "slug": "conjunto-feminino-be-you",
+      "descricao": "Conjunto infantil com camiseta azul-marinho estampada com cachorrinho e frase Be You, acompanhado de bermuda cinza.",
+      "composicao": null,
+      "cor": "Azul-marinho e cinza",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000461225 - Copia.jpg",
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Conjunto feminino"
+    },
+    {
+      "id": 54,
+      "nome": "Conjunto feminino Wild Cowgirl",
+      "slug": "conjunto-feminino-wild-cowgirl",
+      "descricao": "Conjunto infantil com camiseta azul-turquesa estampada com tema cowgirl e bermuda preta.",
+      "composicao": null,
+      "cor": "Azul-turquesa e preto",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000461226.jpg",
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Conjunto feminino"
+    },
+    {
+      "id": 55,
+      "nome": "Vestido rosa com ursinhos",
+      "slug": "vestido-rosa-ursinhos",
+      "descricao": "Vestido infantil rosa texturizado com babado na barra, alças com detalhes de ursinhos e blusa de manga longa estampada como composição visual.",
+      "composicao": null,
+      "cor": "Rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000461249.jpg",
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Vestidos"
+    },
+    {
+      "id": 56,
+      "nome": "Blusa preta bordada com borboleta",
+      "slug": "blusa-preta-borboleta-perolas",
+      "descricao": "Blusa infantil preta com aplicação central de borboleta rosa contornada por pérolas e acabamento de pompons nas mangas.",
+      "composicao": null,
+      "cor": "Preto e rosa",
+      "tamanho": "",
+      "estoque": 0,
+      "imagem_principal": "1000461250.jpg",
+      "destaque": 0,
+      "promocao": 0,
+      "categoria": "Blusa bordada"
     }
   ]
 }
