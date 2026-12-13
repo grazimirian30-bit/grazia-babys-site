@@ -681,6 +681,27 @@
       "categoria": "Blusas bordadas femininas"
     },
     {
+      "id": 33,
+      "nome": "Blusa preta feminina com borboleta bordada",
+      "slug": "blusa-preta-feminina-borboleta-bordada-33",
+      "descricao": "Blusa infantil preta para menina com detalhe de borboleta bordada.",
+      "composicao": null,
+      "cor": "",
+      "tamanho": "",
+      "preco": null,
+      "preco_promocional": null,
+      "estoque": 0,
+      "imagem_principal": "imagens/produtos/1000461250.jpg",
+      "imagens": [
+        "imagens/produtos/1000461250.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Blusas bordadas femininas"
+    },
+    {
       "id": 34,
       "nome": "Blusa pink com flor",
       "slug": "blusa-pink-com-flor-34",
@@ -910,27 +931,6 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Vestidos"
-    },
-    {
-      "id": 33,
-      "nome": "Camiseta preta com borboleta",
-      "slug": "camiseta-preta-com-borboleta-33",
-      "descricao": "Camiseta infantil preta com aplique grande de borboleta rosa.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": null,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461250.jpg",
-      "imagens": [
-        "imagens/produtos/1000461250.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Camisetas estampadas"
     },
     {
       "id": 38,
