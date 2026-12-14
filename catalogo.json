@@ -88,10 +88,10 @@
   "produtos": [
     {
       "id": 66,
-      "nome": "Vestido",
+      "nome": "Vestido coração",
       "preco": 54.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Vestidos",
       "tamanho": "10 anos",
       "cor": "",
       "descricao": "",
