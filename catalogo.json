@@ -93,6 +93,27 @@
   ],
   "produtos": [
     {
+      "id": 61,
+      "nome": "Conjunto camiseta branca e short azul",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/61-1797247605163-kdpey2.jpg",
+      "imagens": [
+        "imagens/produtos/61-1797247605163-kdpey2.jpg",
+        "imagens/produtos/61-1797247608383-74htl1.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-61",
+      "promocao": 0
+    },
+    {
       "id": 1,
       "nome": "Conjunto camiseta branca e short azul",
       "slug": "conjunto-camiseta-branca-e-short-azul-01",
