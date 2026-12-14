@@ -575,7 +575,7 @@
       "composicao": null,
       "cor": "",
       "tamanho": "3 anos",
-      "preco": 39.9,
+      "preco": 49.9,
       "preco_promocional": null,
       "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461233.jpg",
@@ -586,7 +586,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 17,
@@ -607,7 +607,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 18,
@@ -628,7 +628,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 19,
@@ -649,7 +649,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 20,
@@ -670,7 +670,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 22,
@@ -691,7 +691,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 24,
@@ -712,7 +712,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 33,
@@ -733,7 +733,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Blusas bordadas femininas"
     },
     {
       "id": 34,
