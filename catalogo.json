@@ -1139,7 +1139,7 @@
       "cor": "Rosa",
       "tamanho": "M",
       "preco": 54.9,
-      "preco_promocional": null,
+      "preco_promocional": 49.9,
       "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461222.jpg",
       "imagens": [
@@ -1149,7 +1149,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Outros"
     },
     {
       "id": 43,
