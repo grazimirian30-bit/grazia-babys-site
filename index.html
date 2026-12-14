@@ -245,12 +245,15 @@ function bindWhatsApp(){document.querySelectorAll(".wa-product").forEach(a=>{if(
 
 const logoViewer=document.getElementById("logoViewer");
 const viewerImage=logoViewer.querySelector("img");
-const openImageViewer=(img)=>{if(!img||!img.src)return;viewerImage.src=img.currentSrc||img.src;viewerImage.alt=img.alt||"Imagem ampliada";logoViewer.classList.add("is-open");logoViewer.setAttribute("aria-hidden","false");document.body.classList.add("logo-viewer-open")};
-const closeLogoViewer=()=>{logoViewer.classList.remove("is-open");logoViewer.setAttribute("aria-hidden","true");document.body.classList.remove("logo-viewer-open")};
+const openImageViewer=(img)=>{if(!img||!img.src)return;viewerImage.src=img.currentSrc||img.src;viewerImage.alt=img.alt||"Imagem ampliada";logoViewer.classList.add("is-open");logoViewer.setAttribute("aria-hidden","false");document.body.classList.add("logo-viewer-open");openViewerHistory()};
+let viewerHistoryOpen=false;
+const closeLogoViewer=()=>{logoViewer.classList.remove("is-open");logoViewer.setAttribute("aria-hidden","true");document.body.classList.remove("logo-viewer-open");viewerHistoryOpen=false};
+const openViewerHistory=()=>{if(viewerHistoryOpen)return;viewerHistoryOpen=true;history.pushState({...history.state,graziaImageViewer:true},"","#imagem-ampliada")};
+window.addEventListener("popstate",()=>{if(logoViewer.classList.contains("is-open"))closeLogoViewer()});
 document.querySelectorAll(".brand-logo img,.hero-brand-logo,.contact-visual img").forEach(img=>{img.classList.add("zoomable-logo");img.setAttribute("tabindex","0");img.setAttribute("role","button");img.setAttribute("aria-label","Ampliar imagem");});
-document.addEventListener("click",e=>{const thumb=e.target.closest("[data-gallery-src]");if(thumb){const box=thumb.closest(".product-image");const main=box?.querySelector(".product-main-photo");if(main){main.src=thumb.dataset.gallerySrc;box.querySelectorAll(".gallery-thumb").forEach(b=>b.classList.toggle("active",b===thumb))}return}const featured=e.target.closest("[data-featured-zoom]");if(featured){viewerImage.src=featured.dataset.featuredZoom;viewerImage.alt="Peça Grazia Babys ampliada";logoViewer.classList.add("is-open");logoViewer.setAttribute("aria-hidden","false");document.body.classList.add("logo-viewer-open");return}const img=e.target.closest(".zoomable-logo,.product-image img,.category-card img");if(img){e.preventDefault();openImageViewer(img)}});
+document.addEventListener("click",e=>{const thumb=e.target.closest("[data-gallery-src]");if(thumb){const box=thumb.closest(".product-image");const main=box?.querySelector(".product-main-photo");if(main){main.src=thumb.dataset.gallerySrc;box.querySelectorAll(".gallery-thumb").forEach(b=>b.classList.toggle("active",b===thumb))}return}const featured=e.target.closest("[data-featured-zoom]");if(featured){viewerImage.src=featured.dataset.featuredZoom;viewerImage.alt="Peça Grazia Babys ampliada";logoViewer.classList.add("is-open");logoViewer.setAttribute("aria-hidden","false");document.body.classList.add("logo-viewer-open");openViewerHistory();return}const img=e.target.closest(".zoomable-logo,.product-image img,.category-card img");if(img){e.preventDefault();openImageViewer(img)}});
 document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".zoomable-logo,.product-image img,.category-card img")){e.preventDefault();openImageViewer(e.target)}if(e.key==="Escape"&&logoViewer.classList.contains("is-open"))closeLogoViewer()});
-logoViewer.querySelector(".logo-viewer-close").addEventListener("click",closeLogoViewer);
+logoViewer.querySelector(".logo-viewer-close").addEventListener("click",()=>{if(viewerHistoryOpen)history.back();else closeLogoViewer()});
 logoViewer.addEventListener("click",e=>{if(e.target===logoViewer)closeLogoViewer()});
 
 document.querySelector(".menu-button").onclick=()=>document.querySelector(".main-menu").classList.toggle("open");
