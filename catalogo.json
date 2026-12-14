@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 66,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/66-1797255092844-tdpqrk.jpg",
+      "imagens": [
+        "imagens/produtos/66-1797255092844-tdpqrk.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-66",
+      "promocao": 0
+    },
+    {
       "id": 65,
       "nome": "Blusa vermelha",
       "preco": 29.9,
