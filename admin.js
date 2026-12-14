@@ -181,7 +181,8 @@
         showMessage("Enviando foto "+(total+1)+" de "+Array.from(uploads.values()).reduce((n,list)=>n+list.length,0)+" para o GitHub…");
         await request("PUT",contentPath(filename),{message:"foto: galeria do produto "+p.id+" Grazia Babys",content:data,branch:BRANCH});
         if(!p.imagens.includes(filename))p.imagens.push(filename);
-        if(!p.imagem_principal)p.imagem_principal=filename;
+        // A foto recém-enviada passa a ser a foto principal do produto editado.
+        p.imagem_principal=filename;
         total++;
       }
     }
