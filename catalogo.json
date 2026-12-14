@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 68,
+      "nome": "Conjunto dinossauro",
+      "preco": 69.9,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "9 meses",
+      "cor": "Branco e azul",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/68-1797291802572-8ybac0.jpg",
+      "imagens": [
+        "imagens/produtos/68-1797291802572-8ybac0.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-68",
+      "promocao": 0
+    },
+    {
       "id": 67,
       "nome": "Conjunto feminino",
       "preco": 39.9,
