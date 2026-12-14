@@ -89,15 +89,16 @@
     {
       "id": 66,
       "nome": "Vestido",
-      "preco": null,
+      "preco": 54.9,
       "preco_promocional": null,
       "categoria": "Outros",
-      "tamanho": "",
+      "tamanho": "10 anos",
       "cor": "",
       "descricao": "",
-      "imagem_principal": "imagens/produtos/66-1797255092844-tdpqrk.jpg",
+      "imagem_principal": "imagens/produtos/66-1797255134765-xxl55k.jpg",
       "imagens": [
-        "imagens/produtos/66-1797255092844-tdpqrk.jpg"
+        "imagens/produtos/66-1797255092844-tdpqrk.jpg",
+        "imagens/produtos/66-1797255134765-xxl55k.jpg"
       ],
       "esgotado": false,
       "oculto": false,
