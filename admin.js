@@ -138,12 +138,12 @@
     const oldId=$("editId").value;
     const isNew=!oldId;
     const p=isNew?{id:Math.max(0,...products.map(x=>number(x.id)))+1}:getProduct(oldId);
-    if(!p)return;
+    if(!p)return false;
     const name=$("fName").value.trim();
     const price=$("fPrice").value===""?null:Number($("fPrice").value),promo=$("fPromo").value===""?null:Number($("fPromo").value);
-    if(!name||(price!==null&&(!Number.isFinite(price)||price<0))||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return}
+    if(!name||(price!==null&&(!Number.isFinite(price)||price<0))||promo!==null&&(!Number.isFinite(promo)||promo<0)){showMessage("Confira o nome e os valores do produto.",true);return false}
     const files=Array.from($("fFile").files||[]);
-    if(files.some(file=>!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("Cada foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return}
+    if(files.some(file=>!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>2*1024*1024)){showMessage("Cada foto deve ser JPG, PNG ou WebP e ter até 2 MB.",true);return false}
     p.nome=name;p.preco=price;p.preco_promocional=promo;
     p.categoria=$("fCategory").value;
     p.tamanho=$("fSize").value.trim();
@@ -151,7 +151,7 @@
     p.descricao=$("fDescription").value.trim();
     const selectedImage=$("fImage").value.trim();
     if(selectedImage&&products.some(item=>String(item.id)!==String(p.id)&&item.imagem_principal===selectedImage)){
-      showMessage("Esta foto já está associada a outra peça. Escolha uma imagem diferente para não repetir no catálogo.",true);return;
+      showMessage("Esta foto já está associada a outra peça. Escolha uma imagem diferente para não repetir no catálogo.",true);return false;
     }
     p.imagem_principal=selectedImage||p.imagem_principal||"";
     p.imagens=Array.isArray(p.imagens)?p.imagens.slice():[];
@@ -264,8 +264,7 @@
     preview.src=objectUrl;preview.hidden=false;empty.hidden=true;
     $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Enviando agora…";
     // Salva os dados do formulário e inicia o envio sem exigir um segundo botão.
-    applyForm({preventDefault(){}});
-    if(changed)save();
+    if(applyForm({preventDefault(){}}))save();
   });
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
