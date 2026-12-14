@@ -352,9 +352,9 @@
       "composicao": null,
       "cor": "",
       "tamanho": "",
-      "preco": 39.9,
+      "preco": 34.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461231.jpg",
       "imagens": [
         "imagens/produtos/1000461231.jpg"
@@ -373,9 +373,9 @@
       "composicao": null,
       "cor": "",
       "tamanho": "",
-      "preco": 39.9,
+      "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461232.jpg",
       "imagens": [
         "imagens/produtos/1000461232.jpg"
@@ -394,9 +394,9 @@
       "composicao": null,
       "cor": "azul / preto",
       "tamanho": "12-18M",
-      "preco": 39.9,
+      "preco": 59.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461245_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461245_lote2.jpg"
@@ -415,9 +415,9 @@
       "composicao": null,
       "cor": "",
       "tamanho": "",
-      "preco": 39.9,
+      "preco": 54.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461249.jpg",
       "imagens": [
         "imagens/produtos/1000461249.jpg"
@@ -751,9 +751,9 @@
       "composicao": null,
       "cor": "azul",
       "tamanho": "2/3 anos",
-      "preco": 54.99,
+      "preco": 39.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461240.jpg",
       "imagens": [
         "imagens/produtos/1000461240.jpg"
@@ -814,9 +814,9 @@
       "composicao": null,
       "cor": "",
       "tamanho": "6-9 M",
-      "preco": 54.99,
+      "preco": 59.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461244_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461244_lote2.jpg"
@@ -1024,9 +1024,9 @@
       "composicao": null,
       "cor": "Rosa",
       "tamanho": "M",
-      "preco": 59.9,
+      "preco": 54.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461222.jpg",
       "imagens": [
         "imagens/produtos/1000461222.jpg"
@@ -1035,7 +1035,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Jardineiras"
+      "categoria": ""
     },
     {
       "id": 43,
@@ -1045,9 +1045,9 @@
       "composicao": null,
       "cor": "",
       "tamanho": "",
-      "preco": null,
+      "preco": 44.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462193.jpg",
       "imagens": [
         "imagens/produtos/1000462193.jpg"
@@ -1056,7 +1056,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Jardineiras"
+      "categoria": ""
     },
     {
       "id": 44,
