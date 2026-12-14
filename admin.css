@@ -67,3 +67,5 @@ dialog::backdrop{background:#20140ec7}
 
 /* Prévia da foto no editor administrativo */
 .image-preview-wrap{display:flex;justify-content:center;align-items:center;min-height:150px;padding:10px;background:#fff8f4;border:1px dashed var(--line);border-radius:12px}.image-preview{display:block;max-width:100%;width:auto;height:auto;max-height:260px;object-fit:contain;border-radius:10px}.image-preview-empty{margin:0;color:var(--muted);font-size:13px;text-align:center}
+
+.load-photo-btn{display:block;width:100%;margin-top:9px}.upload-selection-info{display:block;margin-top:6px;color:var(--muted);font-size:12px;font-weight:500}
