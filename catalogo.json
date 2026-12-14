@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 63,
+      "nome": "Girafa cinza",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/63-1797250478879-kfxvma.jpg",
+      "imagens": [
+        "imagens/produtos/63-1797250478879-kfxvma.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-63",
+      "promocao": 0
+    },
+    {
       "id": 62,
       "nome": "Conjunto safari amarelo",
       "preco": 39.9,
