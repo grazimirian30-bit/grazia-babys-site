@@ -120,7 +120,7 @@
       "descricao": "Conjunto em verde-água e cinza, com camiseta estampada e short coordenado. Uma combinação moderna e descontraída para os pequenos.",
       "composicao": null,
       "cor": "Marfim e azul",
-      "tamanho": "2 anos",
+      "tamanho": "8 anos",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -141,7 +141,7 @@
       "descricao": "Camiseta preta estampada com short verde: um conjunto cheio de personalidade para compor looks casuais e divertidos.",
       "composicao": null,
       "cor": "Branco e rosa",
-      "tamanho": "6-9 M",
+      "tamanho": "8 anos",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -351,8 +351,8 @@
       "descricao": "Conjunto rosa com estampa xadrez, composto por blusa e short coordenados. Um visual delicado com inspiração clássica.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
-      "preco": 34.9,
+      "tamanho": "1 ano",
+      "preco": 29.9,
       "preco_promocional": null,
       "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461231.jpg",
@@ -372,7 +372,7 @@
       "descricao": "Conjunto com blusa rosa estampada e short claro. A combinação cria um look leve e delicado para diferentes momentos.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "2 anos",
       "preco": 49.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -540,10 +540,10 @@
       "descricao": "Blusa rosa com aplique frontal de carneirinho e detalhes delicados. Uma peça cheia de charme para compor looks infantis.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
-      "preco": 49.9,
+      "tamanho": "3 anos",
+      "preco": 39.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461233.jpg",
       "imagens": [
         "imagens/produtos/1000461233.jpg"
@@ -552,7 +552,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 17,
@@ -582,10 +582,10 @@
       "descricao": "Blusa lilás com aplicações florais que valorizam a peça e criam um visual delicado e encantador.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "2 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461235.jpg",
       "imagens": [
         "imagens/produtos/1000461235.jpg"
@@ -594,7 +594,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 19,
@@ -603,10 +603,10 @@
       "descricao": "Blusa branca com detalhe floral aplicado na parte frontal. Uma opção delicada e versátil para combinar com diferentes peças.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "3 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461236.jpg",
       "imagens": [
         "imagens/produtos/1000461236.jpg"
@@ -615,7 +615,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 20,
@@ -624,10 +624,10 @@
       "descricao": "Blusa branca com aplique floral, ideal para composições leves e cheias de charme.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "2 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461237.jpg",
       "imagens": [
         "imagens/produtos/1000461237.jpg"
@@ -636,7 +636,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 22,
@@ -645,10 +645,10 @@
       "descricao": "Blusa rosa com aplique de coração em pompons e laço de cetim. Um detalhe frontal delicado que transforma a peça em destaque no look.",
       "composicao": null,
       "cor": "Branco e rosa",
-      "tamanho": "18-24M",
+      "tamanho": "3 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461239.jpg",
       "imagens": [
         "imagens/produtos/1000461239.jpg"
@@ -657,7 +657,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 24,
@@ -666,10 +666,10 @@
       "descricao": "Blusa lilás com aplicações de flores, um modelo delicado que ganha destaque pelos detalhes na parte frontal.",
       "composicao": null,
       "cor": "listrado coqueiro",
-      "tamanho": "12-18M",
+      "tamanho": "3 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461241_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461241_lote2.jpg"
@@ -678,7 +678,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 33,
@@ -687,10 +687,10 @@
       "descricao": "Blusa preta com estampa de borboleta em destaque na parte frontal. Uma peça moderna e divertida para compor looks infantis.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "1 ano",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461250.jpg",
       "imagens": [
         "imagens/produtos/1000461250.jpg"
@@ -699,7 +699,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 34,
@@ -729,10 +729,10 @@
       "descricao": "Vestido branco com acabamento delicado e detalhes franzidos, criando uma composição clássica para ocasiões especiais ou passeios.",
       "composicao": null,
       "cor": "damasco",
-      "tamanho": "18-24M",
+      "tamanho": "2 anos",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461238.jpg",
       "imagens": [
         "imagens/produtos/1000461238.jpg"
@@ -750,7 +750,7 @@
       "descricao": "Vestido branco com laços e detalhes delicados, perfeito para compor uma produção infantil clássica e graciosa.",
       "composicao": null,
       "cor": "azul",
-      "tamanho": "2/3 anos",
+      "tamanho": "1 ano",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
