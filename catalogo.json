@@ -1246,6 +1246,90 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Shorts"
+    },
+    {
+      "id": 57,
+      "nome": "Conjunto Summer com short pink",
+      "slug": "conjunto-summer-short-pink-57",
+      "descricao": "Conjunto com camiseta azul-marinho estampada e short pink.",
+      "composicao": null,
+      "cor": "Azul-marinho e pink",
+      "tamanho": "",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "estoque": 1,
+      "imagem_principal": "1000461224.webp",
+      "imagens": [
+        "1000461224.webp"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
+    },
+    {
+      "id": 58,
+      "nome": "Conjunto Cowgirl verde-água",
+      "slug": "conjunto-cowgirl-verde-agua-58",
+      "descricao": "Conjunto com camiseta verde-água estampada e short preto.",
+      "composicao": null,
+      "cor": "Verde-água e preto",
+      "tamanho": "",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "estoque": 1,
+      "imagem_principal": "1000461226.jpg",
+      "imagens": [
+        "1000461226.jpg"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
+    },
+    {
+      "id": 59,
+      "nome": "Conjunto Collect Moments cinza",
+      "slug": "conjunto-collect-moments-cinza-59",
+      "descricao": "Conjunto com camiseta cinza estampada e short preto.",
+      "composicao": null,
+      "cor": "Cinza e preto",
+      "tamanho": "",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "estoque": 1,
+      "imagem_principal": "1000461223.webp",
+      "imagens": [
+        "1000461223.webp"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
+    },
+    {
+      "id": 60,
+      "nome": "Conjunto Be You azul-marinho",
+      "slug": "conjunto-be-you-azul-marinho-60",
+      "descricao": "Conjunto com camiseta azul-marinho estampada e bermuda cinza.",
+      "composicao": null,
+      "cor": "Azul-marinho e cinza",
+      "tamanho": "",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "estoque": 1,
+      "imagem_principal": "1000461225.webp",
+      "imagens": [
+        "1000461225.webp"
+      ],
+      "destaque": 0,
+      "promocao": 0,
+      "esgotado": false,
+      "oculto": false,
+      "categoria": "Conjuntos femininos"
     }
   ]
 }
