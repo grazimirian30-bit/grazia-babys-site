@@ -414,7 +414,7 @@
       "descricao": "Conjunto com blusa branca e saia rosa franzida. A saia ganha destaque pelo volume e pelo acabamento delicado.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "1 ano",
       "preco": 54.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -430,7 +430,7 @@
     },
     {
       "id": 36,
-      "nome": "Camiseta preta básica com bolso",
+      "nome": "Camiseta preta básica com detalhe de urso",
       "slug": "camiseta-preta-com-ursinho-36",
       "descricao": "Camiseta preta com pequeno aplique de ursinho no peito. Um detalhe discreto que dá personalidade à peça básica.",
       "composicao": null,
@@ -438,7 +438,7 @@
       "tamanho": "",
       "preco": 29.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462183.jpg",
       "imagens": [
         "imagens/produtos/1000462183.jpg"
@@ -447,7 +447,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas lisas"
+      "categoria": ""
     },
     {
       "id": 37,
