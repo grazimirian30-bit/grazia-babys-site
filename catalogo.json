@@ -561,10 +561,10 @@
       "descricao": "Blusa coral com aplicação de flor, trazendo um ponto de cor e delicadeza ao visual.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "1 ano",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461234.jpg",
       "imagens": [
         "imagens/produtos/1000461234.jpg"
@@ -573,7 +573,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": ""
     },
     {
       "id": 18,
