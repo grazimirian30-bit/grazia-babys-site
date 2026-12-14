@@ -242,10 +242,12 @@
   });
   $("productForm").addEventListener("submit",applyForm);
   $("fImage").addEventListener("change",()=>updatePhotoPreview($("fImage").value||getProduct($("editId").value)?.imagem_principal||""));
+  $("loadPhotoBtn").addEventListener("click",()=>$("fFile").click());
   $("fFile").addEventListener("change",()=>{
-    const file=$("fFile").files?.[0];if(!file)return;
-    const preview=$("fImagePreview"),empty=$("fImagePreviewEmpty");
+    const files=Array.from($("fFile").files||[]);if(!files.length)return;
+    const file=files[0],preview=$("fImagePreview"),empty=$("fImagePreviewEmpty");
     preview.src=URL.createObjectURL(file);preview.hidden=false;empty.hidden=true;
+    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Toque em “Salvar produto” e depois em “Publicar alterações” para enviar ao site.";
   });
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
