@@ -24,7 +24,7 @@
   function toBase64(text){const bytes=new TextEncoder().encode(text);let str="";for(let i=0;i<bytes.length;i+=8192)str+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));return btoa(str)}
   function fromBase64(text){const raw=atob(String(text||"").replace(/\s/g,""));return new TextDecoder().decode(Uint8Array.from(raw,c=>c.charCodeAt(0)))}
   function showMessage(message,error=false){const el=$("message");el.textContent=message;el.classList.toggle("error",error);el.hidden=false}
-  function setBusy(value){busy=value;for(const id of ["loginBtn","saveBtn","saveBottomBtn","addBtn","reloadBtn"])$(id).disabled=value||(id.startsWith("save")&&!changed)}
+  function setBusy(value){busy=value;for(const id of ["loginBtn","saveBtn","saveBottomBtn","addBtn","reloadBtn","uploadPhotoBtn"])$(id).disabled=value||(id.startsWith("save")&&!changed)}
   function markDirty(){changed=true;$("dirtyNotice").hidden=false;$("lastSync").textContent="Alterações pendentes de publicação.";for(const id of ["saveBtn","saveBottomBtn"])$(id).disabled=busy}
   function clean(){changed=false;uploads.clear();$("dirtyNotice").hidden=true;$("lastSync").textContent="Catálogo sincronizado com o GitHub.";for(const id of ["saveBtn","saveBottomBtn"])$(id).disabled=true}
   function loginInfo(message,error=false){const el=$("loginMessage");el.textContent=message;el.classList.toggle("error",error);el.hidden=!message}
@@ -162,7 +162,7 @@
     if(!p.esgotado&&p.estoque===0)p.estoque=1;
     if(isNew){p.slug="peca-"+p.id;p.promocao=0;products.unshift(p)}
     if(files.length)uploads.set(String(p.id),files);
-    markDirty();closeEditor();render();showMessage("Produto atualizado na tela. Enviando a foto selecionada…");return true;
+    markDirty();closeEditor();render();showMessage(files.length?"Foto selecionada. Toque em “Carregar imagem” para enviar ao GitHub.":"Produto atualizado na tela. Clique em “Publicar alterações” para gravar no site.");return true;
   }
   async function uploadPhotos(){
     let total=0;
@@ -252,7 +252,6 @@
   });
   $("productForm").addEventListener("submit",applyForm);
   $("fImage").addEventListener("change",()=>updatePhotoPreview($("fImage").value||getProduct($("editId").value)?.imagem_principal||""));
-  $("loadPhotoBtn").addEventListener("click",()=>$("fFile").click());
   $("fFile").addEventListener("change",()=>{
     const files=Array.from($("fFile").files||[]);if(!files.length)return;
     const file=files[0],preview=$("fImagePreview"),empty=$("fImagePreviewEmpty");
@@ -263,8 +262,12 @@
     if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
     const objectUrl=URL.createObjectURL(file);preview.dataset.objectUrl=objectUrl;
     preview.src=objectUrl;preview.hidden=false;empty.hidden=true;
-    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Enviando agora…";
-    // Salva os dados do formulário e inicia o envio sem exigir um segundo botão.
+    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Toque em “Carregar imagem” para iniciar o envio.";
+  });
+  $("uploadPhotoBtn").addEventListener("click",()=>{
+    if(busy)return;
+    const files=Array.from($("fFile").files||[]);
+    if(!files.length){showMessage("Selecione uma foto antes de tocar em Carregar imagem.",true);$("fFile").focus();return;}
     if(applyForm({preventDefault(){}}))save();
   });
   $("closeModalBtn").addEventListener("click",closeEditor);
