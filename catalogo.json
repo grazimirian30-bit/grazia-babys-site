@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 67,
+      "nome": "Conjunto feminino",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Conjuntos femininos",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/67-1797255257419-7yl7au.jpg",
+      "imagens": [
+        "imagens/produtos/67-1797255257419-7yl7au.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-67",
+      "promocao": 0
+    },
+    {
       "id": 66,
       "nome": "Vestido coração",
       "preco": 54.9,
