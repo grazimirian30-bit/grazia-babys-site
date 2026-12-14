@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 64,
+      "nome": "Blusa verde 💚",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Blusas básicas",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/64-1797250616610-h366k2.jpg",
+      "imagens": [
+        "imagens/produtos/64-1797250616610-h366k2.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-64",
+      "promocao": 0
+    },
+    {
       "id": 63,
       "nome": "Girafa cinza",
       "preco": 39.9,
