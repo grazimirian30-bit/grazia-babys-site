@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 70,
+      "nome": "Conjunto listrado",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Conjuntos masculinos",
+      "tamanho": "6-9meses",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/70-1797292152782-z62nhz.jpg",
+      "imagens": [
+        "imagens/produtos/70-1797292152782-z62nhz.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-70",
+      "promocao": 0
+    },
+    {
       "id": 69,
       "nome": "Conjunto dinossauro listrado",
       "preco": 39.9,
