@@ -99,7 +99,7 @@
       "descricao": "Conjunto com camiseta branca estampada e short azul, uma combinação alegre e prática para acompanhar as brincadeiras e os passeios do bebê.",
       "composicao": null,
       "cor": "Marfim e azul",
-      "tamanho": "12",
+      "tamanho": "2 anos",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -119,8 +119,8 @@
       "slug": "conjunto-camiseta-verde-agua-e-short-cinza-02",
       "descricao": "Conjunto em verde-água e cinza, com camiseta estampada e short coordenado. Uma combinação moderna e descontraída para os pequenos.",
       "composicao": null,
-      "cor": "rosa",
-      "tamanho": "9-12 M",
+      "cor": "Marfim e azul",
+      "tamanho": "2 anos",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -841,27 +841,6 @@
       "imagem_principal": "imagens/produtos/1000461246_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461246_lote2.jpg"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Vestidos"
-    },
-    {
-      "id": 30,
-      "nome": "Vestido jeans com flores",
-      "slug": "vestido-jeans-com-flores-30",
-      "descricao": "Vestido jeans azul com aplicações de flores na barra e acabamento franzido. Uma peça charmosa que combina o estilo do jeans com detalhes delicados.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "",
-      "preco": 54.99,
-      "preco_promocional": null,
-      "estoque": 0,
-      "imagem_principal": "imagens/produtos/1000461247.jpg",
-      "imagens": [
-        "imagens/produtos/1000461247.jpg"
       ],
       "destaque": 0,
       "promocao": 0,
