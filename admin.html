@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#fff8f4">
   <title>Área administrativa | Grazia Babys</title>
-  <link rel="stylesheet" href="admin.css?v=20261213-1">
-  <script src="admin.js?v=20261213-1" defer></script>
+  <link rel="stylesheet" href="admin.css?v=20261214-2">
+  <script src="admin.js?v=20261214-2" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -134,9 +134,13 @@
             </label>
             <label class="span2">Foto já cadastrada
               <select id="fImage">
-                <option value="">Manter a foto atual / escolher uma nova abaixo</option>
+                <option value="">Manter a foto atual</option>
               </select>
             </label>
+            <div class="span2 image-preview-wrap">
+              <img id="fImagePreview" class="image-preview" alt="Prévia da foto do produto" hidden>
+              <p id="fImagePreviewEmpty" class="image-preview-empty">A prévia da foto aparecerá aqui.</p>
+            </div>
             <label class="span2">Adicionar fotos (JPG, PNG ou WebP — até 2 MB cada)
               <input id="fFile" type="file" accept="image/jpeg,image/png,image/webp" multiple>
               <small id="galleryInfo"></small>
