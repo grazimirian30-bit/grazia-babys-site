@@ -99,7 +99,7 @@
       "descricao": "Conjunto com camiseta branca estampada e short azul, uma combinação alegre e prática para acompanhar as brincadeiras e os passeios do bebê.",
       "composicao": null,
       "cor": "Marfim e azul",
-      "tamanho": "12 meses",
+      "tamanho": "2 anos",
       "preco": 39.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -771,10 +771,10 @@
       "descricao": "Vestido rosa-claro com gola branca e botões frontais. Um modelo de inspiração clássica, com contraste delicado nos acabamentos.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "1 ano",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461242_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461242_lote2.jpg"
@@ -813,7 +813,7 @@
       "descricao": "Vestido preto com laço branco frontal e saia rodada. O contraste entre as cores dá personalidade e charme à peça.",
       "composicao": null,
       "cor": "",
-      "tamanho": "6-9 M",
+      "tamanho": "2 anos",
       "preco": 59.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -834,10 +834,10 @@
       "descricao": "Vestido azul-claro com mangas e saia em babados. O volume dos babados dá movimento e um toque delicado ao modelo.",
       "composicao": null,
       "cor": "Cinza",
-      "tamanho": "9-12 M",
+      "tamanho": "4 anos",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461246_lote2.jpg",
       "imagens": [
         "imagens/produtos/1000461246_lote2.jpg"
@@ -855,10 +855,10 @@
       "descricao": "Vestido com parte superior preta e saia estampada, criando um contraste marcante em uma composição infantil cheia de personalidade.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "6 - 9 meses",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461248.jpg",
       "imagens": [
         "imagens/produtos/1000461248.jpg"
@@ -876,10 +876,10 @@
       "descricao": "Vestido jeans azul com flores aplicadas na barra e acabamento franzido, um modelo delicado com toque casual.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "3 anos",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462182.jpg",
       "imagens": [
         "imagens/produtos/1000462182.jpg"
@@ -897,10 +897,10 @@
       "descricao": "Vestido branco com estampa de cerejas vermelhas e alças finas. Uma estampa alegre que dá destaque ao visual.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "6 anos",
       "preco": 54.99,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462189.jpg",
       "imagens": [
         "imagens/produtos/1000462189.jpg"
@@ -918,10 +918,10 @@
       "descricao": "Body rosa de manga longa com aplique de carneirinho, pompons e laço xadrez. Os detalhes tornam a peça lúdica e cheia de charme.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "M",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462188.jpg",
       "imagens": [
         "imagens/produtos/1000462188.jpg"
@@ -930,7 +930,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Bodys"
+      "categoria": ""
     },
     {
       "id": 40,
@@ -939,10 +939,10 @@
       "descricao": "Body branco de manga curta com aplique de rostinho de ursinho e laço branco. Um modelo delicado para compor o enxoval do bebê.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "G",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462190.jpg",
       "imagens": [
         "imagens/produtos/1000462190.jpg"
@@ -951,7 +951,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Bodys"
+      "categoria": ""
     },
     {
       "id": 41,
@@ -960,10 +960,10 @@
       "descricao": "Body branco de manga curta com aplique de ursinho e laço azul, um detalhe delicado que acrescenta cor à peça.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "GG",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462191.jpg",
       "imagens": [
         "imagens/produtos/1000462191.jpg"
@@ -972,7 +972,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Bodys"
+      "categoria": ""
     },
     {
       "id": 42,
@@ -981,10 +981,10 @@
       "descricao": "Body branco de manga curta com aplique de ursinho e laço rosa. Um visual delicado com toque divertido.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "G",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462192.jpg",
       "imagens": [
         "imagens/produtos/1000462192.jpg"
@@ -993,7 +993,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Bodys"
+      "categoria": ""
     },
     {
       "id": 12,
