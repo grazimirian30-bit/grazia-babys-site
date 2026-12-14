@@ -95,6 +95,11 @@
     markDirty();render();
     showMessage("Mercadoria removida da lista. Clique em Publicar alterações para confirmar no site.");
   }
+  function updatePhotoPreview(path){
+    const preview=$("fImagePreview"),empty=$("fImagePreviewEmpty"),url=photo(path);
+    preview.hidden=!url;empty.hidden=!!url;preview.removeAttribute("src");
+    if(url){preview.src=url;preview.onerror=()=>{preview.hidden=true;empty.hidden=false;empty.textContent="Não foi possível carregar esta foto. Confira o arquivo no catálogo.";};preview.onload=()=>{preview.hidden=false;empty.hidden=true;};}
+  }
   function setForm(p){
     $("editId").value=p?String(p.id):"";
     $("formTitle").textContent=p?"Editar produto":"Cadastrar nova peça";
@@ -104,8 +109,24 @@
     $("fSize").value=p?.tamanho||"";$("fColor").value=p?.cor||"";
     $("fQty").value=p?.estoque??1;
     $("fDescription").value=p?.descricao||"";
-    const currentPhoto=p?.imagem_principal||"";const photoSelect=$("fImage");if(currentPhoto&&!Array.from(photoSelect.options).some(option=>option.value===currentPhoto)){const extra=document.createElement("option");extra.value=currentPhoto;extra.textContent=currentPhoto;photoSelect.appendChild(extra)}photoSelect.value=currentPhoto;
-    $("fFile").value="";$("galleryInfo").textContent=(Array.isArray(p?.imagens)?p.imagens.length:0)+(p?.imagem_principal?1:0)+" imagem(ns) já cadastrada(s). As novas fotos serão acrescentadas à galeria.";
+    const currentPhoto=p?.imagem_principal||"",photoSelect=$("fImage");
+    const allPhotos=new Map();
+    products.forEach(item=>{
+      [item.imagem_principal,...(Array.isArray(item.imagens)?item.imagens:[])].filter(Boolean).forEach(path=>{
+        if(!allPhotos.has(path))allPhotos.set(path,item.nome||"Foto cadastrada");
+      });
+    });
+    photoSelect.innerHTML='<option value="">Manter a foto atual</option>';
+    allPhotos.forEach((name,path)=>{
+      const option=document.createElement("option");option.value=path;option.textContent=name+" — "+path;photoSelect.appendChild(option);
+    });
+    if(currentPhoto&&!allPhotos.has(currentPhoto)){
+      const extra=document.createElement("option");extra.value=currentPhoto;extra.textContent="Foto atual — "+currentPhoto;photoSelect.appendChild(extra);
+    }
+    photoSelect.value=currentPhoto;
+    updatePhotoPreview(currentPhoto);
+    $("fFile").value="";
+    $("galleryInfo").textContent=(Array.isArray(p?.imagens)?p.imagens.length:0)+(p?.imagem_principal?1:0)+" imagem(ns) já cadastrada(s). As novas fotos serão acrescentadas à galeria.";
     $("fSold").checked=p?.esgotado===true;
     $("fHidden").checked=p?.oculto===true;
     $("fFeatured").checked=!!p?.destaque;
@@ -220,6 +241,12 @@
     if(button.dataset.action==="delete")deleteProduct(p);
   });
   $("productForm").addEventListener("submit",applyForm);
+  $("fImage").addEventListener("change",()=>updatePhotoPreview($("fImage").value||getProduct($("editId").value)?.imagem_principal||""));
+  $("fFile").addEventListener("change",()=>{
+    const file=$("fFile").files?.[0];if(!file)return;
+    const preview=$("fImagePreview"),empty=$("fImagePreviewEmpty");
+    preview.src=URL.createObjectURL(file);preview.hidden=false;empty.hidden=true;
+  });
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
   window.addEventListener("beforeunload",e=>{if(changed){e.preventDefault();e.returnValue=""}});
