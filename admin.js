@@ -262,7 +262,10 @@
     if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
     const objectUrl=URL.createObjectURL(file);preview.dataset.objectUrl=objectUrl;
     preview.src=objectUrl;preview.hidden=false;empty.hidden=true;
-    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Agora toque em “Salvar produto” e depois em “Publicar alterações” para enviar.";
+    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Enviando agora…";
+    // Salva os dados do formulário e inicia o envio sem exigir um segundo botão.
+    applyForm({preventDefault(){}});
+    if(changed)save();
   });
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
