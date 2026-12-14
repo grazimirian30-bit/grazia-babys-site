@@ -162,7 +162,7 @@
     if(!p.esgotado&&p.estoque===0)p.estoque=1;
     if(isNew){p.slug="peca-"+p.id;p.promocao=0;products.unshift(p)}
     if(files.length)uploads.set(String(p.id),files);
-    markDirty();closeEditor();render();showMessage("Produto atualizado na tela. Use Publicar alterações para atualizar o site.");
+    markDirty();closeEditor();render();showMessage("Produto atualizado na tela. Enviando a foto selecionada…");return true;
   }
   async function uploadPhotos(){
     let total=0;
