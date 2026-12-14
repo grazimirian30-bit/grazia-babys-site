@@ -94,19 +94,16 @@
   "produtos": [
     {
       "id": 61,
-      "nome": "Conjunto camiseta branca e short azul",
+      "nome": "Conjunto trator cinza 🩶",
       "preco": null,
-      "preco_promocional": null,
+      "preco_promocional": 39.9,
       "categoria": "Outros",
-      "tamanho": "",
+      "tamanho": "4 anos",
       "cor": "",
       "descricao": "",
-      "imagem_principal": "imagens/produtos/61-1797247605163-kdpey2.jpg",
+      "imagem_principal": "imagens/produtos/61-1797247923060-ozua88.jpg",
       "imagens": [
-        "imagens/produtos/61-1797247605163-kdpey2.jpg",
-        "imagens/produtos/61-1797247608383-74htl1.jpg",
-        "imagens/produtos/61-1797247641956-sinopw.jpg",
-        "imagens/produtos/61-1797247738852-lh9tyl.jpg"
+        "imagens/produtos/61-1797247923060-ozua88.jpg"
       ],
       "esgotado": false,
       "oculto": false,
