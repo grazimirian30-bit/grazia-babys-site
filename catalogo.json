@@ -764,7 +764,7 @@
       "composicao": null,
       "cor": "damasco",
       "tamanho": "2 anos",
-      "preco": 54.99,
+      "preco": 49.9,
       "preco_promocional": null,
       "estoque": 1,
       "imagem_principal": "imagens/produtos/1000461238.jpg",
@@ -775,7 +775,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Vestidos"
+      "categoria": "Blusas bordadas"
     },
     {
       "id": 23,
