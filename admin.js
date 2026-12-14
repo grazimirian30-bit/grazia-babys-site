@@ -165,31 +165,40 @@
     markDirty();closeEditor();render();showMessage("Produto atualizado na tela. Use Publicar alterações para atualizar o site.");
   }
   async function uploadPhotos(){
+    let total=0;
     for(const [id,files] of uploads.entries()){
-      const p=getProduct(id);if(!p)continue;
+      const p=getProduct(id);if(!p)throw new Error("Não encontrei o produto para associar a foto selecionada.");
       if(!Array.isArray(p.imagens))p.imagens=[];
       for(const file of files){
         const ext=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
         const filename="imagens/produtos/"+p.id+"-"+Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
-        const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(",")[1]);reader.onerror=()=>reject(new Error("Não foi possível ler uma das fotos."));reader.readAsDataURL(file)});
+        const data=await new Promise((resolve,reject)=>{
+          const reader=new FileReader();
+          reader.onload=()=>{const result=String(reader.result||"");if(!result.includes(","))reject(new Error("Não foi possível preparar a imagem. Tente escolher a foto novamente."));else resolve(result.split(",")[1]);};
+          reader.onerror=()=>reject(new Error("Não foi possível ler a foto do celular. Tente outra imagem."));
+          reader.readAsDataURL(file);
+        });
+        showMessage("Enviando foto "+(total+1)+" de "+Array.from(uploads.values()).reduce((n,list)=>n+list.length,0)+" para o GitHub…");
         await request("PUT",contentPath(filename),{message:"foto: galeria do produto "+p.id+" Grazia Babys",content:data,branch:BRANCH});
         if(!p.imagens.includes(filename))p.imagens.push(filename);
         if(!p.imagem_principal)p.imagem_principal=filename;
+        total++;
       }
     }
+    return total;
   }
   async function save(){
     if(!changed||busy)return;
     setBusy(true);
-    showMessage("Publicando suas alterações no GitHub…");
+    showMessage(uploads.size?"Preparando o envio das fotos e do catálogo…":"Publicando suas alterações no GitHub…");
     try{
-      await uploadPhotos();
+      const uploaded=await uploadPhotos();
       const next=clone(doc);next.produtos=products;
       const response=await request("PUT",contentPath("catalogo.json"),{message:"catalogo: atualizar estoque e produtos pelo painel Grazia Babys",content:toBase64(JSON.stringify(next,null,2)+"\n"),sha,branch:BRANCH});
       if(!response.content?.sha)throw new Error("O GitHub não confirmou a atualização.");
       doc=next;sha=response.content.sha;clean();render();
-      showMessage("✅ Catálogo salvo no GitHub! O site público será atualizado após a publicação do GitHub Pages.");
-    }catch(error){showMessage(error.message||"Não foi possível salvar. Nenhuma alteração foi descartada da tela.",true)}
+      showMessage(uploaded>0?"✅ Imagem carregada com sucesso! "+uploaded+" foto(s) enviada(s) e vinculada(s) ao produto. O site público será atualizado após a publicação do GitHub Pages.":"✅ Catálogo salvo no GitHub! O site público será atualizado após a publicação do GitHub Pages.");
+    }catch(error){showMessage("Não foi possível concluir o envio. "+(error.message||"Tente novamente."),true)}
     finally{setBusy(false)}
   }
   async function enter(event){
@@ -246,8 +255,14 @@
   $("fFile").addEventListener("change",()=>{
     const files=Array.from($("fFile").files||[]);if(!files.length)return;
     const file=files[0],preview=$("fImagePreview"),empty=$("fImagePreviewEmpty");
-    preview.src=URL.createObjectURL(file);preview.hidden=false;empty.hidden=true;
-    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Toque em “Salvar produto” e depois em “Publicar alterações” para enviar ao site.";
+    if(files.some(item=>!["image/jpeg","image/png","image/webp"].includes(item.type)||item.size>2*1024*1024)){
+      $("uploadSelectionInfo").textContent="Formato ou tamanho inválido. Use JPG, PNG ou WebP de até 2 MB por foto.";
+      $("fFile").value="";return;
+    }
+    if(preview.dataset.objectUrl)URL.revokeObjectURL(preview.dataset.objectUrl);
+    const objectUrl=URL.createObjectURL(file);preview.dataset.objectUrl=objectUrl;
+    preview.src=objectUrl;preview.hidden=false;empty.hidden=true;
+    $("uploadSelectionInfo").textContent=files.length+" foto(s) selecionada(s). Agora toque em “Salvar produto” e depois em “Publicar alterações” para enviar.";
   });
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
