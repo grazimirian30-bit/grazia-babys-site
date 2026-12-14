@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#fff8f4">
   <title>Área administrativa | Grazia Babys</title>
-  <link rel="stylesheet" href="admin.css?v=20261214-2">
-  <script src="admin.js?v=20261214-2" defer></script>
+  <link rel="stylesheet" href="admin.css?v=20261214-3">
+  <script src="admin.js?v=20261214-3" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -141,10 +141,13 @@
               <img id="fImagePreview" class="image-preview" alt="Prévia da foto do produto" hidden>
               <p id="fImagePreviewEmpty" class="image-preview-empty">A prévia da foto aparecerá aqui.</p>
             </div>
-            <label class="span2">Adicionar fotos (JPG, PNG ou WebP — até 2 MB cada)
+            <div class="span2">
+              <label for="fFile">Adicionar fotos (JPG, PNG ou WebP — até 2 MB cada)</label>
               <input id="fFile" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+              <button id="loadPhotoBtn" class="secondary load-photo-btn" type="button">＋ Carregar foto</button>
               <small id="galleryInfo"></small>
-            </label>
+              <small id="uploadSelectionInfo" class="upload-selection-info">Escolha a foto e depois toque em “Salvar produto” e “Publicar alterações”.</small>
+            </div>
           </div>
           <div class="form-options">
             <label><input id="fSold" type="checkbox"> Marcar como esgotado</label>
