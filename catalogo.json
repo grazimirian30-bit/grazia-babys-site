@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 62,
+      "nome": "Conjunto safari amarelo",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Conjuntos masculinos",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/62-1797248952489-fcsjag.jpg",
+      "imagens": [
+        "imagens/produtos/62-1797248952489-fcsjag.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-62",
+      "promocao": 0
+    },
+    {
       "id": 61,
       "nome": "Conjunto trator cinza 🩶",
       "preco": null,
