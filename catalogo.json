@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 71,
+      "nome": "Jardineira listrada com aplique de ursinho",
+      "preco": 49.9,
+      "preco_promocional": null,
+      "categoria": "Jardineiras e bodies",
+      "tamanho": "6-9meses",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/71-1797292217202-fx1kvp.jpg",
+      "imagens": [
+        "imagens/produtos/71-1797292217202-fx1kvp.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-71",
+      "promocao": 0
+    },
+    {
       "id": 70,
       "nome": "Conjunto listrado",
       "preco": 39.9,
