@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 71,
+      "nome": "Body com bordado tecido Premium 100% algodão",
+      "preco": 49.9,
+      "preco_promocional": null,
+      "categoria": "Bodys",
+      "tamanho": "9-12meses",
+      "cor": "Marfim",
+      "descricao": "Body em tecido Premium com detalhe do ursinho bordado",
+      "imagem_principal": "imagens/produtos/71-1798337881138-5ymr05.jpg",
+      "imagens": [
+        "imagens/produtos/71-1798337881138-5ymr05.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-71",
+      "promocao": 0
+    },
+    {
       "id": 70,
       "nome": "Conjunto listrado",
       "preco": 39.9,
