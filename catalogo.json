@@ -87,6 +87,46 @@
   ],
   "produtos": [
     {
+      "id": 77,
+      "nome": "Calça legging infantil morango",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Calças",
+      "tamanho": "9-12meses",
+      "cor": "Rosa e vermelho",
+      "descricao": "Calça legging infantil morango 95%poliester 5% elastano",
+      "imagem_principal": "imagens/produtos/77-1798339506321-v2m2re.jpg",
+      "imagens": [
+        "imagens/produtos/77-1798339506321-v2m2re.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-77",
+      "promocao": 0
+    },
+    {
+      "id": 76,
+      "nome": "Calça legging infantil rosa bolinha",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Calças",
+      "tamanho": "",
+      "cor": "Rosa e branco",
+      "descricao": "Calça legging infantil bolinha rosa95% poliéster 5% elastano",
+      "imagem_principal": "imagens/produtos/76-1798339503421-8j8wav.jpg",
+      "imagens": [
+        "imagens/produtos/76-1798339503421-8j8wav.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-76",
+      "promocao": 0
+    },
+    {
       "id": 75,
       "nome": "Calça legging infantil cereja",
       "preco": 29.9,
