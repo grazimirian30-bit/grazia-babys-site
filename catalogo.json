@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 78,
+      "nome": "Calça estampada legging suplex",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Calças",
+      "tamanho": "4 anos",
+      "cor": "Azul",
+      "descricao": "Calça estampada legging suplex",
+      "imagem_principal": "imagens/produtos/78-1798339700261-yfn9tf.jpg",
+      "imagens": [
+        "imagens/produtos/78-1798339700261-yfn9tf.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-78",
+      "promocao": 0
+    },
+    {
       "id": 77,
       "nome": "Calça legging infantil morango",
       "preco": 29.9,
