@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 80,
+      "nome": "Jardineira jeans com detalhe de pompom",
+      "preco": 55.9,
+      "preco_promocional": null,
+      "categoria": "Jardineiras",
+      "tamanho": "4 anos",
+      "cor": "Jeans",
+      "descricao": "Jardineira jeans com detalhe de pompom",
+      "imagem_principal": "imagens/produtos/80-1798339863181-07s6m4.jpg",
+      "imagens": [
+        "imagens/produtos/80-1798339863181-07s6m4.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-80",
+      "promocao": 0
+    },
+    {
       "id": 79,
       "nome": "Calça estampada legging suplex",
       "preco": 29.9,
