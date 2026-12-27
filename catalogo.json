@@ -1016,15 +1016,15 @@
     },
     {
       "id": 51,
-      "nome": "Calça jeans estampada",
+      "nome": "Calça imita jeans estampada",
       "slug": "calca-jeans-estampada-51",
-      "descricao": "Calça jeans azul-clara com estampas decorativas e detalhes destroyed. Um modelo moderno e cheio de personalidade.",
+      "descricao": "Calça imita jeans azul-clara com estampas decorativas e detalhes destroyed. Um modelo moderno e cheio de personalidade.",
       "composicao": null,
-      "cor": "",
-      "tamanho": "",
+      "cor": "Azul jeans",
+      "tamanho": "9-12meses",
       "preco": 34.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462204.jpg",
       "imagens": [
         "imagens/produtos/1000462204.jpg"
