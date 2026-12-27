@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 73,
+      "nome": "Conjunto Body manga comprida tecido Premium detalhe de borboleta na calça",
+      "preco": 79.9,
+      "preco_promocional": null,
+      "categoria": "Bodys",
+      "tamanho": "",
+      "cor": "Rosa 🩷",
+      "descricao": "Conjunto Body manga comprida tecido Premium detalhe de borboleta na calça 100% algodão",
+      "imagem_principal": "imagens/produtos/73-1798338153332-2hg5lv.jpg",
+      "imagens": [
+        "imagens/produtos/73-1798338153332-2hg5lv.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-73",
+      "promocao": 0
+    },
+    {
       "id": 72,
       "nome": "Conjunto Body manga comprida tecido Premium",
       "preco": 79.9,
