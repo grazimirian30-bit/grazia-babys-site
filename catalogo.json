@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 81,
+      "nome": "Jardineira jeans com detalhe de pompom",
+      "preco": 55.9,
+      "preco_promocional": null,
+      "categoria": "Jardineiras",
+      "tamanho": "6 anos",
+      "cor": "Jeans",
+      "descricao": "Jardineira jeans com detalhe de pompom",
+      "imagem_principal": "imagens/produtos/81-1798339923676-nbogpi.jpg",
+      "imagens": [
+        "imagens/produtos/81-1798339923676-nbogpi.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-81",
+      "promocao": 0
+    },
+    {
       "id": 80,
       "nome": "Jardineira jeans com detalhe de pompom",
       "preco": 55.9,
