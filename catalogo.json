@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 79,
+      "nome": "Calça estampada legging suplex",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Calças",
+      "tamanho": "4 anos",
+      "cor": "Preto",
+      "descricao": "Calça estampada legging suplex",
+      "imagem_principal": "imagens/produtos/79-1798339773672-y3gnhy.jpg",
+      "imagens": [
+        "imagens/produtos/79-1798339773672-y3gnhy.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-79",
+      "promocao": 0
+    },
+    {
       "id": 78,
       "nome": "Calça estampada legging suplex",
       "preco": 29.9,
