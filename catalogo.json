@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 72,
+      "nome": "Conjunto Body manga comprida tecido Premium",
+      "preco": 79.9,
+      "preco_promocional": null,
+      "categoria": "Bodys",
+      "tamanho": "6-9meses",
+      "cor": "Marfim",
+      "descricao": "Conjunto Body em tecido Premium 100% algodão em tecido Premium detalhe de feltro na parte de trás da calça",
+      "imagem_principal": "imagens/produtos/72-1798338032958-g122pc.jpg",
+      "imagens": [
+        "imagens/produtos/72-1798338032958-g122pc.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-72",
+      "promocao": 0
+    },
+    {
       "id": 71,
       "nome": "Body com bordado tecido Premium 100% algodão",
       "preco": 49.9,
