@@ -330,27 +330,6 @@
       "categoria": "Conjuntos masculinos"
     },
     {
-      "id": 6,
-      "nome": "Conjunto camiseta e short caramelo",
-      "slug": "conjunto-camiseta-e-short-caramelo-06",
-      "descricao": "Camiseta estampada e short caramelo formam um conjunto de visual moderno, com cores que combinam facilmente em diferentes ocasiões.",
-      "composicao": null,
-      "cor": "Branco",
-      "tamanho": "3 anos",
-      "preco": 39.9,
-      "preco_promocional": null,
-      "estoque": 1,
-      "imagem_principal": "imagens/produtos/1000461214.jpg",
-      "imagens": [
-        "imagens/produtos/1000461214.jpg"
-      ],
-      "destaque": 1,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Conjuntos masculinos"
-    },
-    {
       "id": 9,
       "nome": "Conjunto camiseta verde e short marrom",
       "slug": "conjunto-camiseta-verde-e-short-marrom-09",
@@ -370,27 +349,6 @@
       "esgotado": false,
       "oculto": false,
       "categoria": "Conjuntos masculinos"
-    },
-    {
-      "id": 13,
-      "nome": "Conjunto amarelo e short estampado",
-      "slug": "conjunto-amarelo-e-short-estampado-13",
-      "descricao": "Conjunto com blusa amarela e short estampado em cores alegres. Uma composição vibrante para passeios e dias de diversão.",
-      "composicao": null,
-      "cor": "",
-      "tamanho": "8 anos",
-      "preco": 39.9,
-      "preco_promocional": null,
-      "estoque": 1,
-      "imagem_principal": "1000461228.webp",
-      "imagens": [
-        "1000461228.webp"
-      ],
-      "destaque": 0,
-      "promocao": 0,
-      "esgotado": false,
-      "oculto": false,
-      "categoria": "Conjuntos femininos"
     },
     {
       "id": 15,
