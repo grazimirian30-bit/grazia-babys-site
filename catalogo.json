@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 82,
+      "nome": "Blusa azul com borboleta em ribana",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Blusas artesanais",
+      "tamanho": "4 anos",
+      "cor": "Azul",
+      "descricao": "Blusa azul com borboleta em ribana",
+      "imagem_principal": "imagens/produtos/82-1798340004775-79pizj.jpg",
+      "imagens": [
+        "imagens/produtos/82-1798340004775-79pizj.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-82",
+      "promocao": 0
+    },
+    {
       "id": 81,
       "nome": "Jardineira jeans com detalhe de pompom",
       "preco": 55.9,
