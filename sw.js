@@ -1,6 +1,6 @@
 // Grazia Babys — vitrine com suporte offline.
 // O painel administrativo continua exigindo internet.
-const CACHE = "grazia-babys-offline-v35";
+const CACHE = "grazia-babys-offline-v36";
 const CORE = [
   "./",
   "./index.html",
@@ -87,6 +87,8 @@ self.addEventListener("fetch", event => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Deixa o navegador tratar vídeos e requisições HTTP Range diretamente.
+  if (url.pathname.toLowerCase().endsWith(".mp4") || request.headers.has("range")) return;
   // O painel e seus scripts nunca recebem fallback da vitrine.
   if (/(?:^|\/)admin(?:\.html|\.js|\.css)?$/.test(url.pathname) || url.pathname.endsWith(".js")) return;
 
