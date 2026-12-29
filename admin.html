@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#fff8f4">
   <title>Área administrativa | Grazia Babys</title>
-  <link rel="stylesheet" href="admin.css?v=20261214-9">
-  <script src="admin.js?v=20261214-9" defer></script>
+  <link rel="stylesheet" href="admin.css?v=20261229-video">
+  <script src="admin.js?v=20261229-video" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -59,6 +59,22 @@
       </div>
 
       <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+      <section class="video-manager" aria-labelledby="videoManagerTitle">
+        <div class="video-manager-copy">
+          <p class="eyebrow">Página inicial</p>
+          <h2 id="videoManagerTitle">Vídeo de apresentação</h2>
+          <p>Troque o vídeo que aparece no lugar de “Nossos Destaques”. Escolha um MP4, confira a prévia e publique.</p>
+          <label for="homepageVideoFile">Selecionar vídeo (MP4 — até 50 MB)</label>
+          <input id="homepageVideoFile" type="file" accept="video/mp4,.mp4">
+          <button id="publishVideoBtn" class="primary" type="button" disabled>Carregar e publicar vídeo</button>
+          <small id="videoUploadInfo" role="status" aria-live="polite">O vídeo atual será substituído quando o envio terminar.</small>
+        </div>
+        <div class="video-preview-wrap">
+          <video id="homepageVideoPreview" controls playsinline preload="metadata" aria-label="Prévia do vídeo selecionado"></video>
+          <p id="videoPreviewEmpty">A prévia do vídeo selecionado aparecerá aqui.</p>
+        </div>
+      </section>
+
       <div class="stats" aria-label="Resumo do catálogo">
         <div><span>Total de peças</span><strong id="statTotal">0</strong></div>
         <div><span>Disponíveis</span><strong id="statActive">0</strong></div>
