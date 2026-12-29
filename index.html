@@ -27,6 +27,17 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 .btn.primary,.hero-actions .btn.primary{background:#654331!important;color:#fffaf3!important}
 .btn.outline{border-color:#a9856a!important;color:#654331!important}
 @media(max-width:760px){.top-strip{background:#543827!important}.site-header,.main-menu{background:#f5eee5!important}}
+</style><style id="gb-category-navigation-style">
+.gb-category-navigation{padding:22px 16px 26px;background:linear-gradient(180deg,#fffaf3,#f1e5da);border-bottom:1px solid #e4d3c5}
+.gb-category-heading{text-align:center;margin:0 0 15px}
+.gb-category-heading span{display:block;color:#9a735c;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.gb-category-heading h2{margin:4px 0 0;color:#593c2d;font:700 1.45rem Georgia,serif}
+.gb-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gb-category-link{min-height:58px;display:flex;align-items:center;justify-content:center;gap:8px;padding:10px;background:#fff;border:1px solid #e4d3c5;border-radius:13px;color:#654331;text-align:center;text-decoration:none;box-shadow:0 3px 10px rgba(80,55,42,.05);transition:transform .18s ease,background .18s ease}
+.gb-category-link:active{transform:scale(.98);background:#f7eee6}
+.gb-category-link b{font-size:.88rem;line-height:1.2}
+.gb-category-icon{font-size:1.15rem;flex:0 0 auto}
+@media(max-width:760px){.gb-category-navigation{padding:17px 12px 20px}.gb-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gb-category-link{min-height:54px;padding:9px 7px}.gb-category-link b{font-size:.82rem}.gb-category-heading h2{font-size:1.25rem}}
 </style><style id="grazia-logo-visibility-fix">
 /* Restaura a logo original em todos os pontos da página */
 .site-header .brand-logo{display:flex!important;visibility:visible!important;opacity:1!important}
@@ -188,6 +199,12 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 
 <div class="top-strip"><span>Peças selecionadas • poucas unidades</span><span>Pix • Crédito • Débito</span><span>Petrópolis e região: entrega a combinar</span></div>
 <header class="site-header"><div class="container header-row"><a class="brand brand-logo" href="#inicio" aria-label="Grazia Babys — Moda com amor"><img src="Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png" alt="Logo original Grazia Babys — Moda com amor"></a><button class="menu-button" type="button" aria-label="Abrir menu">☰</button><nav class="main-menu"><a href="#inicio">Início</a><a href="#produtos">Catálogo</a><a href="#contato">Contato</a><a href="admin.html" aria-label="Acessar área administrativa" title="Área administrativa" style="display:inline-flex;align-items:center;gap:5px;white-space:nowrap">🔒 <span>Admin</span></a></nav></div></header>
+<section id="category-navigation" class="gb-category-navigation" aria-label="Navegue por categoria">
+  <div class="container">
+    <div class="gb-category-heading"><span>Encontre rapidinho</span><h2>Compre por categoria</h2></div>
+    <div id="categoryCovers" class="gb-category-grid"><p>Carregando categorias...</p></div>
+  </div>
+</section>
 <div id="logoViewer" class="logo-viewer" aria-hidden="true" role="dialog" aria-label="Logo Grazia Babys ampliada"><button type="button" class="logo-viewer-close" aria-label="Fechar imagem">×</button><img src="Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png" alt="Logo Grazia Babys — Moda com amor ampliada"></div>
 <main style="--store-primary:#654331;--store-accent:#b58b6d;--store-bg:#f5eee5">
 <section id="inicio" class="gb-home-hero gb-home-cover" aria-label="Capa Grazia Babys — moda infantil"><a class="gb-cover-link" href="#produtos" aria-label="Conheça o catálogo Grazia Babys"><img class="gb-cover-image" src="Grazia%20Babys_%20Pequenos%20Encantos.png?v=20261213" alt="Grazia Babys — crianças de 1 a 2 anos vestindo peças da marca, com a logo original em destaque"></a></section><section class="gb-home-video-section" aria-label="Vídeo de apresentação Grazia Babys" style="display:none"><div class="container"><video class="gb-home-video" id="gbHomeVideo" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de apresentação da Grazia Babys"></video></div></section><section class="new-arrivals"><div class="container"><span>Novidades</span><p>Novas escolhas para os pequenos, sempre com o jeitinho Grazia Babys.</p></div></section><section id="produtos" class="catalog-sections"><div class="container"><div id="catalogSections"><p>Carregando coleção...</p></div></div></section>
@@ -258,7 +275,7 @@ logoViewer.addEventListener("click",e=>{if(e.target===logoViewer)closeLogoViewer
 
 document.querySelector(".menu-button").onclick=()=>document.querySelector(".main-menu").classList.toggle("open");
 
-fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(data=>{const l=data.loja||{};all=Array.isArray(data.produtos)?data.produtos:[];zap=digits(l.whatsapp);if(l.nome_loja)document.getElementById("nome-loja").textContent=l.nome_loja;if(l.slogan){const s1=document.getElementById("slogan"),s2=document.getElementById("slogan2");if(s1)s1.textContent=l.slogan;if(s2)s2.textContent=l.slogan}if(l.titulo_produtos){const tp=document.getElementById("titulo-produtos");if(tp)tp.textContent=l.titulo_produtos;}if(l.texto_contato)document.getElementById("texto-contato").textContent=l.texto_contato;["whatsapp-contato","whatsapp-floating"].forEach(id=>document.getElementById(id).href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent("Olá! Vim pelo site da Grazia Babys e gostaria de informações sobre as peças."): "#");const homeVideo=document.getElementById("gbHomeVideo");if(homeVideo){const videoSection=homeVideo.closest(".gb-home-video-section");homeVideo.addEventListener("loadeddata",()=>{if(videoSection)videoSection.style.display=""},{once:true});homeVideo.addEventListener("error",()=>{if(videoSection)videoSection.style.display="none"},{once:true});homeVideo.src="videos/destaque.mp4?ts="+Date.now();}renderCatalog()}).catch(()=>document.getElementById("catalogSections").innerHTML="<p>Não foi possível carregar o catálogo agora.</p>");
+fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(data=>{const l=data.loja||{};all=Array.isArray(data.produtos)?data.produtos:[];zap=digits(l.whatsapp);if(l.nome_loja)document.getElementById("nome-loja").textContent=l.nome_loja;if(l.slogan){const s1=document.getElementById("slogan"),s2=document.getElementById("slogan2");if(s1)s1.textContent=l.slogan;if(s2)s2.textContent=l.slogan}if(l.titulo_produtos){const tp=document.getElementById("titulo-produtos");if(tp)tp.textContent=l.titulo_produtos;}if(l.texto_contato)document.getElementById("texto-contato").textContent=l.texto_contato;["whatsapp-contato","whatsapp-floating"].forEach(id=>document.getElementById(id).href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent("Olá! Vim pelo site da Grazia Babys e gostaria de informações sobre as peças."): "#");const homeVideo=document.getElementById("gbHomeVideo");if(homeVideo){const videoSection=homeVideo.closest(".gb-home-video-section");homeVideo.addEventListener("loadeddata",()=>{if(videoSection)videoSection.style.display=""},{once:true});homeVideo.addEventListener("error",()=>{if(videoSection)videoSection.style.display="none"},{once:true});homeVideo.src="videos/destaque.mp4?ts="+Date.now();}renderCategoryCovers();renderCatalog()}).catch(()=>document.getElementById("catalogSections").innerHTML="<p>Não foi possível carregar o catálogo agora.</p>");
 </script><!-- pages-redeploy-2026-12-29-video -->
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
 <script id="gb-fairy-opening-script">
