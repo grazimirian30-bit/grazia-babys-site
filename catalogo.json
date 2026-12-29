@@ -49,8 +49,8 @@
       "imagem": ""
     },
     {
-      "nome": "Blusas bordadas femininas",
-      "descricao": "Blusas bordadas e com aplicações delicadas para meninas",
+      "nome": "Blusas artesanais de menina",
+      "descricao": "Blusas infantis artesanais com bordados e aplicações delicadas para meninas",
       "icone": "✿",
       "imagem": ""
     },
@@ -91,7 +91,7 @@
       "nome": "Blusa azul com borboleta em ribana",
       "preco": 39.9,
       "preco_promocional": null,
-      "categoria": "Blusas artesanais",
+      "categoria": "Blusas artesanais de menina",
       "tamanho": "4 anos",
       "cor": "Azul",
       "descricao": "Blusa azul com borboleta em ribana",
@@ -655,7 +655,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 17,
@@ -676,7 +676,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 18,
@@ -697,7 +697,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 19,
@@ -718,7 +718,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 20,
@@ -739,7 +739,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 22,
@@ -760,7 +760,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 24,
@@ -781,7 +781,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 33,
@@ -802,7 +802,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 34,
@@ -823,7 +823,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas femininas"
+      "categoria": "Blusas artesanais de menina"
     },
     {
       "id": 21,
@@ -844,7 +844,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas bordadas"
+      "categoria": "Vestidos"
     },
     {
       "id": 25,
