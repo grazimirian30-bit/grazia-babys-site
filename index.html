@@ -37,7 +37,12 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 .gb-category-link b{font-size:.84rem;line-height:1.15}
 .gb-category-icon{font-size:1rem;flex:0 0 auto}
 @media(max-width:760px){.gb-category-navigation{padding:9px 10px}.gb-category-grid{gap:7px}.gb-category-link{min-height:38px;padding:8px 12px}.gb-category-link b{font-size:.78rem}}
-</style><style id="grazia-logo-visibility-fix">
+<style id="gb-category-horizontal-override">
+#categoryCovers{display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:flex-start!important;gap:9px!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;scrollbar-width:none!important;-webkit-overflow-scrolling:touch!important}
+#categoryCovers::-webkit-scrollbar{display:none!important}
+#categoryCovers>.gb-category-link{display:inline-flex!important;flex:0 0 auto!important;width:auto!important;min-width:max-content!important;white-space:nowrap!important}
+@media(max-width:760px){#categoryCovers{gap:7px!important}}
+</style></style><style id="grazia-logo-visibility-fix">
 /* Restaura a logo original em todos os pontos da página */
 .site-header .brand-logo{display:flex!important;visibility:visible!important;opacity:1!important}
 .site-header .brand-logo img{display:block!important;visibility:visible!important;opacity:1!important;width:82px!important;height:76px!important;max-height:76px!important;object-fit:contain!important}
