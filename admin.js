@@ -105,7 +105,19 @@
     $("formTitle").textContent=p?"Editar produto":"Cadastrar nova peça";
     $("fName").value=p?.nome||"";$("fPrice").value=p?.preco??"";
     $("fPromo").value=p?.preco_promocional??"";
-    $("fCategory").value=p?.categoria||"Outros";
+    const categorySelect=$("fCategory");
+    const knownCategories=new Set(Array.from(categorySelect.options).map(option=>option.value));
+    const catalogCategories=[...(Array.isArray(doc?.categorias)?doc.categorias.map(item=>item.nome):[]),...products.map(item=>item.categoria).filter(Boolean)];
+    catalogCategories.forEach(category=>{
+      if(!knownCategories.has(category)){
+        const option=document.createElement("option");option.value=category;option.textContent=category;categorySelect.appendChild(option);knownCategories.add(category);
+      }
+    });
+    const selectedCategory=p?.categoria||"Outros";
+    if(!knownCategories.has(selectedCategory)){
+      const option=document.createElement("option");option.value=selectedCategory;option.textContent=selectedCategory;categorySelect.appendChild(option);
+    }
+    categorySelect.value=selectedCategory;
     $("fSize").value=p?.tamanho||"";$("fColor").value=p?.cor||"";
     $("fQty").value=p?.estoque??1;
     $("fDescription").value=p?.descricao||"";
