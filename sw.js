@@ -1,6 +1,6 @@
 // Grazia Babys — vitrine com suporte offline.
 // O painel administrativo continua exigindo internet.
-const CACHE = "grazia-babys-offline-v34";
+const CACHE = "grazia-babys-offline-v35";
 const CORE = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const CORE = [
   "./assets/fairy-effects.css",
   "./manifest.webmanifest",
   "./catalogo.json",
+  "./videos/destaque.mp4",
   "./Logo%20Grazia%20Babys%20em%20Feltro%20Pastel%20(1).png",
   "./Grazia%20Babys_%20Pequenos%20Encantos.png",
   "./Gemini_Generated_Image_hs4alzhs4alzhs4a.jpeg",
