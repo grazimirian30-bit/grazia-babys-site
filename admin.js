@@ -273,5 +273,44 @@
   $("closeModalBtn").addEventListener("click",closeEditor);
   $("cancelModalBtn").addEventListener("click",closeEditor);
   window.addEventListener("beforeunload",e=>{if(changed){e.preventDefault();e.returnValue=""}});
+
+  let homepageVideoObjectUrl=null;
+  $("homepageVideoFile").addEventListener("change",()=>{
+    const file=$("homepageVideoFile").files?.[0],preview=$("homepageVideoPreview"),empty=$("videoPreviewEmpty"),info=$("videoUploadInfo"),button=$("publishVideoBtn");
+    button.disabled=true;
+    if(homepageVideoObjectUrl){URL.revokeObjectURL(homepageVideoObjectUrl);homepageVideoObjectUrl=null}
+    if(!file){preview.removeAttribute("src");preview.load();empty.hidden=false;info.textContent="O vídeo atual será substituído quando o envio terminar.";return}
+    if(file.type!=="video/mp4"&&!/\.mp4$/i.test(file.name)){info.textContent="Formato inválido. Selecione um arquivo MP4.";return}
+    if(file.size>50*1024*1024){info.textContent="O vídeo ultrapassa o limite de 50 MB. Escolha um arquivo menor.";return}
+    homepageVideoObjectUrl=URL.createObjectURL(file);preview.src=homepageVideoObjectUrl;preview.load();empty.hidden=true;button.disabled=false;
+    info.textContent=file.name+" — "+(file.size/1024/1024).toFixed(1)+" MB. Confira a prévia e publique quando estiver pronta.";
+  });
+  $("publishVideoBtn").addEventListener("click",async()=>{
+    const file=$("homepageVideoFile").files?.[0];if(!file||busy)return;
+    if(file.size>50*1024*1024){showMessage("O vídeo deve ter até 50 MB.",true);return}
+    setBusy(true);$("publishVideoBtn").disabled=true;$("videoUploadInfo").textContent="Preparando o vídeo para envio…";
+    try{
+      const base64=await new Promise((resolve,reject)=>{
+        const reader=new FileReader();
+        reader.onload=()=>{const value=String(reader.result||"");if(!value.includes(","))reject(new Error("Não foi possível preparar o vídeo."));else resolve(value.split(",")[1]);};
+        reader.onerror=()=>reject(new Error("Não foi possível ler o vídeo do dispositivo."));
+        reader.readAsDataURL(file);
+      });
+      const path="videos/destaque.mp4";let existingSha;
+      try{const existing=await request("GET",contentPath(path)+"?ref="+BRANCH);existingSha=existing.sha;}
+      catch(err){if(!String(err.message).includes("HTTP 404"))throw err;}
+      const body={message:"video: atualizar apresentação da página inicial Grazia Babys",content:base64,branch:BRANCH};
+      if(existingSha)body.sha=existingSha;
+      await request("PUT",contentPath(path),body);
+      $("videoUploadInfo").textContent="✅ Vídeo enviado! A página inicial será atualizada em instantes.";
+      showMessage("Vídeo publicado no repositório. O site público será atualizado após a publicação do GitHub Pages.");
+      $("homepageVideoFile").value="";
+    }catch(err){
+      $("videoUploadInfo").textContent="Não foi possível publicar: "+(err.message||"Tente novamente.");
+      showMessage("Falha ao publicar o vídeo. "+(err.message||"Tente novamente."),true);
+      $("publishVideoBtn").disabled=false;
+    }finally{setBusy(false)}
+  });
+
   window.__graziaAdminReady=true;
 })();
