@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 85,
+      "nome": "1pc: YEATION e 1pc de Verão, Manga Fina Sem Mangas com Gola Borboleta, Coelho, Roupa Triângulo de Uma Peça Cáqui e Fart",
+      "preco": 49.9,
+      "preco_promocional": null,
+      "categoria": "Bodys",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/produtos/85-1798625889940-9s1ubd.jpg",
+      "imagens": [
+        "imagens/produtos/85-1798625889940-9s1ubd.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-85",
+      "promocao": 0
+    },
+    {
       "id": 84,
       "nome": "Vestido de Verão para Bebé Menina  Rosa e Branco às Riscas, Bonito, Aniversário, Tecido Elegante, Deco",
       "preco": 59.9,
