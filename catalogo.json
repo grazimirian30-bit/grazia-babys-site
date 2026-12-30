@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 89,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/89-1798627276383-r5ze94.jpg",
+      "imagens": [
+        "imagens/produtos/89-1798627276383-r5ze94.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-89",
+      "promocao": 0
+    },
+    {
       "id": 88,
       "nome": "Macacão lilás",
       "preco": null,
