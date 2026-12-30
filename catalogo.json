@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 93,
+      "nome": "Calça legging infantil capivara",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Calças",
+      "tamanho": "4 anos",
+      "cor": "Rosa",
+      "descricao": "Suplex",
+      "imagem_principal": "imagens/produtos/93-1798631464255-nb8j1b.jpg",
+      "imagens": [
+        "imagens/produtos/93-1798631464255-nb8j1b.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-93",
+      "promocao": 0
+    },
+    {
       "id": 92,
       "nome": "Conjunto de Vestido de Verão para Bebé Menina com Gola Redonda e Estampado de Cerejas, Design 3D Fácil de Aplicar, Manga",
       "preco": 59.9,
