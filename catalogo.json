@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 92,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/92-1798627397879-1d6489.jpg",
+      "imagens": [
+        "imagens/produtos/92-1798627397879-1d6489.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-92",
+      "promocao": 0
+    },
+    {
       "id": 91,
       "nome": "Vestido",
       "preco": null,
