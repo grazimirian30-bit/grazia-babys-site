@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 90,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/90-1798627307441-2wczwu.jpg",
+      "imagens": [
+        "imagens/produtos/90-1798627307441-2wczwu.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-90",
+      "promocao": 0
+    },
+    {
       "id": 89,
       "nome": "Vestido",
       "preco": null,
