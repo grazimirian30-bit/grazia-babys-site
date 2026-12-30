@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 100,
+      "nome": "Conjunto menina estampado malha",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Conjuntos femininos",
+      "tamanho": "8 anos",
+      "cor": "",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/produtos/100-1798634562827-5v68m6.jpg",
+      "imagens": [
+        "imagens/produtos/100-1798634562827-5v68m6.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-100",
+      "promocao": 0
+    },
+    {
       "id": 99,
       "nome": "Blusa estampada malha menina",
       "preco": 29.9,
