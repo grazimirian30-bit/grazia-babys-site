@@ -1413,7 +1413,7 @@
       ],
       "destaque": 0,
       "promocao": 0,
-      "esgotado": false,
+      "esgotado": true,
       "oculto": false,
       "categoria": "Shorts"
     },
