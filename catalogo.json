@@ -87,31 +87,11 @@
   ],
   "produtos": [
     {
-      "id": 99,
-      "nome": "Blusa estampada malha menina",
-      "preco": 29.9,
-      "preco_promocional": null,
-      "categoria": "Camisetas estampadas",
-      "tamanho": "",
-      "cor": "",
-      "descricao": "100% algodão",
-      "imagem_principal": "imagens/produtos/99-1798631775912-27v904.jpg",
-      "imagens": [
-        "imagens/produtos/99-1798631775912-27v904.jpg"
-      ],
-      "esgotado": false,
-      "oculto": false,
-      "destaque": 0,
-      "estoque": 1,
-      "slug": "peca-99",
-      "promocao": 0
-    },
-    {
       "id": 98,
       "nome": "Conjunto menina estampado malha",
-      "preco": null,
+      "preco": 39.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Conjuntos femininos",
       "tamanho": "",
       "cor": "",
       "descricao": "",
@@ -129,9 +109,9 @@
     {
       "id": 97,
       "nome": "Conjunto menina estampado malha",
-      "preco": null,
+      "preco": 39.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Conjuntos femininos",
       "tamanho": "",
       "cor": "",
       "descricao": "",
@@ -147,31 +127,11 @@
       "promocao": 0
     },
     {
-      "id": 96,
-      "nome": "Conjunto menina estampado malha",
-      "preco": null,
-      "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
-      "cor": "",
-      "descricao": "",
-      "imagem_principal": "imagens/produtos/96-1798631625365-iela0i.jpg",
-      "imagens": [
-        "imagens/produtos/96-1798631625365-iela0i.jpg"
-      ],
-      "esgotado": false,
-      "oculto": false,
-      "destaque": 0,
-      "estoque": 1,
-      "slug": "peca-96",
-      "promocao": 0
-    },
-    {
       "id": 95,
       "nome": "Conjunto menina estampado malha",
-      "preco": null,
+      "preco": 39.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Conjuntos femininos",
       "tamanho": "",
       "cor": "",
       "descricao": "",
