@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 95,
+      "nome": "Conjunto menina estampado malha",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/95-1798631605107-wldqzv.jpg",
+      "imagens": [
+        "imagens/produtos/95-1798631605107-wldqzv.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-95",
+      "promocao": 0
+    },
+    {
       "id": 94,
       "nome": "Conjunto menina estampado malha",
       "preco": 39.9,
