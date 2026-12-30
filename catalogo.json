@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 99,
+      "nome": "Blusa estampada malha menina",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Camisetas estampadas",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/produtos/99-1798631775912-27v904.jpg",
+      "imagens": [
+        "imagens/produtos/99-1798631775912-27v904.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-99",
+      "promocao": 0
+    },
+    {
       "id": 98,
       "nome": "Conjunto menina estampado malha",
       "preco": null,
