@@ -89,12 +89,12 @@
     {
       "id": 92,
       "nome": "Conjunto de Vestido de Verão para Bebé Menina com Gola Redonda e Estampado de Cerejas, Design 3D Fácil de Aplicar, Manga",
-      "preco": null,
+      "preco": 59.9,
       "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
+      "categoria": "Vestidos",
+      "tamanho": "2-3 anos",
       "cor": "",
-      "descricao": "",
+      "descricao": "100% poliéster",
       "imagem_principal": "imagens/produtos/92-1798627397879-1d6489.jpg",
       "imagens": [
         "imagens/produtos/92-1798627397879-1d6489.jpg"
@@ -109,12 +109,12 @@
     {
       "id": 91,
       "nome": "Vestido Infantil Feminino de Camisola com Gola Redonda para Primavera/Verão, Vestido de Princesa Elfa com Decoração de L",
-      "preco": null,
+      "preco": 59.9,
       "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
-      "cor": "",
-      "descricao": "",
+      "categoria": "Vestidos",
+      "tamanho": "12-18 meses",
+      "cor": "Marfim",
+      "descricao": "100% poliéster",
       "imagem_principal": "imagens/produtos/91-1798627357190-0qi9ro.jpg",
       "imagens": [
         "imagens/produtos/91-1798627357190-0qi9ro.jpg"
