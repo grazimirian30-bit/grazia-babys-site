@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 83,
+      "nome": "Vestido infantil para meninas CIGANINHA avulso rodado gode",
+      "preco": 49.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "",
+      "cor": "Azul",
+      "descricao": "Material 100% algodão",
+      "imagem_principal": "imagens/produtos/83-1798624952771-xzi8rq.jpg",
+      "imagens": [
+        "imagens/produtos/83-1798624952771-xzi8rq.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-83",
+      "promocao": 0
+    },
+    {
       "id": 82,
       "nome": "Blusa azul com borboleta em ribana",
       "preco": 39.9,
