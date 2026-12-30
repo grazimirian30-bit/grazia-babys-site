@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 84,
+      "nome": "Vestido de Verão para Bebé Menina  Rosa e Branco às Riscas, Bonito, Aniversário, Tecido Elegante, Deco",
+      "preco": 59.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "2-3 anos",
+      "cor": "Branco e rosa",
+      "descricao": "Poliéster e elastano",
+      "imagem_principal": "imagens/produtos/84-1798625749659-7m7x6a.jpg",
+      "imagens": [
+        "imagens/produtos/84-1798625749659-7m7x6a.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-84",
+      "promocao": 0
+    },
+    {
       "id": 83,
       "nome": "Vestido infantil para meninas CIGANINHA avulso rodado gode",
       "preco": 49.9,
