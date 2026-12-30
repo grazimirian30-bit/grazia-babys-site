@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 99,
+      "nome": "Blusa estampada malha menina",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Camisetas estampadas",
+      "tamanho": "6 anos",
+      "cor": "Branco",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/produtos/99-1798634491609-chbry9.jpg",
+      "imagens": [
+        "imagens/produtos/99-1798634491609-chbry9.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-99",
+      "promocao": 0
+    },
+    {
       "id": 98,
       "nome": "Conjunto menina estampado malha",
       "preco": 39.9,
@@ -94,7 +114,7 @@
       "categoria": "Conjuntos femininos",
       "tamanho": "4 anos",
       "cor": "Cinza e verde",
-      "descricao": "",
+      "descricao": "100% algodão",
       "imagem_principal": "imagens/produtos/98-1798631668247-k4tzjf.jpg",
       "imagens": [
         "imagens/produtos/98-1798631668247-k4tzjf.jpg"
@@ -114,7 +134,7 @@
       "categoria": "Conjuntos femininos",
       "tamanho": "8 anos",
       "cor": "Lilás e preto",
-      "descricao": "",
+      "descricao": "100% algodão",
       "imagem_principal": "imagens/produtos/97-1798631646087-ihep1j.jpg",
       "imagens": [
         "imagens/produtos/97-1798631646087-ihep1j.jpg"
@@ -134,7 +154,7 @@
       "categoria": "Conjuntos femininos",
       "tamanho": "6 anos",
       "cor": "",
-      "descricao": "",
+      "descricao": "100% algodão",
       "imagem_principal": "imagens/produtos/95-1798631605107-wldqzv.jpg",
       "imagens": [
         "imagens/produtos/95-1798631605107-wldqzv.jpg"
