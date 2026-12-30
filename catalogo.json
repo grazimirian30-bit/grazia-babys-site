@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 87,
+      "nome": "Vestido branco delicado",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/87-1798627203162-ub985i.jpg",
+      "imagens": [
+        "imagens/produtos/87-1798627203162-ub985i.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-87",
+      "promocao": 0
+    },
+    {
       "id": 86,
       "nome": "Vestido coração",
       "preco": null,
