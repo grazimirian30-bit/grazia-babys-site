@@ -1,6 +1,6 @@
 // Grazia Babys — vitrine com suporte offline.
 // O painel administrativo continua exigindo internet.
-const CACHE = "grazia-babys-offline-v43";
+const CACHE = "grazia-babys-offline-v44";
 const CORE = [
   "./",
   "./index.html",
