@@ -263,10 +263,10 @@ function renderCatalog(){
    bySize.get(key).items.push(p);
   });
   const sizeOrder=label=>{
-   const value=String(label).toLocaleLowerCase("pt-BR").replace(/\\s+/g," ").trim();
+   const value=String(label).toLocaleLowerCase("pt-BR").replace(/\s+/g," ").trim();
    const letters={"rn":0,"recém-nascido":0,"recem-nascido":0,"p":1,"m":2,"g":3,"gg":4,"xg":5,"xgg":6};
    if(Object.prototype.hasOwnProperty.call(letters,value))return {group:2,start:letters[value],end:letters[value]};
-   const match=value.match(/(\\d+)\\s*(?:-\\s*(\\d+)\\s*)?(anos?|meses?|m)?/i);
+   const match=value.match(/(\d+)\s*(?:-\s*(\d+)\s*)?(anos?|meses?|m)?/i);
    if(match){
     const unit=(match[3]||"").toLowerCase();
     const factor=unit.startsWith("ano")?12:1;
