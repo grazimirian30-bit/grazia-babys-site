@@ -84,15 +84,24 @@
         +'</div></div></article>';
     }).join(""):'<p class="empty">Nenhum produto encontrado com estes filtros.</p>';
   }
+  function renderStock(){
+    const root=$("stockList");
+    const ordered=products.slice().sort((a,b)=>String(a.nome||"").localeCompare(String(b.nome||""),"pt-BR"));
+    root.innerHTML=ordered.length?ordered.map(p=>{
+      const qty=Math.max(0,Math.floor(number(p.estoque)));
+      const details=[p.categoria,p.cor,p.tamanho].filter(Boolean).join(" · ");
+      return '<article class="stock-item"><div><b>'+esc(p.nome||"Peça sem nome")+'</b><small>'+esc(details||"Sem variação informada")+'</small></div><strong>'+qty+' un.</strong></article>';
+    }).join(""):'<p class="stock-empty">Nenhuma peça cadastrada no estoque.</p>';
+  }
   function getProduct(id){return products.find(p=>String(p.id)===String(id))}
-  function toggleSold(p){if(!p)return;p.esgotado=p.esgotado!==true;if(p.esgotado){p.estoque=0}else if(number(p.estoque)<=0){p.estoque=1}markDirty();render()}
+  function toggleSold(p){if(!p)return;p.esgotado=p.esgotado!==true;if(p.esgotado){p.estoque=0}else if(number(p.estoque)<=0){p.estoque=1}markDirty();render();renderStock()}
   function toggleHidden(p){if(!p)return;p.oculto=p.oculto!==true;markDirty();render()}
   function deleteProduct(p){
     if(!p||busy)return;
     if(!confirm("Excluir a mercadoria \""+String(p.nome||"sem nome")+"\" do catálogo? A exclusão será publicada apenas quando você clicar em Publicar alterações."))return;
     products=products.filter(item=>String(item.id)!==String(p.id));
     uploads.delete(String(p.id));
-    markDirty();render();
+    markDirty();render();renderStock();
     showMessage("Mercadoria removida da lista. Clique em Publicar alterações para confirmar no site.");
   }
   function updatePhotoPreview(path){
@@ -209,7 +218,7 @@
       const next=clone(doc);next.produtos=products;
       const response=await request("PUT",contentPath("catalogo-grazia.json"),{message:"catalogo: atualizar peças adultas pelo painel Grazia 16+",content:toBase64(JSON.stringify(next,null,2)+"\n"),sha,branch:BRANCH});
       if(!response.content?.sha)throw new Error("O GitHub não confirmou a atualização.");
-      doc=next;sha=response.content.sha;clean();render();
+      doc=next;sha=response.content.sha;clean();render();renderStock();
       showMessage(uploaded>0?"✅ Imagem carregada com sucesso! "+uploaded+" foto(s) enviada(s) e vinculada(s) ao produto. O site público será atualizado após a publicação do GitHub Pages.":"✅ Catálogo salvo no GitHub! O site público será atualizado após a publicação do GitHub Pages.");
     }catch(error){showMessage("Não foi possível concluir o envio. "+(error.message||"Tente novamente."),true)}
     finally{setBusy(false)}
@@ -251,6 +260,7 @@
   $("saveBtn").addEventListener("click",save);
   $("saveBottomBtn").addEventListener("click",save);
   $("reloadBtn").addEventListener("click",reload);
+  $("stockBtn").addEventListener("click",()=>{const panel=$("stockPanel");panel.hidden=!panel.hidden;if(!panel.hidden){renderStock();panel.scrollIntoView({behavior:"smooth",block:"start"});$("stockBtn").textContent="✕ Fechar estoque";}else{$("stockBtn").textContent="📦 Estoque Grazia";}});
   $("search").addEventListener("input",render);
   $("filter").addEventListener("change",render);
   $("addBtn").addEventListener("click",()=>setForm(null));
