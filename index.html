@@ -185,9 +185,12 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 </style>
 <style id="gb-hide-category-shortcuts">#categorias,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style><style id="gb-catalog-size-inline">.gb-catalog-price-size{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px!important}.gb-catalog-price-size .gb-catalog-size{display:inline-block;color:#765d50;font-size:.82rem;font-weight:700;line-height:1.2}@media(max-width:620px){.gb-catalog-price-size{gap:6px!important}.gb-catalog-price-size .gb-catalog-size{font-size:.72rem}}</style><style id="gb-home-video-style">.gb-home-video-section{padding:24px 16px 30px;background:#fff8f1}.gb-home-video-section .container{max-width:560px;margin:0 auto}.gb-home-video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:9/16;object-fit:contain;background:#f7eee8;border-radius:18px;box-shadow:0 8px 26px rgba(80,55,42,.12)}@media(max-width:620px){.gb-home-video-section{padding:16px 12px 22px}.gb-home-video{max-height:72vh;border-radius:14px}}</style>
 <style id="gb-magic-sound-style">
-#gb-magic-sound{position:fixed;right:14px;bottom:18px;z-index:2147483647;border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:10px 14px;background:rgba(255,250,243,.94);color:#654331;font:600 13px/1.2 Arial,sans-serif;box-shadow:0 4px 18px rgba(75,45,30,.18);backdrop-filter:blur(8px);cursor:pointer}
-#gb-magic-sound[hidden]{display:none!important}
-@media(prefers-reduced-motion:reduce){#gb-magic-sound{transition:none}}
+#gb-music-launch{position:fixed;right:14px;bottom:18px;z-index:2147483646;border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:11px 16px;background:rgba(255,250,243,.97);color:#654331;font:700 13px/1.2 Arial,sans-serif;box-shadow:0 4px 18px rgba(75,45,30,.2);backdrop-filter:blur(8px);cursor:pointer}
+#gb-music-player{position:fixed;right:12px;bottom:66px;z-index:2147483647;width:260px;height:200px;padding:24px 6px 6px;background:#fffaf3;border:1px solid #ead9ca;border-radius:14px;box-shadow:0 8px 28px rgba(75,45,30,.24)}
+#gb-music-player[hidden]{display:none!important}
+#gb-music-player iframe{display:block;width:100%;height:100%;border:0;border-radius:8px}
+#gb-music-close{position:absolute;right:7px;top:3px;border:0;background:transparent;color:#654331;font-size:20px;line-height:20px;cursor:pointer}
+@media(max-width:360px){#gb-music-player{right:8px;width:calc(100vw - 24px);max-width:260px}#gb-music-launch{right:10px;bottom:12px}}
 </style>
 <style id="gb-catalog-size-groups">.catalog-size-group{margin:22px 0 30px}.catalog-size-heading{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:9px 14px;border-left:3px solid #c58e9c;border-radius:0 10px 10px 0;background:#fff7f3;color:#76513f;font-size:1rem;font-weight:700;letter-spacing:.02em}.catalog-size-group .products-grid{margin-top:0}@media(max-width:620px){.catalog-size-group{margin:16px 0 24px}.catalog-size-heading{font-size:.92rem;padding:8px 11px}}</style>\n</head>
 <body>
@@ -280,39 +283,25 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 
 <script id="gb-magic-sound-script">
 (()=> {
- const button=document.createElement('button');
- button.id='gb-magic-sound';button.type='button';button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desativar som mágico');document.body.appendChild(button);
- let ctx=null,enabled=true,played=false,playing=false;
- const notes=[{f:1567.98,t:0},{f:1975.53,t:.13},{f:2349.32,t:.29},{f:2637.02,t:.47},{f:3135.96,t:.68},{f:2349.32,t:.91},{f:3520,t:1.12},{f:3135.96,t:1.34}];
- function bell(freq,when,volume){
-  [1,2.756,5.404].forEach((ratio,index)=>{
-   const osc=ctx.createOscillator(),gain=ctx.createGain(),peak=volume*(index===0?1:index===1?.24:.09);
-   osc.type='sine';osc.frequency.setValueAtTime(freq*ratio,when);
-   gain.gain.setValueAtTime(.0001,when);gain.gain.exponentialRampToValueAtTime(Math.max(.0002,peak),when+.012);
-   gain.gain.exponentialRampToValueAtTime(.0001,when+(index===0?.72:index===1?.43:.27));
-   osc.connect(gain);gain.connect(ctx.destination);osc.start(when);osc.stop(when+.76);
-  });
- }
- async function playMagic(){
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC){button.textContent='♪ Som indisponível';return false;}
-  try{
-   ctx=ctx||new AC();if(ctx.state!=='running')await ctx.resume();
-   if(ctx.state!=='running'||!enabled)return false;if(playing)return true;
-   played=true;playing=true;const start=ctx.currentTime+.04;
-   notes.forEach((note,i)=>bell(note.f,start+note.t,.018+(i%3)*.002));
-   window.setTimeout(()=>{playing=false;button.textContent=enabled?'♪ Som mágico: ligado':'♪ Som mágico: desligado';},2300);
-   button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desativar som mágico');return true;
-  }catch(_){return false;}
- }
- button.addEventListener('click',async()=>{
-  if(enabled){enabled=false;button.textContent='♪ Som mágico: desligado';button.setAttribute('aria-label','Ativar som mágico');}
-  else{enabled=true;played=false;const ok=await playMagic();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}}
+ const launch=document.createElement('button');
+ launch.id='gb-music-launch';launch.type='button';launch.textContent='♫ Ouvir APT.';
+ launch.setAttribute('aria-label','Abrir música APT. de ROSÉ e Bruno Mars');
+ const player=document.createElement('div');player.id='gb-music-player';player.hidden=true;
+ player.setAttribute('role','region');player.setAttribute('aria-label','Reprodutor oficial de APT.');
+ const close=document.createElement('button');close.id='gb-music-close';close.type='button';close.textContent='×';close.setAttribute('aria-label','Fechar reprodutor');
+ player.appendChild(close);document.body.append(launch,player);
+ function stopAndClose(){player.replaceChildren(close);player.hidden=true;launch.textContent='♫ Ouvir APT.';launch.setAttribute('aria-label','Abrir música APT. de ROSÉ e Bruno Mars');}
+ close.addEventListener('click',stopAndClose);
+ launch.addEventListener('click',()=>{
+  if(!player.hidden){stopAndClose();return;}
+  const frame=document.createElement('iframe');
+  frame.title='ROSÉ e Bruno Mars — APT. (vídeo oficial)';
+  frame.src='https://www.youtube-nocookie.com/embed/ekr2nIex040?autoplay=1&controls=1&rel=0&playsinline=1';
+  frame.allow='autoplay; encrypted-media; picture-in-picture; clipboard-write; web-share';
+  frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;
+  player.insertBefore(frame,close);player.hidden=false;
+  launch.textContent='♫ Fechar música';launch.setAttribute('aria-label','Fechar reprodutor de música');
  });
- window.addEventListener('load',async()=>{const ok=await playMagic();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}},{once:true});
- const unlock=async()=>{if(enabled&&!played)await playMagic();};
- document.addEventListener('pointerdown',unlock,{once:true,passive:true});
- document.addEventListener('keydown',unlock,{once:true});
 })();
 </script>
 </body></html>
