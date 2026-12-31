@@ -31,12 +31,6 @@
   },
   "categorias": [
     {
-      "nome": "Blusas lisas",
-      "descricao": "Blusas básicas para o público 16+",
-      "icone": "✦",
-      "imagem": ""
-    },
-    {
       "nome": "Camisa básica masculino",
       "descricao": "Camisas básicas masculinas",
       "icone": "✦",
