@@ -794,7 +794,7 @@
       "preco": 29.9,
       "preco_promocional": null,
       "categoria": "Calças",
-      "tamanho": "",
+      "tamanho": "9-12meses",
       "cor": "Rosa e branco",
       "descricao": "Calça legging infantil bolinha rosa95% poliéster 5% elastano",
       "imagem_principal": "imagens/produtos/76-1798339503421-8j8wav.jpg",
@@ -1102,14 +1102,14 @@
       "tamanho": "2 anos",
       "preco": 49.9,
       "preco_promocional": null,
-      "estoque": 1,
+      "estoque": 0,
       "imagem_principal": "1000461232.webp",
       "imagens": [
         "1000461232.webp"
       ],
       "destaque": 0,
       "promocao": 0,
-      "esgotado": false,
+      "esgotado": true,
       "oculto": false,
       "categoria": "Conjuntos femininos"
     },
