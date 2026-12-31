@@ -281,37 +281,37 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 <script id="gb-magic-sound-script">
 (()=> {
  const button=document.createElement('button');
- button.id='gb-magic-sound';button.type='button';button.textContent='♪ Ouvir efeito mágico';button.setAttribute('aria-label','Ouvir efeito sonoro mágico');document.body.appendChild(button);
- let played=false,ctx;
- async function playMagic(){
-  if(played)return;
+ button.id='gb-magic-sound';button.type='button';button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desligar som mágico');document.body.appendChild(button);
+ let ctx=null,enabled=true,started=false,timer=null,step=0;
+ const pattern=[783.99,987.77,1174.66,1567.98,1318.51,1760,1975.53,1567.98];
+ function sparkle(){
+  if(!enabled||!ctx||ctx.state!=='running')return;
+  const now=ctx.currentTime;
+  const freq=pattern[step%pattern.length];step++;
+  const osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter();
+  osc.type='sine';osc.frequency.setValueAtTime(freq,now);osc.frequency.exponentialRampToValueAtTime(freq*1.012,now+.42);
+  filter.type='lowpass';filter.frequency.value=3600;
+  gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.012,now+.045);gain.gain.exponentialRampToValueAtTime(.0001,now+.72);
+  osc.connect(filter);filter.connect(gain);gain.connect(ctx.destination);osc.start(now);osc.stop(now+.76);
+ }
+ async function startSound(){
   const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC){button.textContent='Áudio não disponível';return;}
+  if(!AC){button.textContent='♪ Som indisponível';return false;}
   try{
    ctx=ctx||new AC();
    if(ctx.state!=='running')await ctx.resume();
-   const start=ctx.currentTime+.04;
-   const notes=[{f:784,t:0,d:.24},{f:988,t:.17,d:.27},{f:1175,t:.36,d:.3},{f:1568,t:.58,d:.42},{f:1976,t:.82,d:.5}];
-   for(const n of notes){
-    const osc=ctx.createOscillator(),gain=ctx.createGain();
-    osc.type='sine';osc.frequency.setValueAtTime(n.f,start+n.t);
-    gain.gain.setValueAtTime(.0001,start+n.t);
-    gain.gain.exponentialRampToValueAtTime(.055,start+n.t+.025);
-    gain.gain.exponentialRampToValueAtTime(.0001,start+n.t+n.d);
-    osc.connect(gain);gain.connect(ctx.destination);osc.start(start+n.t);osc.stop(start+n.t+n.d+.03);
-   }
-   const sparkle=ctx.createOscillator(),sg=ctx.createGain();
-   sparkle.type='triangle';sparkle.frequency.setValueAtTime(2637,start+.48);sparkle.frequency.exponentialRampToValueAtTime(1760,start+1.25);
-   sg.gain.setValueAtTime(.0001,start+.48);sg.gain.exponentialRampToValueAtTime(.018,start+.58);sg.gain.exponentialRampToValueAtTime(.0001,start+1.3);
-   sparkle.connect(sg);sg.connect(ctx.destination);sparkle.start(start+.48);sparkle.stop(start+1.34);
-   played=true;button.textContent='✧ Som mágico ativado';button.classList.add('gb-sound-played');
-   setTimeout(()=>button.remove(),2200);
-  }catch(e){button.textContent='Toque para ouvir o som';}
+   if(ctx.state!=='running')return false;
+   if(!started){started=true;step=0;sparkle();timer=window.setInterval(sparkle,1450);}
+   button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desligar som mágico');return true;
+  }catch(_){return false;}
  }
- button.addEventListener('click',playMagic);
- // O primeiro toque/interação no site libera o áudio em navegadores móveis.
- document.addEventListener('pointerdown',playMagic,{once:true,passive:true});
- document.addEventListener('keydown',playMagic,{once:true});
+ function stopSound(){enabled=false;if(timer){clearInterval(timer);timer=null;}if(ctx&&ctx.state==='running')ctx.suspend().catch(()=>{});button.textContent='♪ Som mágico: desligado';button.setAttribute('aria-label','Ligar som mágico');}
+ button.addEventListener('click',async()=>{if(enabled){stopSound();}else{enabled=true;const ok=await startSound();if(!ok)button.textContent='♪ Toque para ativar';}});
+ // Tenta iniciar automaticamente. Alguns navegadores só liberam áudio após interação.
+ window.addEventListener('load',async()=>{const ok=await startSound();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}}, {once:true});
+ const unlock=async()=>{if(enabled&&!started){await startSound();}};
+ document.addEventListener('pointerdown',unlock,{once:true,passive:true});
+ document.addEventListener('keydown',unlock,{once:true});
 })();
 </script>
 </body></html>
