@@ -183,7 +183,13 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
  .product-card .product-body p.product-composition{font-size:.7rem}
 }
 </style>
-<style id="gb-hide-category-shortcuts">#categorias,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style><style id="gb-catalog-size-inline">.gb-catalog-price-size{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px!important}.gb-catalog-price-size .gb-catalog-size{display:inline-block;color:#765d50;font-size:.82rem;font-weight:700;line-height:1.2}@media(max-width:620px){.gb-catalog-price-size{gap:6px!important}.gb-catalog-price-size .gb-catalog-size{font-size:.72rem}}</style><style id="gb-home-video-style">.gb-home-video-section{padding:24px 16px 30px;background:#fff8f1}.gb-home-video-section .container{max-width:560px;margin:0 auto}.gb-home-video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:9/16;object-fit:contain;background:#f7eee8;border-radius:18px;box-shadow:0 8px 26px rgba(80,55,42,.12)}@media(max-width:620px){.gb-home-video-section{padding:16px 12px 22px}.gb-home-video{max-height:72vh;border-radius:14px}}</style></head>
+<style id="gb-hide-category-shortcuts">#categorias,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style><style id="gb-catalog-size-inline">.gb-catalog-price-size{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px!important}.gb-catalog-price-size .gb-catalog-size{display:inline-block;color:#765d50;font-size:.82rem;font-weight:700;line-height:1.2}@media(max-width:620px){.gb-catalog-price-size{gap:6px!important}.gb-catalog-price-size .gb-catalog-size{font-size:.72rem}}</style><style id="gb-home-video-style">.gb-home-video-section{padding:24px 16px 30px;background:#fff8f1}.gb-home-video-section .container{max-width:560px;margin:0 auto}.gb-home-video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:9/16;object-fit:contain;background:#f7eee8;border-radius:18px;box-shadow:0 8px 26px rgba(80,55,42,.12)}@media(max-width:620px){.gb-home-video-section{padding:16px 12px 22px}.gb-home-video{max-height:72vh;border-radius:14px}}</style>
+<style id="gb-magic-sound-style">
+#gb-magic-sound{position:fixed;right:14px;bottom:18px;z-index:2147483647;border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:10px 14px;background:rgba(255,250,243,.94);color:#654331;font:600 13px/1.2 Arial,sans-serif;box-shadow:0 4px 18px rgba(75,45,30,.18);backdrop-filter:blur(8px);cursor:pointer}
+#gb-magic-sound[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#gb-magic-sound{transition:none}}
+</style>
+</head>
 <body>
 <div id="gb-fairy-opening" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
 
@@ -270,5 +276,14 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
 <script id="gb-fairy-opening-script">
 (()=>{const layer=document.getElementById("gb-fairy-opening");if(!layer)return;document.documentElement.classList.add("gb-fairy-opening-active");window.setTimeout(()=>{layer.classList.add("is-leaving");window.setTimeout(()=>{layer.remove();document.documentElement.classList.remove("gb-fairy-opening-active")},900)},6500)})();
+</script>
+
+<script id="gb-magic-sound-script">
+(()=>{
+ const button=document.createElement('button');button.id='gb-magic-sound';button.type='button';button.textContent='✧ Ativar som mágico';button.setAttribute('aria-label','Ativar efeito sonoro mágico da abertura');document.body.appendChild(button);
+ let played=false,ctx;
+ function playMagic(){if(played)return;played=true;button.hidden=true;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();const start=ctx.currentTime+0.03;const notes=[{f:783.99,t:0,d:.22},{f:987.77,t:.16,d:.25},{f:1174.66,t:.34,d:.28},{f:1567.98,t:.55,d:.48},{f:1975.53,t:.76,d:.55}];for(const n of notes){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(n.f,start+n.t);g.gain.setValueAtTime(.0001,start+n.t);g.gain.exponentialRampToValueAtTime(.045,start+n.t+.035);g.gain.exponentialRampToValueAtTime(.0001,start+n.t+n.d);o.connect(g);g.connect(ctx.destination);o.start(start+n.t);o.stop(start+n.t+n.d+.04)}const shimmer=ctx.createOscillator(),sg=ctx.createGain();shimmer.type='sine';shimmer.frequency.setValueAtTime(2637,start+.45);shimmer.frequency.exponentialRampToValueAtTime(1760,start+1.2);sg.gain.setValueAtTime(.0001,start+.45);sg.gain.exponentialRampToValueAtTime(.012,start+.55);sg.gain.exponentialRampToValueAtTime(.0001,start+1.25);shimmer.connect(sg);sg.connect(ctx.destination);shimmer.start(start+.45);shimmer.stop(start+1.3);ctx.resume().catch(()=>{});}catch(_){}}
+ button.addEventListener('click',playMagic,{once:true});
+})();
 </script>
 </body></html>
