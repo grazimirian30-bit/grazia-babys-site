@@ -186,7 +186,7 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 <style id="gb-hide-category-shortcuts">#categorias,.gb-category-strip{display:none!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}</style><style id="gb-catalog-size-inline">.gb-catalog-price-size{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px!important}.gb-catalog-price-size .gb-catalog-size{display:inline-block;color:#765d50;font-size:.82rem;font-weight:700;line-height:1.2}@media(max-width:620px){.gb-catalog-price-size{gap:6px!important}.gb-catalog-price-size .gb-catalog-size{font-size:.72rem}}</style><style id="gb-home-video-style">.gb-home-video-section{padding:24px 16px 30px;background:#fff8f1}.gb-home-video-section .container{max-width:560px;margin:0 auto}.gb-home-video{display:block;width:100%;height:auto;max-height:78vh;aspect-ratio:9/16;object-fit:contain;background:#f7eee8;border-radius:18px;box-shadow:0 8px 26px rgba(80,55,42,.12)}@media(max-width:620px){.gb-home-video-section{padding:16px 12px 22px}.gb-home-video{max-height:72vh;border-radius:14px}}</style>
 <style id="gb-magic-sound-style">
 #gb-music-launch{position:fixed;right:14px;bottom:18px;z-index:2147483646;border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:11px 16px;background:rgba(255,250,243,.97);color:#654331;font:700 13px/1.2 Arial,sans-serif;box-shadow:0 4px 18px rgba(75,45,30,.2);backdrop-filter:blur(8px);cursor:pointer}
-#gb-music-player{position:fixed;right:12px;bottom:66px;z-index:2147483647;width:260px;height:200px;padding:24px 6px 6px;background:#fffaf3;border:1px solid #ead9ca;border-radius:14px;box-shadow:0 8px 28px rgba(75,45,30,.24)}
+#gb-music-player{position:fixed;right:12px;bottom:66px;z-index:2147483647;width:260px;height:170px;padding:24px 6px 6px;background:#fffaf3;border:1px solid #ead9ca;border-radius:14px;box-shadow:0 8px 28px rgba(75,45,30,.24)}
 #gb-music-player[hidden]{display:none!important}
 #gb-music-player iframe{display:block;width:100%;height:100%;border:0;border-radius:8px}
 #gb-music-close{position:absolute;right:7px;top:3px;border:0;background:transparent;color:#654331;font-size:20px;line-height:20px;cursor:pointer}
@@ -295,8 +295,8 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
  launch.addEventListener('click',()=>{
   if(!player.hidden){stopAndClose();return;}
   const frame=document.createElement('iframe');
-  frame.title='ROSÉ e Bruno Mars — APT. (vídeo oficial)';
-  frame.src='https://www.youtube-nocookie.com/embed/ekr2nIex040?autoplay=1&controls=1&rel=0&playsinline=1';
+  frame.title='ROSÉ e Bruno Mars — APT. (áudio)';
+  frame.src='https://open.spotify.com/embed/track/5vNRhkKd0yEAg8suGBpjeY?utm_source=generator&theme=0';
   frame.allow='autoplay; encrypted-media; picture-in-picture; clipboard-write; web-share';
   frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;
   player.insertBefore(frame,close);player.hidden=false;
