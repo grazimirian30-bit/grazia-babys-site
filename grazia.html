@@ -53,7 +53,6 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
 <section class="section" aria-labelledby="categoryTitle">
 <p class="eyebrow">Explore a coleção</p><h2 id="categoryTitle">Categorias</h2>
 <nav id="categories" class="categories" aria-label="Categorias Grazia">
-<a class="category" href="#pecas" data-category="Blusas lisas"><span class="symbol">✦</span><strong>Blusas lisas</strong></a>
 <a class="category" href="#pecas" data-category="Camisa básica masculino"><span class="symbol">✦</span><strong>Camisa básica masculino</strong></a>
 <a class="category" href="#pecas" data-category="Body feminino"><span class="symbol">♡</span><strong>Body feminino</strong></a>
 <a class="category" href="#pecas" data-category="Cropped feminino"><span class="symbol">✦</span><strong>Cropped feminino</strong></a>
@@ -76,7 +75,7 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  function render(){
   if(!catalog){root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';return;}
   const normalize=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLocaleLowerCase('pt-BR');
-  const aliases={'blusas lisas':['blusas lisas','blusas','camisetas basicas','outros'],'camisa basica masculino':['camisa basica masculino','camisas basicas masculinas','camisetas masculinas'],'body feminino':['body feminino','bodys femininos','body'],'cropped feminino':['cropped feminino','croppeds femininos','cropped'],'vestidos':['vestidos','vestido']};
+  const aliases={'camisa basica masculino':['camisa basica masculino','camisas basicas masculinas','camisetas masculinas'],'body feminino':['body feminino','bodys femininos','body'],'cropped feminino':['cropped feminino','croppeds femininos','cropped'],'vestidos':['vestidos','vestido']};
   const accepted=activeCategory?(aliases[normalize(activeCategory)]||[normalize(activeCategory)]):null;
   const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!accepted||accepted.includes(normalize(p.categoria))));
   root.innerHTML=list.length?list.map(p=>{
