@@ -227,7 +227,7 @@ function renderFeatured(){
   return '<article class="gb-featured-card"><button class="gb-featured-photo" type="button" data-featured-zoom="'+esc(photo)+'" aria-label="Ampliar foto de destaque '+(index+1)+'"><img src="'+esc(photo)+'" alt="Bebê vestindo look infantil Grazia Babys — foto de destaque '+(index+1)+'" loading="eager"></button></article>';
  }).join("");
 }
-function productCard(p){
+function productCard(p,brand="Grazia Babys"){
   const gallery=[...new Set([p.imagem_principal,...(Array.isArray(p.imagens)?p.imagens:[])].filter(Boolean))];
   // Exibe o preço diretamente no cartão do produto.
   const sold=p.esgotado===true;
@@ -242,10 +242,10 @@ function productCard(p){
   const photo=p.imagem_principal?'<img class="product-main-photo" src="'+esc(img(p.imagem_principal))+'" alt="'+esc(p.nome)+'" loading="lazy">':'<div class="product-placeholder" aria-label="Foto não cadastrada">Grazia <b>Babys</b></div>';
   const thumbs=gallery.length>1?'<div class="product-gallery-thumbs" aria-label="Outras fotos desta peça">'+gallery.map((src,i)=>'<button type="button" class="gallery-thumb'+(src===p.imagem_principal?' active':'')+'" data-gallery-src="'+esc(img(src))+'" aria-label="Ver foto '+(i+1)+'"><img src="'+esc(img(src))+'" alt="" loading="lazy"></button>').join('')+'</div>':'';
   const imageInfo='';
-  return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+'</div>'+thumbs+'<div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+priceHtml+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" data-photo="'+esc(p.imagem_principal?new URL(img(p.imagem_principal),location.href).href:'')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
+  return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+'</div>'+thumbs+'<div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+priceHtml+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-brand="'+esc(brand)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" data-photo="'+esc(p.imagem_principal?new URL(img(p.imagem_principal),location.href).href:'')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
 }
 function isGraziaProduct(p){const size=String(p.tamanho||"").toLowerCase().trim();const category=String(p.categoria||"").toLowerCase();const name=String(p.nome||"").toLowerCase();if(category.includes("adult")||name.includes("adult"))return true;const m=size.match(/^(\d+)(?:\s*-\s*\d+)?\s*(?:anos?)?$/);return !!m&&Number(m[1])>14||/^\d+\s*\+/.test(size)}
-function renderGraziaCatalog(){const root=document.getElementById("graziaCatalog");if(!root)return;const items=all.filter(p=>!p.oculto&&isGraziaProduct(p));if(!items.length){root.innerHTML='<div class="gb-grazia-empty"><h3>A coleção está chegando.</h3><p>Em breve, novas peças estarão disponíveis por aqui.</p></div>';return}root.innerHTML='<div class="products-grid">'+items.map(productCard).join("")+'</div>';bindWhatsApp()}
+function renderGraziaCatalog(){const root=document.getElementById("graziaCatalog");if(!root)return;const items=all.filter(p=>!p.oculto&&isGraziaProduct(p));if(!items.length){root.innerHTML='<div class="gb-grazia-empty"><h3>A coleção está chegando.</h3><p>Em breve, novas peças estarão disponíveis por aqui.</p></div>';return}root.innerHTML='<div class="products-grid">'+items.map(p=>productCard(p,"Grazia")).join("")+'</div>';bindWhatsApp()}
 function renderCatalog(){
  const root=document.getElementById("catalogSections");
  if(!root)return;
@@ -290,7 +290,7 @@ function renderCatalog(){
  bindWhatsApp();
 }
 let zap="";
-function productWhatsAppMessage(p){return ["Olá! Tenho interesse nesta peça da Grazia Babys:","Peça: "+p.name,"Tamanho: "+p.size,p.photo?"Foto da peça: "+p.photo:"Foto: não cadastrada","Pode confirmar a disponibilidade e os tamanhos?"].join("\n")}
+function productWhatsAppMessage(p){return ["Olá! Tenho interesse nesta peça da "+(p.brand||"Grazia Babys")+":","Peça: "+p.name,"Tamanho: "+p.size,p.photo?"Foto da peça: "+p.photo:"Foto: não cadastrada","Pode confirmar a disponibilidade e os tamanhos?"].join("\n")}
 function bindWhatsApp(){document.querySelectorAll(".wa-product").forEach(a=>{if(a.classList.contains("is-disabled")){a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.tabIndex=-1;return}a.href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent(productWhatsAppMessage(a.dataset)):"#"})}
 
 
