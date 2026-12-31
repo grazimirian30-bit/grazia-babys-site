@@ -281,35 +281,36 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 <script id="gb-magic-sound-script">
 (()=> {
  const button=document.createElement('button');
- button.id='gb-magic-sound';button.type='button';button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desligar som mágico');document.body.appendChild(button);
- let ctx=null,enabled=true,started=false,timer=null,step=0;
- const pattern=[783.99,987.77,1174.66,1567.98,1318.51,1760,1975.53,1567.98];
- function sparkle(){
-  if(!enabled||!ctx||ctx.state!=='running')return;
-  const now=ctx.currentTime;
-  const freq=pattern[step%pattern.length];step++;
-  const osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter();
-  osc.type='sine';osc.frequency.setValueAtTime(freq,now);osc.frequency.exponentialRampToValueAtTime(freq*1.012,now+.42);
-  filter.type='lowpass';filter.frequency.value=3600;
-  gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.012,now+.045);gain.gain.exponentialRampToValueAtTime(.0001,now+.72);
-  osc.connect(filter);filter.connect(gain);gain.connect(ctx.destination);osc.start(now);osc.stop(now+.76);
+ button.id='gb-magic-sound';button.type='button';button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desativar som mágico');document.body.appendChild(button);
+ let ctx=null,enabled=true,played=false,playing=false;
+ const notes=[{f:1567.98,t:0},{f:1975.53,t:.13},{f:2349.32,t:.29},{f:2637.02,t:.47},{f:3135.96,t:.68},{f:2349.32,t:.91},{f:3520,t:1.12},{f:3135.96,t:1.34}];
+ function bell(freq,when,volume){
+  [1,2.756,5.404].forEach((ratio,index)=>{
+   const osc=ctx.createOscillator(),gain=ctx.createGain(),peak=volume*(index===0?1:index===1?.24:.09);
+   osc.type='sine';osc.frequency.setValueAtTime(freq*ratio,when);
+   gain.gain.setValueAtTime(.0001,when);gain.gain.exponentialRampToValueAtTime(Math.max(.0002,peak),when+.012);
+   gain.gain.exponentialRampToValueAtTime(.0001,when+(index===0?.72:index===1?.43:.27));
+   osc.connect(gain);gain.connect(ctx.destination);osc.start(when);osc.stop(when+.76);
+  });
  }
- async function startSound(){
+ async function playMagic(){
   const AC=window.AudioContext||window.webkitAudioContext;
   if(!AC){button.textContent='♪ Som indisponível';return false;}
   try{
-   ctx=ctx||new AC();
-   if(ctx.state!=='running')await ctx.resume();
-   if(ctx.state!=='running')return false;
-   if(!started){started=true;step=0;sparkle();timer=window.setInterval(sparkle,1450);}
-   button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desligar som mágico');return true;
+   ctx=ctx||new AC();if(ctx.state!=='running')await ctx.resume();
+   if(ctx.state!=='running'||!enabled)return false;if(playing)return true;
+   played=true;playing=true;const start=ctx.currentTime+.04;
+   notes.forEach((note,i)=>bell(note.f,start+note.t,.018+(i%3)*.002));
+   window.setTimeout(()=>{playing=false;button.textContent=enabled?'♪ Som mágico: ligado':'♪ Som mágico: desligado';},2300);
+   button.textContent='♪ Som mágico: ligado';button.setAttribute('aria-label','Desativar som mágico');return true;
   }catch(_){return false;}
  }
- function stopSound(){enabled=false;if(timer){clearInterval(timer);timer=null;}if(ctx&&ctx.state==='running')ctx.suspend().catch(()=>{});button.textContent='♪ Som mágico: desligado';button.setAttribute('aria-label','Ligar som mágico');}
- button.addEventListener('click',async()=>{if(enabled){stopSound();}else{enabled=true;const ok=await startSound();if(!ok)button.textContent='♪ Toque para ativar';}});
- // Tenta iniciar automaticamente. Alguns navegadores só liberam áudio após interação.
- window.addEventListener('load',async()=>{const ok=await startSound();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}}, {once:true});
- const unlock=async()=>{if(enabled&&!started){await startSound();}};
+ button.addEventListener('click',async()=>{
+  if(enabled){enabled=false;button.textContent='♪ Som mágico: desligado';button.setAttribute('aria-label','Ativar som mágico');}
+  else{enabled=true;played=false;const ok=await playMagic();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}}
+ });
+ window.addEventListener('load',async()=>{const ok=await playMagic();if(!ok){button.textContent='♪ Ativar som mágico';button.setAttribute('aria-label','Ativar som mágico');}},{once:true});
+ const unlock=async()=>{if(enabled&&!played)await playMagic();};
  document.addEventListener('pointerdown',unlock,{once:true,passive:true});
  document.addEventListener('keydown',unlock,{once:true});
 })();
