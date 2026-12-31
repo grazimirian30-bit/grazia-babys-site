@@ -75,7 +75,7 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  let catalog=null,activeCategory='';
  function render(){
   if(!catalog){root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';return;}
-  const normalize=value=>String(value??'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim().toLocaleLowerCase('pt-BR');
+  const normalize=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLocaleLowerCase('pt-BR');
   const aliases={'blusas lisas':['blusas lisas','blusas','camisetas basicas','outros'],'camisa basica masculino':['camisa basica masculino','camisas basicas masculinas','camisetas masculinas'],'body feminino':['body feminino','bodys femininos','body'],'cropped feminino':['cropped feminino','croppeds femininos','cropped'],'vestidos':['vestidos','vestido']};
   const accepted=activeCategory?(aliases[normalize(activeCategory)]||[normalize(activeCategory)]):null;
   const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!accepted||accepted.includes(normalize(p.categoria))));
