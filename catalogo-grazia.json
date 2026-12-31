@@ -35,6 +35,30 @@
       "descricao": "Blusas básicas para o público 16+",
       "icone": "✦",
       "imagem": ""
+    },
+    {
+      "nome": "Camisa básica masculino",
+      "descricao": "Camisas básicas masculinas",
+      "icone": "✦",
+      "imagem": ""
+    },
+    {
+      "nome": "Body feminino",
+      "descricao": "Bodies femininos",
+      "icone": "♡",
+      "imagem": ""
+    },
+    {
+      "nome": "Cropped feminino",
+      "descricao": "Croppeds femininos",
+      "icone": "✦",
+      "imagem": ""
+    },
+    {
+      "nome": "Vestidos",
+      "descricao": "Vestidos femininos",
+      "icone": "♧",
+      "imagem": ""
     }
   ],
   "produtos": [
