@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 108,
+      "nome": "Calça",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/108-1798706058756-qtvt6x.jpg",
+      "imagens": [
+        "imagens/produtos/108-1798706058756-qtvt6x.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-108",
+      "promocao": 0
+    },
+    {
       "id": 107,
       "nome": "Calça",
       "preco": null,
