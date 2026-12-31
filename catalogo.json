@@ -87,6 +87,46 @@
   ],
   "produtos": [
     {
+      "id": 104,
+      "nome": "Calca",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/104-1798679010961-q8hsb2.jpg",
+      "imagens": [
+        "imagens/produtos/104-1798679010961-q8hsb2.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-104",
+      "promocao": 0
+    },
+    {
+      "id": 103,
+      "nome": "Calca",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/103-1798679008514-ce5sfc.jpg",
+      "imagens": [
+        "imagens/produtos/103-1798679008514-ce5sfc.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-103",
+      "promocao": 0
+    },
+    {
       "id": 102,
       "nome": "Calca",
       "preco": null,
