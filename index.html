@@ -262,7 +262,24 @@ function renderCatalog(){
    if(!bySize.has(key))bySize.set(key,{label,items:[]});
    bySize.get(key).items.push(p);
   });
-  const sizeGroups=[...bySize.values()].sort((a,b)=>a.label.localeCompare(b.label,"pt-BR",{numeric:true,sensitivity:"base"}));
+  const sizeOrder=label=>{
+   const value=String(label).toLocaleLowerCase("pt-BR").replace(/\\s+/g," ").trim();
+   const letters={"rn":0,"recém-nascido":0,"recem-nascido":0,"p":1,"m":2,"g":3,"gg":4,"xg":5,"xgg":6};
+   if(Object.prototype.hasOwnProperty.call(letters,value))return {group:2,start:letters[value],end:letters[value]};
+   const match=value.match(/(\\d+)\\s*(?:-\\s*(\\d+)\\s*)?(anos?|meses?|m)?/i);
+   if(match){
+    const unit=(match[3]||"").toLowerCase();
+    const factor=unit.startsWith("ano")?12:1;
+    const start=Number(match[1])*factor;
+    const end=match[2]?Number(match[2])*factor:start;
+    return {group:0,start,end};
+   }
+   return {group:1,start:0,end:0};
+  };
+  const sizeGroups=[...bySize.values()].sort((a,b)=>{
+   const x=sizeOrder(a.label),y=sizeOrder(b.label);
+   return x.group-y.group||x.start-y.start||x.end-y.end||a.label.localeCompare(b.label,"pt-BR",{sensitivity:"base"});
+  });
   const content=sizeGroups.map(group=>
    `<div class="catalog-size-group" data-size-group="${esc(group.label)}"><h3 class="catalog-size-heading">${group.label==="Tamanho não informado"?group.label:"Tamanho "+esc(group.label)}</h3><div class="products-grid">${group.items.map(productCard).join("")}</div></div>`
   ).join("");
