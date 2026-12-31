@@ -87,6 +87,66 @@
   ],
   "produtos": [
     {
+      "id": 107,
+      "nome": "Calça",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/107-1798705999838-1qpuui.jpg",
+      "imagens": [
+        "imagens/produtos/107-1798705999838-1qpuui.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-107",
+      "promocao": 0
+    },
+    {
+      "id": 106,
+      "nome": "Calça",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/106-1798705996976-s035gc.jpg",
+      "imagens": [
+        "imagens/produtos/106-1798705996976-s035gc.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-106",
+      "promocao": 0
+    },
+    {
+      "id": 105,
+      "nome": "Calça",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/105-1798705994032-nzn21m.jpg",
+      "imagens": [
+        "imagens/produtos/105-1798705994032-nzn21m.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-105",
+      "promocao": 0
+    },
+    {
       "id": 104,
       "nome": "Calca",
       "preco": null,
