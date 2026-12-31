@@ -12,13 +12,16 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#030303;color:#e7c56c}
 body{min-height:100svh;display:grid;place-items:center;overflow:hidden}
-main{width:min(100%,900px);min-height:100svh;padding:36px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 48%,rgba(119,78,17,.13),transparent 52%),#030303}
+main{position:relative;width:min(100%,900px);min-height:100svh;padding:36px 22px 64px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 48%,rgba(119,78,17,.13),transparent 52%),#030303}
 .ornament{width:min(78vw,430px);height:auto;margin-bottom:4px;filter:drop-shadow(0 0 8px rgba(225,178,65,.35))}
 .brand{margin:0;color:#e9c66b;font-family:'Great Vibes','Segoe Script','Brush Script MT',cursive;font-size:clamp(5.5rem,18vw,10.5rem);font-weight:400;font-style:italic;line-height:1.1;letter-spacing:-.035em;text-shadow:0 1px 0 #fff0b0,0 3px 14px rgba(212,159,39,.28)}
 .rule{width:min(72vw,520px);height:1px;margin:15px auto 22px;background:linear-gradient(90deg,transparent,#b98a2e,#f4dc8b,#b98a2e,transparent)}
 .tagline{margin:0;color:#e7d5a4;font:500 clamp(.72rem,2.7vw,1.05rem) 'Cormorant Garamond',Georgia,serif;letter-spacing:.34em;text-transform:uppercase}
 .coming{margin:54px 0 0;padding:13px 48px;border:1px solid #b98a2e;border-radius:999px;color:#f0d99b;font:italic 400 clamp(2rem,6vw,3.5rem) 'Cormorant Garamond',Georgia,serif;box-shadow:0 0 18px rgba(202,151,42,.12),inset 0 0 12px rgba(202,151,42,.06)}
-@media(max-width:480px){main{padding:24px 16px}.tagline{letter-spacing:.2em}.coming{margin-top:42px;padding:10px 34px}}
+.admin-access{position:absolute;bottom:18px;left:0;right:0;margin:0;text-align:center}
+.admin-access a{color:rgba(231,197,108,.55);font:500 11px 'Cormorant Garamond',Georgia,serif;letter-spacing:.12em;text-decoration:none;transition:color .2s}
+.admin-access a:hover,.admin-access a:focus-visible{color:#f0d99b;text-decoration:underline}
+@media(max-width:480px){main{padding:24px 16px 60px}.tagline{letter-spacing:.2em}.coming{margin-top:42px;padding:10px 34px}}
 </style>
 </head>
 <body>
@@ -34,6 +37,7 @@ main{width:min(100%,900px);min-height:100svh;padding:36px 22px;display:flex;flex
 <div class="rule" aria-hidden="true"></div>
 <p class="tagline">Moda · Estilo · Elegância</p>
 <p class="coming">Em breve.</p>
+<footer class="admin-access"><a href="admin-grazia.html" aria-label="Acessar painel administrativo da Grazia 16+">Acesso administrativo</a></footer>
 </main>
 </body>
 </html>
