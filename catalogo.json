@@ -87,6 +87,46 @@
   ],
   "produtos": [
     {
+      "id": 102,
+      "nome": "Calca",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/102-1798678847016-k3mcwc.jpg",
+      "imagens": [
+        "imagens/produtos/102-1798678847016-k3mcwc.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-102",
+      "promocao": 0
+    },
+    {
+      "id": 101,
+      "nome": "Calca",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/101-1798678844381-okm6z3.jpg",
+      "imagens": [
+        "imagens/produtos/101-1798678844381-okm6z3.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-101",
+      "promocao": 0
+    },
+    {
       "id": 100,
       "nome": "Conjunto menina estampado malha",
       "preco": 39.9,
