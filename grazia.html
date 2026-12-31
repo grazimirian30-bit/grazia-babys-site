@@ -24,7 +24,7 @@ h2{text-align:center;margin:0 0 24px;color:#f0d99b;font-size:clamp(1.8rem,5vw,2.
 .categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
 .category{min-height:118px;padding:20px 12px;border:1px solid #8d682a;border-radius:5px;background:linear-gradient(145deg,rgba(185,138,46,.12),rgba(10,10,10,.96));color:#f0d99b;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
 .category:hover,.category:focus-visible{border-color:#f0d99b;background:rgba(185,138,46,.18);transform:translateY(-2px);outline:2px solid #f0d99b;outline-offset:3px}
-.category .symbol{font-size:1.35rem;color:#d8ae56}.category strong{font-size:1.18rem;font-weight:600;letter-spacing:.03em}
+.category .symbol{font-size:1.35rem;color:#d8ae56}.category strong{font-size:1.18rem;font-weight:600;letter-spacing:.03em}.category[aria-current="true"]{border-color:#f0d99b;background:rgba(185,138,46,.25);box-shadow:0 0 0 1px rgba(240,217,155,.35)}
 .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
 .product{border:1px solid rgba(185,138,46,.5);background:#090909;padding:12px}
 .product img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#151515;display:block}
@@ -75,9 +75,10 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  let catalog=null,activeCategory='';
  function render(){
   if(!catalog){root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';return;}
-  const aliases={'Blusas lisas':['Blusas lisas','Blusas','Camisetas básicas','Outros']};
-  const accepted=activeCategory?(aliases[activeCategory]||[activeCategory]):null;
-  const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!accepted||accepted.includes(String(p.categoria||'').trim())));
+  const normalize=value=>String(value??'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim().toLocaleLowerCase('pt-BR');
+  const aliases={'blusas lisas':['blusas lisas','blusas','camisetas basicas','outros'],'camisa basica masculino':['camisa basica masculino','camisas basicas masculinas','camisetas masculinas'],'body feminino':['body feminino','bodys femininos','body'],'cropped feminino':['cropped feminino','croppeds femininos','cropped'],'vestidos':['vestidos','vestido']};
+  const accepted=activeCategory?(aliases[normalize(activeCategory)]||[normalize(activeCategory)]):null;
+  const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!accepted||accepted.includes(normalize(p.categoria))));
   root.innerHTML=list.length?list.map(p=>{
    const img=p.imagem_principal||'';
    const price=p.preco_promocional>0?p.preco_promocional:p.preco;
@@ -91,7 +92,7 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
   document.querySelectorAll('[data-category]').forEach(item=>item.setAttribute('aria-current',String(item.dataset.category===activeCategory)));
   render();if(catalog)document.getElementById('pecas').scrollIntoView({behavior:'smooth'});
  });
- fetch('catalogo-grazia.json?versao=20261231-2').then(response=>{if(!response.ok)throw new Error('catálogo indisponível');return response.json()}).then(data=>{catalog=data;render();if(data.loja?.whatsapp){const number=String(data.loja.whatsapp).replace(/\D/g,'');document.getElementById('whatsapp').href='https://wa.me/'+number;}}).catch(()=>{root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';});
+ fetch('catalogo-grazia.json?versao=20261231-3',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('catálogo indisponível');return response.json()}).then(data=>{catalog=data;render();if(data.loja?.whatsapp){const number=String(data.loja.whatsapp).replace(/\D/g,'');document.getElementById('whatsapp').href='https://wa.me/'+number;}}).catch(()=>{root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';});
 })();
 </script>
 </body>
