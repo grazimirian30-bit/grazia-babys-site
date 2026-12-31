@@ -37,5 +37,26 @@
       "imagem": ""
     }
   ],
-  "produtos": []
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Blusa básica preta estampa montanha",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Camisetas básicas",
+      "tamanho": "P",
+      "cor": "Preto",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/grazia/1-1798752677967-0i4o1n.jpg",
+      "imagens": [
+        "imagens/grazia/1-1798752677967-0i4o1n.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 2,
+      "slug": "peca-1",
+      "promocao": 0
+    }
+  ]
 }
