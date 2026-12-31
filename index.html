@@ -51,42 +51,28 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 @media(max-width:760px){.site-header .brand-logo img{width:68px!important;height:62px!important}.hero-no-image .hero-brand-logo{width:min(260px,72vw)!important;max-height:260px!important}}
 </style>
 <style id="gb-fairy-opening-style">
-/* Brilhos delicados na abertura da Grazia Babys */
-#gb-fairy-opening{
-  position:fixed;inset:0;z-index:99999;pointer-events:none;overflow:hidden;
-  display:block;opacity:1;visibility:visible;
-}
-#gb-fairy-opening span{
-  position:absolute;display:block;left:var(--x);top:var(--y);
-  color:var(--sparkle);font-family:Georgia,serif;font-size:var(--size);
-  line-height:1;text-shadow:0 0 7px rgba(255,255,255,.95),0 0 16px currentColor;
-  opacity:0;transform:translate3d(0,18px,0) scale(.45) rotate(0deg);
-  animation:gb-fairy-twinkle 4.8s ease-in-out var(--delay) both;
-}
-#gb-fairy-opening span:nth-child(1){--x:8%;--y:22%;--size:27px;--sparkle:#d9b56f;--delay:.05s}
-#gb-fairy-opening span:nth-child(2){--x:19%;--y:68%;--size:19px;--sparkle:#e9b6c8;--delay:.35s}
-#gb-fairy-opening span:nth-child(3){--x:31%;--y:14%;--size:22px;--sparkle:#fff8df;--delay:.2s}
-#gb-fairy-opening span:nth-child(4){--x:43%;--y:78%;--size:25px;--sparkle:#d9b56f;--delay:.6s}
-#gb-fairy-opening span:nth-child(5){--x:56%;--y:26%;--size:18px;--sparkle:#e9b6c8;--delay:.4s}
-#gb-fairy-opening span:nth-child(6){--x:68%;--y:61%;--size:28px;--sparkle:#fff8df;--delay:.15s}
-#gb-fairy-opening span:nth-child(7){--x:81%;--y:18%;--size:22px;--sparkle:#d9b56f;--delay:.7s}
-#gb-fairy-opening span:nth-child(8){--x:92%;--y:73%;--size:25px;--sparkle:#e9b6c8;--delay:.25s}
-#gb-fairy-opening span:nth-child(9){--x:13%;--y:88%;--size:17px;--sparkle:#fff8df;--delay:.8s}
-#gb-fairy-opening span:nth-child(10){--x:38%;--y:43%;--size:20px;--sparkle:#e9b6c8;--delay:.55s}
-#gb-fairy-opening span:nth-child(11){--x:73%;--y:88%;--size:18px;--sparkle:#d9b56f;--delay:.9s}
-#gb-fairy-opening span:nth-child(12){--x:87%;--y:42%;--size:20px;--sparkle:#fff8df;--delay:.45s}
-#gb-fairy-opening span:nth-child(13){--x:25%;--y:38%;--size:16px;--sparkle:#d9b56f;--delay:1s}
-#gb-fairy-opening span:nth-child(14){--x:62%;--y:10%;--size:17px;--sparkle:#e9b6c8;--delay:.75s}
-@keyframes gb-fairy-twinkle{
-  0%{opacity:0;transform:translate3d(0,18px,0) scale(.35) rotate(-25deg)}
-  22%{opacity:.9}
-  55%{opacity:.75;transform:translate3d(0,-12px,0) scale(1.15) rotate(20deg)}
-  100%{opacity:0;transform:translate3d(0,-42px,0) scale(.65) rotate(45deg)}
-}
-#gb-fairy-opening.is-leaving{opacity:0;transition:opacity .9s ease}
-@media(prefers-reduced-motion:reduce){
- #gb-fairy-opening span{animation:none;opacity:.35}
-}
+/* Abertura com glitter visível e delicado */
+#gb-fairy-opening{position:fixed!important;inset:0!important;z-index:2147483646!important;pointer-events:none!important;overflow:hidden!important;display:block!important;opacity:1!important;visibility:visible!important}
+#gb-fairy-opening::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.65) 0 2px,transparent 4px),radial-gradient(circle at 28% 72%,rgba(232,185,203,.8) 0 2px,transparent 5px),radial-gradient(circle at 48% 24%,rgba(255,225,151,.9) 0 2px,transparent 5px),radial-gradient(circle at 69% 65%,rgba(255,255,255,.8) 0 2px,transparent 5px),radial-gradient(circle at 88% 35%,rgba(225,185,128,.9) 0 2px,transparent 5px);animation:gb-glitter-glow 1.4s ease-in-out infinite alternate}
+#gb-fairy-opening span{position:absolute!important;display:block!important;left:var(--x)!important;top:var(--y)!important;color:var(--sparkle)!important;font-family:Georgia,serif!important;font-size:var(--size)!important;line-height:1!important;opacity:0;text-shadow:0 0 5px #fff,0 0 12px currentColor,0 0 25px currentColor!important;animation:gb-fairy-twinkle 2.7s ease-in-out var(--delay) 2 both!important}
+#gb-fairy-opening span:nth-child(1){--x:8%;--y:22%;--size:38px;--sparkle:#d9a94b;--delay:0s}
+#gb-fairy-opening span:nth-child(2){--x:19%;--y:68%;--size:32px;--sparkle:#e9a9c1;--delay:.2s}
+#gb-fairy-opening span:nth-child(3){--x:31%;--y:14%;--size:34px;--sparkle:#fff2b8;--delay:.1s}
+#gb-fairy-opening span:nth-child(4){--x:43%;--y:78%;--size:40px;--sparkle:#d9a94b;--delay:.4s}
+#gb-fairy-opening span:nth-child(5){--x:56%;--y:26%;--size:30px;--sparkle:#e9a9c1;--delay:.2s}
+#gb-fairy-opening span:nth-child(6){--x:68%;--y:61%;--size:42px;--sparkle:#fff2b8;--delay:.1s}
+#gb-fairy-opening span:nth-child(7){--x:81%;--y:18%;--size:34px;--sparkle:#d9a94b;--delay:.5s}
+#gb-fairy-opening span:nth-child(8){--x:92%;--y:73%;--size:38px;--sparkle:#e9a9c1;--delay:.2s}
+#gb-fairy-opening span:nth-child(9){--x:13%;--y:88%;--size:28px;--sparkle:#fff2b8;--delay:.6s}
+#gb-fairy-opening span:nth-child(10){--x:38%;--y:43%;--size:34px;--sparkle:#e9a9c1;--delay:.3s}
+#gb-fairy-opening span:nth-child(11){--x:73%;--y:88%;--size:30px;--sparkle:#d9a94b;--delay:.5s}
+#gb-fairy-opening span:nth-child(12){--x:87%;--y:42%;--size:34px;--sparkle:#fff2b8;--delay:.2s}
+#gb-fairy-opening span:nth-child(13){--x:25%;--y:38%;--size:28px;--sparkle:#d9a94b;--delay:.7s}
+#gb-fairy-opening span:nth-child(14){--x:62%;--y:10%;--size:30px;--sparkle:#e9a9c1;--delay:.4s}
+@keyframes gb-fairy-twinkle{0%{opacity:0;transform:translate3d(0,16px,0) scale(.3) rotate(-25deg)}25%{opacity:1}55%{opacity:.95;transform:translate3d(0,-8px,0) scale(1.25) rotate(20deg)}100%{opacity:0;transform:translate3d(0,-38px,0) scale(.65) rotate(45deg)}}
+@keyframes gb-glitter-glow{from{opacity:.35;filter:brightness(.9)}to{opacity:1;filter:brightness(1.5)}}
+#gb-fairy-opening.is-leaving{opacity:0!important;transition:opacity .9s ease!important}
+@media(prefers-reduced-motion:reduce){#gb-fairy-opening span{animation:none!important;opacity:.85!important}}
 </style>
 
 <style id="gb-featured-info-style">.gb-featured-price{margin:3px 2px 1px!important;color:#704337!important;font-size:.88rem!important;font-weight:800!important;line-height:1.2!important}.gb-featured-size{margin:2px 2px 5px!important;color:#765d50!important;font-size:.72rem!important;line-height:1.25!important}@media(max-width:760px){.gb-featured-price{font-size:.7rem!important}.gb-featured-size{font-size:.58rem!important}}</style>
@@ -283,6 +269,6 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 </script><!-- pages-redeploy-2026-12-29-video -->
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
 <script id="gb-fairy-opening-script">
-(()=>{const layer=document.getElementById("gb-fairy-opening");if(!layer)return;document.documentElement.classList.add("gb-fairy-opening-active");window.setTimeout(()=>{layer.classList.add("is-leaving");window.setTimeout(()=>{layer.remove();document.documentElement.classList.remove("gb-fairy-opening-active")},900)},4600)})();
+(()=>{const layer=document.getElementById("gb-fairy-opening");if(!layer)return;document.documentElement.classList.add("gb-fairy-opening-active");window.setTimeout(()=>{layer.classList.add("is-leaving");window.setTimeout(()=>{layer.remove();document.documentElement.classList.remove("gb-fairy-opening-active")},900)},6500)})();
 </script>
 </body></html>
