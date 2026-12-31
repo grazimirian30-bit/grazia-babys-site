@@ -1,0 +1,41 @@
+{
+  "loja": {
+    "nome_loja": "Grazia",
+    "whatsapp": "55(24)992640648",
+    "telefone_exibicao": "(24)992640648",
+    "instagram": "",
+    "slogan": "Moda · Estilo · Elegância",
+    "titulo_produtos": "Coleção Grazia 16+",
+    "texto_contato": "Escolha suas peças favoritas e fale conosco para confirmar tamanhos, cores, estoque, entrega e pagamento.",
+    "cor_primaria": "#84533e",
+    "cor_secundaria": "#ffb3c6",
+    "cor_fundo": "#c49e9d",
+    "cor_texto": "#4a342c",
+    "logo_path": "img/logo-grazia-baby.png",
+    "papel_parede": null,
+    "texto_topo_1": "Peças delicadas para o seu bebê",
+    "texto_topo_2": "Atendimento pelo WhatsApp",
+    "texto_topo_3": "Consulte entrega e pagamento"
+  },
+  "capa": {
+    "titulo": "Grazia",
+    "subtitulo": "Em breve",
+    "texto_botao": "Ver peças",
+    "link_botao": "#produtos",
+    "imagem_desktop": "",
+    "imagem_mobile": "",
+    "cor_texto": "#e9c66b",
+    "cor_botao": "#b98a2e",
+    "overlay": 0,
+    "alinhamento": "centro"
+  },
+  "categorias": [
+    {
+      "nome": "Blusas lisas",
+      "descricao": "Blusas básicas para o público 16+",
+      "icone": "✦",
+      "imagem": ""
+    }
+  ],
+  "produtos": []
+}
