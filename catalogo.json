@@ -954,7 +954,7 @@
       "preco": 29.9,
       "preco_promocional": null,
       "categoria": "Blusas básicas",
-      "tamanho": "",
+      "tamanho": "14 anos",
       "cor": "",
       "descricao": "",
       "imagem_principal": "imagens/produtos/65-1797250731825-h3rzj2.jpg",
@@ -1132,7 +1132,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Outros"
+      "categoria": "Blusas básicas"
     },
     {
       "id": 37,
@@ -1162,10 +1162,10 @@
       "descricao": "Camiseta preta de manga curta com pequeno detalhe aplicado no peito. Uma peça básica e fácil de combinar.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "10 anos",
       "preco": 29.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462206.jpg",
       "imagens": [
         "imagens/produtos/1000462206.jpg"
@@ -1174,7 +1174,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas lisas"
+      "categoria": "Blusas básicas"
     },
     {
       "id": 55,
@@ -1216,7 +1216,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": "Blusas lisas"
+      "categoria": "Blusas básicas"
     },
     {
       "id": 16,
