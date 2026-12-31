@@ -63,6 +63,26 @@
   ],
   "produtos": [
     {
+      "id": 3,
+      "nome": "Blusa preta básica estampa Páris",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "16 anos",
+      "cor": "Preto",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/grazia/3-1798753046545-zbag5r.jpg",
+      "imagens": [
+        "imagens/grazia/3-1798753046545-zbag5r.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-3",
+      "promocao": 0
+    },
+    {
       "id": 2,
       "nome": "Blusa básica masculina  Cruz",
       "preco": 29.9,
