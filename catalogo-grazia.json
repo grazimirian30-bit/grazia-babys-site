@@ -63,6 +63,26 @@
   ],
   "produtos": [
     {
+      "id": 2,
+      "nome": "Blusa básica masculina  Cruz",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Camisa básica masculino",
+      "tamanho": "16 anos",
+      "cor": "Preto",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/grazia/2-1798752984796-mo8r3i.jpg",
+      "imagens": [
+        "imagens/grazia/2-1798752984796-mo8r3i.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-2",
+      "promocao": 0
+    },
+    {
       "id": 1,
       "nome": "Blusa básica preta estampa montanha",
       "preco": 39.9,
