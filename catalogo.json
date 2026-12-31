@@ -1018,14 +1018,14 @@
       "tamanho": "8 anos",
       "preco": 39.9,
       "preco_promocional": null,
-      "estoque": 1,
+      "estoque": 0,
       "imagem_principal": "imagens/produtos/1000461209.jpg",
       "imagens": [
         "imagens/produtos/1000461209.jpg"
       ],
       "destaque": 1,
       "promocao": 0,
-      "esgotado": false,
+      "esgotado": true,
       "oculto": true,
       "categoria": "Conjuntos masculinos"
     },
