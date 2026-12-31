@@ -1026,7 +1026,7 @@
       "destaque": 1,
       "promocao": 0,
       "esgotado": false,
-      "oculto": false,
+      "oculto": true,
       "categoria": "Conjuntos masculinos"
     },
     {
@@ -1110,7 +1110,7 @@
       "destaque": 0,
       "promocao": 0,
       "esgotado": true,
-      "oculto": false,
+      "oculto": true,
       "categoria": "Conjuntos femininos"
     },
     {
