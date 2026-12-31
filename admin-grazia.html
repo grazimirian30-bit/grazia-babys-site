@@ -55,7 +55,7 @@
           <h1>Gerenciar peças adultas</h1>
           <p>Edite preços, tamanhos, fotos e disponibilidade. Depois, publique para atualizar a vitrine.</p>
         </div>
-        <div class="top-actions"><button id="saveBtn" class="primary" type="button" disabled>Publicar alterações</button><button id="addBtn" class="secondary" type="button">＋ Nova peça</button></div>
+        <div class="top-actions"><button id="stockBtn" class="secondary" type="button">📦 Estoque Grazia</button><button id="saveBtn" class="primary" type="button" disabled>Publicar alterações</button><button id="addBtn" class="secondary" type="button">＋ Nova peça</button></div>
       </div>
 
       <div id="message" class="message" role="status" aria-live="polite" hidden></div>
@@ -81,6 +81,8 @@
         <div><span>Esgotadas</span><strong id="statSold">0</strong></div>
         <div><span>Ocultas</span><strong id="statHidden">0</strong></div>
       </div>
+
+      <section id="stockPanel" class="video-manager" hidden aria-labelledby="stockTitle"><div class="video-manager-copy"><p class="eyebrow">Controle de mercadorias</p><h2 id="stockTitle">Estoque Grazia</h2><p>Confira a quantidade disponível de cada peça cadastrada. Para corrigir uma quantidade, use Editar na lista de produtos e publique a alteração.</p></div><div id="stockList" class="product-grid" aria-live="polite"></div></section>
 
       <div class="toolbar">
         <input id="search" type="search" placeholder="Buscar por nome, categoria, cor ou tamanho" aria-label="Buscar produtos">
@@ -168,5 +170,6 @@
       </div>
     </dialog>
   </main>
+<style>#stockPanel{display:block;margin:20px 0;padding:20px;border:1px solid #d7b66a;border-radius:16px;background:#fffdf8;color:#24201a}#stockPanel[hidden]{display:none}#stockPanel h2{margin:4px 0 8px}#stockPanel .stock-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid #eadfc8;border-radius:10px;background:#fff;margin:8px 0}#stockPanel .stock-item strong{color:#7a5a18;font-size:1.05rem}#stockPanel .stock-item small{display:block;color:#6d675c}#stockPanel .stock-empty{padding:14px}</style>
 </body>
 </html>
