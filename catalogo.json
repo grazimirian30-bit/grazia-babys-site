@@ -88,13 +88,13 @@
   "produtos": [
     {
       "id": 112,
-      "nome": "Vestido",
-      "preco": null,
+      "nome": "Vestido Casual Rosa Floral para Bebé, Verão, Respirável, Infantil, Doce Laço, Roupa de Criança, Festa, Decote Quadrado,",
+      "preco": 64.9,
       "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
-      "cor": "",
-      "descricao": "",
+      "categoria": "Vestidos",
+      "tamanho": "2-3 anos",
+      "cor": "Branco e rosa",
+      "descricao": "100% algodão",
       "imagem_principal": "imagens/produtos/112-1798706222864-wk3w90.jpg",
       "imagens": [
         "imagens/produtos/112-1798706218153-kvnwb7.jpg",
@@ -110,13 +110,13 @@
     },
     {
       "id": 111,
-      "nome": "Vestido",
-      "preco": null,
+      "nome": "Vestido infantil para meninas REGATA Avulso rodado gode com detalhes de pérolas e flores",
+      "preco": 54.9,
       "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
-      "cor": "",
-      "descricao": "",
+      "categoria": "Vestidos",
+      "tamanho": "8 anos",
+      "cor": "Preto",
+      "descricao": "100% algodão",
       "imagem_principal": "imagens/produtos/111-1798706215491-rf2lfq.jpg",
       "imagens": [
         "imagens/produtos/111-1798706215491-rf2lfq.jpg"
