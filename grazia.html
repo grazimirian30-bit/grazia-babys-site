@@ -75,7 +75,9 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  let catalog=null,activeCategory='';
  function render(){
   if(!catalog){root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';return;}
-  const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!activeCategory||p.categoria===activeCategory));
+  const aliases={'Blusas lisas':['Blusas lisas','Blusas','Camisetas básicas','Outros']};
+  const accepted=activeCategory?(aliases[activeCategory]||[activeCategory]):null;
+  const list=(catalog.produtos||[]).filter(p=>p.oculto!==true&&p.esgotado!==true&&Number(p.estoque??1)>0&&(!accepted||accepted.includes(String(p.categoria||'').trim())));
   root.innerHTML=list.length?list.map(p=>{
    const img=p.imagem_principal||'';
    const price=p.preco_promocional>0?p.preco_promocional:p.preco;
@@ -85,9 +87,9 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  }
  document.getElementById('categories').addEventListener('click',event=>{
   const link=event.target.closest('[data-category]');if(!link)return;
-  event.preventDefault();activeCategory=activeCategory===link.dataset.category?'':link.dataset.category;
+  event.preventDefault();activeCategory=link.dataset.category;
   document.querySelectorAll('[data-category]').forEach(item=>item.setAttribute('aria-current',String(item.dataset.category===activeCategory)));
-  render();document.getElementById('pecas').scrollIntoView({behavior:'smooth'});
+  render();if(catalog)document.getElementById('pecas').scrollIntoView({behavior:'smooth'});
  });
  fetch('catalogo-grazia.json?versao=20261231-2').then(response=>{if(!response.ok)throw new Error('catálogo indisponível');return response.json()}).then(data=>{catalog=data;render();if(data.loja?.whatsapp){const number=String(data.loja.whatsapp).replace(/\D/g,'');document.getElementById('whatsapp').href='https://wa.me/'+number;}}).catch(()=>{root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';});
 })();
