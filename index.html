@@ -279,11 +279,39 @@ fetch("catalogo.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(
 </script>
 
 <script id="gb-magic-sound-script">
-(()=>{
- const button=document.createElement('button');button.id='gb-magic-sound';button.type='button';button.textContent='✧ Ativar som mágico';button.setAttribute('aria-label','Ativar efeito sonoro mágico da abertura');document.body.appendChild(button);
+(()=> {
+ const button=document.createElement('button');
+ button.id='gb-magic-sound';button.type='button';button.textContent='♪ Ouvir efeito mágico';button.setAttribute('aria-label','Ouvir efeito sonoro mágico');document.body.appendChild(button);
  let played=false,ctx;
- function playMagic(){if(played)return;played=true;button.hidden=true;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();const start=ctx.currentTime+0.03;const notes=[{f:783.99,t:0,d:.22},{f:987.77,t:.16,d:.25},{f:1174.66,t:.34,d:.28},{f:1567.98,t:.55,d:.48},{f:1975.53,t:.76,d:.55}];for(const n of notes){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(n.f,start+n.t);g.gain.setValueAtTime(.0001,start+n.t);g.gain.exponentialRampToValueAtTime(.045,start+n.t+.035);g.gain.exponentialRampToValueAtTime(.0001,start+n.t+n.d);o.connect(g);g.connect(ctx.destination);o.start(start+n.t);o.stop(start+n.t+n.d+.04)}const shimmer=ctx.createOscillator(),sg=ctx.createGain();shimmer.type='sine';shimmer.frequency.setValueAtTime(2637,start+.45);shimmer.frequency.exponentialRampToValueAtTime(1760,start+1.2);sg.gain.setValueAtTime(.0001,start+.45);sg.gain.exponentialRampToValueAtTime(.012,start+.55);sg.gain.exponentialRampToValueAtTime(.0001,start+1.25);shimmer.connect(sg);sg.connect(ctx.destination);shimmer.start(start+.45);shimmer.stop(start+1.3);ctx.resume().catch(()=>{});}catch(_){}}
- button.addEventListener('click',playMagic,{once:true});
+ async function playMagic(){
+  if(played)return;
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC){button.textContent='Áudio não disponível';return;}
+  try{
+   ctx=ctx||new AC();
+   if(ctx.state!=='running')await ctx.resume();
+   const start=ctx.currentTime+.04;
+   const notes=[{f:784,t:0,d:.24},{f:988,t:.17,d:.27},{f:1175,t:.36,d:.3},{f:1568,t:.58,d:.42},{f:1976,t:.82,d:.5}];
+   for(const n of notes){
+    const osc=ctx.createOscillator(),gain=ctx.createGain();
+    osc.type='sine';osc.frequency.setValueAtTime(n.f,start+n.t);
+    gain.gain.setValueAtTime(.0001,start+n.t);
+    gain.gain.exponentialRampToValueAtTime(.055,start+n.t+.025);
+    gain.gain.exponentialRampToValueAtTime(.0001,start+n.t+n.d);
+    osc.connect(gain);gain.connect(ctx.destination);osc.start(start+n.t);osc.stop(start+n.t+n.d+.03);
+   }
+   const sparkle=ctx.createOscillator(),sg=ctx.createGain();
+   sparkle.type='triangle';sparkle.frequency.setValueAtTime(2637,start+.48);sparkle.frequency.exponentialRampToValueAtTime(1760,start+1.25);
+   sg.gain.setValueAtTime(.0001,start+.48);sg.gain.exponentialRampToValueAtTime(.018,start+.58);sg.gain.exponentialRampToValueAtTime(.0001,start+1.3);
+   sparkle.connect(sg);sg.connect(ctx.destination);sparkle.start(start+.48);sparkle.stop(start+1.34);
+   played=true;button.textContent='✧ Som mágico ativado';button.classList.add('gb-sound-played');
+   setTimeout(()=>button.remove(),2200);
+  }catch(e){button.textContent='Toque para ouvir o som';}
+ }
+ button.addEventListener('click',playMagic);
+ // O primeiro toque/interação no site libera o áudio em navegadores móveis.
+ document.addEventListener('pointerdown',playMagic,{once:true,passive:true});
+ document.addEventListener('keydown',playMagic,{once:true});
 })();
 </script>
 </body></html>
