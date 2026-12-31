@@ -170,13 +170,13 @@
     },
     {
       "id": 108,
-      "nome": "Calça",
-      "preco": null,
+      "nome": "Calça legging estampadas para Menina, Doces e Adoráveis, de Cores Vivas, Adequadas para o Dia a Dia das Meninas",
+      "preco": 29.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Calças",
       "tamanho": "",
       "cor": "",
-      "descricao": "",
+      "descricao": "Poliéster e elastano",
       "imagem_principal": "imagens/produtos/108-1798706058756-qtvt6x.jpg",
       "imagens": [
         "imagens/produtos/108-1798706058756-qtvt6x.jpg"
@@ -290,13 +290,13 @@
     },
     {
       "id": 102,
-      "nome": "Calca",
-      "preco": null,
+      "nome": "Calça legging estampadas para Menina, Doces e Adoráveis, de Cores Vivas, Adequadas para o Dia a Dia das Meninas",
+      "preco": 29.9,
       "preco_promocional": null,
-      "categoria": "Outros",
+      "categoria": "Calças",
       "tamanho": "",
       "cor": "",
-      "descricao": "",
+      "descricao": "Poliéster e elastano",
       "imagem_principal": "imagens/produtos/102-1798678847016-k3mcwc.jpg",
       "imagens": [
         "imagens/produtos/102-1798678847016-k3mcwc.jpg"
@@ -310,13 +310,13 @@
     },
     {
       "id": 101,
-      "nome": "Calca",
-      "preco": null,
+      "nome": "Calça legging estampadas para Menina, Doces e Adoráveis, de Cores Vivas, Adequadas para o Dia a Dia das Meninas",
+      "preco": 29.9,
       "preco_promocional": null,
-      "categoria": "Outros",
-      "tamanho": "",
+      "categoria": "Calças",
+      "tamanho": "5-6 anos",
       "cor": "",
-      "descricao": "",
+      "descricao": "Poliéster e elastano",
       "imagem_principal": "imagens/produtos/101-1798678844381-okm6z3.jpg",
       "imagens": [
         "imagens/produtos/101-1798678844381-okm6z3.jpg"
