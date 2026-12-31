@@ -220,7 +220,7 @@ let all=[]; let activeCategory="todos";
 const pieceType=p=>String(p.categoria||"").trim()||"Outros";
 const categoryOrder=["Conjuntos masculinos","Conjuntos femininos","Blusas lisas","Blusas artesanais de menina","Vestidos","Camisetas estampadas","Bodys","Jardineiras","Calças","Shorts"];
 function groups(){const extras=[...new Set(all.map(pieceType).filter(name=>!categoryOrder.includes(name)&&name!=="Outros"))];const names=[...categoryOrder,...extras];if(all.some(p=>pieceType(p)==="Outros"))names.push("Outros");return names.map(name=>({name,items:all.filter(p=>!p.oculto&&pieceType(p)===name)}))}
-function renderCategoryCovers(){const box=document.getElementById("categoryCovers");if(!box)return;const icons={"Conjuntos masculinos":"✦","Conjuntos femininos":"♡","Blusas lisas":"♡","Blusas artesanais de menina":"✿","Vestidos":"♧","Camisetas estampadas":"✧","Bodys":"🧸","Jardineiras":"♧","Calças":"✦","Shorts":"♡"};box.innerHTML=groups().filter(g=>g.name!=="Blusas bordadas").map(g=>{const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");const label=g.name;return '<a class="gb-category-link" href="#'+id+'"><span class="gb-category-icon">'+(icons[g.name]||"♡")+'</span><b>'+esc(label)+'</b></a>'}).join("")+'<a class="gb-category-link" href="#produtos"><span class="gb-category-icon">✧</span><b>Novidades</b></a>'}
+function renderCategoryCovers(){const box=document.getElementById("categoryCovers");if(!box)return;const icons={"Conjuntos masculinos":"✦","Conjuntos femininos":"♡","Blusas lisas":"♡","Blusas artesanais de menina":"✿","Vestidos":"♧","Camisetas estampadas":"✧","Bodys":"🧸","Jardineiras":"♧","Calças":"✦","Shorts":"♡"};box.innerHTML=groups().filter(g=>g.items.length>0&&g.name!=="Blusas bordadas").map(g=>{const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");const label=g.name;return '<a class="gb-category-link" href="#'+id+'"><span class="gb-category-icon">'+(icons[g.name]||"♡")+'</span><b>'+esc(label)+'</b></a>'}).join("")+'<a class="gb-category-link" href="#produtos"><span class="gb-category-icon">✧</span><b>Novidades</b></a>'}
 function renderFeatured(){
  const root=document.getElementById("featuredProducts");
  const highlights=[
@@ -252,7 +252,32 @@ function productCard(p){
   const imageInfo='';
   return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+'</div>'+thumbs+'<div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+priceHtml+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
 }
-function renderCatalog(){const root=document.getElementById("catalogSections");root.innerHTML=groups().map(g=>{const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");const bySize=new Map();g.items.forEach(p=>{const size=String(p.tamanho||"Tamanho não informado").trim()||"Tamanho não informado";if(!bySize.has(size))bySize.set(size,[]);bySize.get(size).push(p)});const sizeGroups=[...bySize.entries()].sort((a,b)=>a[0].localeCompare(b[0],"pt-BR",{numeric:true,sensitivity:"base"}));const content=sizeGroups.length?sizeGroups.map(([size,items])=>`<div class="catalog-size-group"><h3 class="catalog-size-heading">${size==="Tamanho não informado"?size:"Tamanho "+size}</h3><div class="products-grid">${items.map(productCard).join("")}</div></div>`).join(""):'<p class="category-empty">Novidades desta categoria em breve.</p>';return `<section class="catalog-category" id="${id}"><div class="catalog-category-title"><span>Coleção</span><h2>${g.name}</h2></div>${content}</section>`}).join("");bindWhatsApp()}
+function renderCatalog(){
+ const root=document.getElementById("catalogSections");
+ if(!root)return;
+ const catalogGroups=groups().filter(g=>g.items.length>0);
+ root.innerHTML=catalogGroups.map(g=>{
+  const id="cat-"+g.name.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+  const bySize=new Map();
+  g.items.forEach(p=>{
+   const original=String(p.tamanho||"").trim();
+   let label=original||"Tamanho não informado";
+   if(original){
+    label=label.replace(/\s+/g," ").replace(/\s*-\s*/g,"-")
+      .replace(/(\d)(anos?|meses?)/i,"$1 $2").trim();
+   }
+   const key=label.toLocaleLowerCase("pt-BR");
+   if(!bySize.has(key))bySize.set(key,{label,items:[]});
+   bySize.get(key).items.push(p);
+  });
+  const sizeGroups=[...bySize.values()].sort((a,b)=>a.label.localeCompare(b.label,"pt-BR",{numeric:true,sensitivity:"base"}));
+  const content=sizeGroups.map(group=>
+   `<div class="catalog-size-group" data-size-group="${esc(group.label)}"><h3 class="catalog-size-heading">${group.label==="Tamanho não informado"?group.label:"Tamanho "+esc(group.label)}</h3><div class="products-grid">${group.items.map(productCard).join("")}</div></div>`
+  ).join("");
+  return `<section class="catalog-category" id="${id}"><div class="catalog-category-title"><span>Coleção</span><h2>${esc(g.name)}</h2></div>${content}</section>`;
+ }).join("");
+ bindWhatsApp();
+}
 let zap="";
 function productWhatsAppMessage(p){return ["Olá! Tenho interesse nesta peça da Grazia Babys:","Peça: "+p.name,"Tamanho: "+p.size,"Pode confirmar a disponibilidade e os tamanhos?"].join("\n")}
 function bindWhatsApp(){document.querySelectorAll(".wa-product").forEach(a=>{if(a.classList.contains("is-disabled")){a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.tabIndex=-1;return}a.href=zap?"https://wa.me/"+zap+"?text="+encodeURIComponent(productWhatsAppMessage(a.dataset)):"#"})}
