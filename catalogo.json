@@ -981,10 +981,10 @@
       "imagens": [
         "imagens/produtos/64-1797250616610-h366k2.jpg"
       ],
-      "esgotado": false,
+      "esgotado": true,
       "oculto": false,
       "destaque": 0,
-      "estoque": 1,
+      "estoque": 0,
       "slug": "peca-64",
       "promocao": 0
     },
@@ -1120,7 +1120,7 @@
       "descricao": "Camiseta preta com pequeno aplique de ursinho no peito. Um detalhe discreto que dá personalidade à peça básica.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "2 anos",
       "preco": 29.9,
       "preco_promocional": null,
       "estoque": 1,
@@ -1132,7 +1132,7 @@
       "promocao": 0,
       "esgotado": false,
       "oculto": false,
-      "categoria": ""
+      "categoria": "Outros"
     },
     {
       "id": 37,
@@ -1152,7 +1152,7 @@
       "destaque": 0,
       "promocao": 0,
       "esgotado": false,
-      "oculto": false,
+      "oculto": true,
       "categoria": "Blusas lisas"
     },
     {
@@ -1194,7 +1194,7 @@
       "destaque": 0,
       "promocao": 0,
       "esgotado": false,
-      "oculto": false,
+      "oculto": true,
       "categoria": "Blusas lisas"
     },
     {
@@ -1204,10 +1204,10 @@
       "descricao": "Camiseta branca com pequeno aplique de trevo verde na parte frontal. Uma opção básica com um toque especial.",
       "composicao": null,
       "cor": "",
-      "tamanho": "",
+      "tamanho": "4 anos",
       "preco": 29.9,
       "preco_promocional": null,
-      "estoque": 0,
+      "estoque": 1,
       "imagem_principal": "imagens/produtos/1000462209.jpg",
       "imagens": [
         "imagens/produtos/1000462209.jpg"
