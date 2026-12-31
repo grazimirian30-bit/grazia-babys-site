@@ -87,6 +87,88 @@
   ],
   "produtos": [
     {
+      "id": 112,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/112-1798706222864-wk3w90.jpg",
+      "imagens": [
+        "imagens/produtos/112-1798706218153-kvnwb7.jpg",
+        "imagens/produtos/112-1798706220506-gydywg.jpg",
+        "imagens/produtos/112-1798706222864-wk3w90.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-112",
+      "promocao": 0
+    },
+    {
+      "id": 111,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/111-1798706215491-rf2lfq.jpg",
+      "imagens": [
+        "imagens/produtos/111-1798706215491-rf2lfq.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-111",
+      "promocao": 0
+    },
+    {
+      "id": 110,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/110-1798706212731-qfaxen.jpg",
+      "imagens": [
+        "imagens/produtos/110-1798706212731-qfaxen.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-110",
+      "promocao": 0
+    },
+    {
+      "id": 109,
+      "nome": "Vestido",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "",
+      "cor": "",
+      "descricao": "",
+      "imagem_principal": "imagens/produtos/109-1798706209876-su65nh.jpg",
+      "imagens": [
+        "imagens/produtos/109-1798706209876-su65nh.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-109",
+      "promocao": 0
+    },
+    {
       "id": 108,
       "nome": "Calça",
       "preco": null,
