@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 11,
+      "nome": "vestido regata esportivos casuais de gola V para meninas, de cor sólida, tecidos, corte solto,",
+      "preco": 54.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "14 anos",
+      "cor": "Lilás",
+      "descricao": "Poliéster",
+      "imagem_principal": "imagens/grazia/11-1798827202920-ljf2yg.jpg",
+      "imagens": [
+        "imagens/grazia/11-1798827202920-ljf2yg.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-11",
+      "promocao": 0
+    },
+    {
       "id": 10,
       "nome": "Vestido tomara que caia suplex",
       "preco": 39.9,
