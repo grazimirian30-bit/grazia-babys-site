@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 16,
+      "nome": "Blusa básica vermelha",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Camisetas básicas",
+      "tamanho": "14 anos",
+      "cor": "Vermelho",
+      "descricao": "100% algodão",
+      "imagem_principal": "imagens/grazia/16-1798836937275-sffwnh.jpg",
+      "imagens": [
+        "imagens/grazia/16-1798836937275-sffwnh.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-16",
+      "promocao": 0
+    },
+    {
       "id": 15,
       "nome": "Conjuntos de Praia Femininos Primavera Verão Roupa Casual com Estampado e Detalhes, Bustier Slim Fit Camisola Halter Top",
       "preco": 36.9,
