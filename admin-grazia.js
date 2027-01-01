@@ -216,7 +216,7 @@
     try{
       const uploaded=await uploadPhotos();
       const next=clone(doc);next.produtos=products;
-      const response=await request("PUT",contentPath("catalogo-grazia.json"),{message:"catalogo: atualizar peças adultas pelo painel Grazia 16+",content:toBase64(JSON.stringify(next,null,2)+"\n"),sha,branch:BRANCH});
+      const response=await request("PUT",contentPath("catalogo-grazia.json"),{message:"catalogo: atualizar peças adultas pelo painel Grazia 12+",content:toBase64(JSON.stringify(next,null,2)+"\n"),sha,branch:BRANCH});
       if(!response.content?.sha)throw new Error("O GitHub não confirmou a atualização.");
       doc=next;sha=response.content.sha;clean();render();renderStock();
       showMessage(uploaded>0?"✅ Imagem carregada com sucesso! "+uploaded+" foto(s) enviada(s) e vinculada(s) ao produto. O site público será atualizado após a publicação do GitHub Pages.":"✅ Catálogo salvo no GitHub! O site público será atualizado após a publicação do GitHub Pages.");
@@ -321,7 +321,7 @@
       const path="videos/destaque.mp4";let existingSha;
       try{const existing=await request("GET",contentPath(path)+"?ref="+BRANCH);existingSha=existing.sha;}
       catch(err){if(!String(err.message).includes("HTTP 404"))throw err;}
-      const body={message:"video: atualizar vídeo Grazia 16+",content:base64,branch:BRANCH};
+      const body={message:"video: atualizar vídeo Grazia 12+",content:base64,branch:BRANCH};
       if(existingSha)body.sha=existingSha;
       await request("PUT",contentPath(path),body);
       $("videoUploadInfo").textContent="✅ Vídeo enviado! A página inicial será atualizada em instantes.";
