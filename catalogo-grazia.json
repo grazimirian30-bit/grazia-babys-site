@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 10,
+      "nome": "Vestido tomara que caia suplex",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "G",
+      "cor": "Caqui",
+      "descricao": "Suplex",
+      "imagem_principal": "imagens/grazia/10-1798826786790-2h2wx3.jpg",
+      "imagens": [
+        "imagens/grazia/10-1798826786790-2h2wx3.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-10",
+      "promocao": 0
+    },
+    {
       "id": 9,
       "nome": "Vestido tomara que caia suplex",
       "preco": 39.9,
