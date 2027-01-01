@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 14,
+      "nome": "Vestido de Mulher com Alças em Trapezoidal, Decote em V, Ombros Finos, Estilo A-Line Curto, Saia de Colete para Férias n",
+      "preco": 54.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "M",
+      "cor": "",
+      "descricao": "Poliéster",
+      "imagem_principal": "imagens/grazia/14-1798828101155-g96e1d.jpg",
+      "imagens": [
+        "imagens/grazia/14-1798828101155-g96e1d.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-14",
+      "promocao": 0
+    },
+    {
       "id": 13,
       "nome": "vestido regata esportivos casuais de gola V para meninas, de cor sólida, tecidos, corte solto, e",
       "preco": 54.9,
