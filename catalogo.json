@@ -949,46 +949,6 @@
       "promocao": 0
     },
     {
-      "id": 65,
-      "nome": "Blusa vermelha",
-      "preco": 29.9,
-      "preco_promocional": null,
-      "categoria": "Blusas básicas",
-      "tamanho": "14 anos",
-      "cor": "",
-      "descricao": "",
-      "imagem_principal": "imagens/produtos/65-1797250731825-h3rzj2.jpg",
-      "imagens": [
-        "imagens/produtos/65-1797250731825-h3rzj2.jpg"
-      ],
-      "esgotado": false,
-      "oculto": false,
-      "destaque": 0,
-      "estoque": 1,
-      "slug": "peca-65",
-      "promocao": 0
-    },
-    {
-      "id": 64,
-      "nome": "Blusa verde 💚",
-      "preco": 29.9,
-      "preco_promocional": null,
-      "categoria": "Blusas básicas",
-      "tamanho": "14 anos",
-      "cor": "",
-      "descricao": "",
-      "imagem_principal": "imagens/produtos/64-1797250616610-h366k2.jpg",
-      "imagens": [
-        "imagens/produtos/64-1797250616610-h366k2.jpg"
-      ],
-      "esgotado": true,
-      "oculto": false,
-      "destaque": 0,
-      "estoque": 0,
-      "slug": "peca-64",
-      "promocao": 0
-    },
-    {
       "id": 62,
       "nome": "Conjunto safari amarelo",
       "preco": 39.9,
