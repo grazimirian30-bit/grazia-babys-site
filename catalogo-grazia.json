@@ -57,6 +57,46 @@
   ],
   "produtos": [
     {
+      "id": 8,
+      "nome": "Body Feminino Mula Manca em Suplex Um Ombro Só Forrado EM BREVE",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Body feminino",
+      "tamanho": "M",
+      "cor": "Branco",
+      "descricao": "Suplex",
+      "imagem_principal": "imagens/grazia/8-1798808990424-yafauo.jpg",
+      "imagens": [
+        "imagens/grazia/8-1798808990424-yafauo.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-8",
+      "promocao": 0
+    },
+    {
+      "id": 7,
+      "nome": "Body Feminino Mula Manca em Suplex Um Ombro Só Forrado EM BREVE",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Body feminino",
+      "tamanho": "",
+      "cor": "Preto",
+      "descricao": "Suplex",
+      "imagem_principal": "imagens/grazia/7-1798808987625-ijkoot.jpg",
+      "imagens": [
+        "imagens/grazia/7-1798808987625-ijkoot.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-7",
+      "promocao": 0
+    },
+    {
       "id": 6,
       "nome": "Cropped branco EM BREVE",
       "preco": 34.9,
