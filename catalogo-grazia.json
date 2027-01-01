@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 4,
+      "nome": "Cropped ombro só",
+      "preco": 24.9,
+      "preco_promocional": null,
+      "categoria": "Cropped feminino",
+      "tamanho": "M",
+      "cor": "🩶 cinza",
+      "descricao": "Malha canelada",
+      "imagem_principal": "imagens/grazia/4-1798802930952-45mtxh.jpg",
+      "imagens": [
+        "imagens/grazia/4-1798802930952-45mtxh.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-4",
+      "promocao": 0
+    },
+    {
       "id": 3,
       "nome": "Blusa preta básica estampa Páris",
       "preco": 29.9,
