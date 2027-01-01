@@ -58,7 +58,7 @@
   "produtos": [
     {
       "id": 6,
-      "nome": "Cropped branco",
+      "nome": "Cropped branco EM BREVE",
       "preco": 34.9,
       "preco_promocional": null,
       "categoria": "Cropped feminino",
@@ -78,7 +78,7 @@
     },
     {
       "id": 5,
-      "nome": "Blusa básica Los Angeles",
+      "nome": "Blusa básica Los Angeles EM BREVE",
       "preco": 39.9,
       "preco_promocional": null,
       "categoria": "Camisa básica masculino",
@@ -98,7 +98,7 @@
     },
     {
       "id": 4,
-      "nome": "Cropped ombro só",
+      "nome": "Cropped ombro só EM BREVE",
       "preco": 24.9,
       "preco_promocional": null,
       "categoria": "Cropped feminino",
