@@ -74,6 +74,11 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
  let catalog=null,activeCategory='';
  function render(){
   if(!catalog){root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';return;}
+  if(!activeCategory){
+   root.innerHTML='<p class="empty">Escolha uma categoria acima para visualizar as peças correspondentes.</p>';
+   document.getElementById('piecesTitle').textContent='Peças disponíveis';
+   return;
+  }
   const normalize=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLocaleLowerCase('pt-BR');
   const aliases={'camisa basica masculino':['camisa basica masculino','camisas basicas masculinas','camisetas masculinas'],'body feminino':['body feminino','bodys femininos','body'],'cropped feminino':['cropped feminino','croppeds femininos','cropped'],'vestidos':['vestidos','vestido']};
   const accepted=activeCategory?(aliases[normalize(activeCategory)]||[normalize(activeCategory)]):null;
@@ -91,7 +96,7 @@ footer{text-align:center;padding:30px 0 0;color:#8f805e;font-size:.9rem}
   document.querySelectorAll('[data-category]').forEach(item=>item.setAttribute('aria-current',String(item.dataset.category===activeCategory)));
   render();if(catalog)document.getElementById('pecas').scrollIntoView({behavior:'smooth'});
  });
- fetch('catalogo-grazia.json?versao=20261231-3',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('catálogo indisponível');return response.json()}).then(data=>{catalog=data;render();if(data.loja?.whatsapp){const number=String(data.loja.whatsapp).replace(/\D/g,'');document.getElementById('whatsapp').href='https://wa.me/'+number;}}).catch(()=>{root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';});
+ fetch('catalogo-grazia.json?versao=20270101-1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('catálogo indisponível');return response.json()}).then(data=>{catalog=data;render();if(data.loja?.whatsapp){const number=String(data.loja.whatsapp).replace(/\D/g,'');document.getElementById('whatsapp').href='https://wa.me/'+number;}}).catch(()=>{root.innerHTML='<p class="empty">A coleção será atualizada em breve.</p>';});
 })();
 </script>
 </body>
