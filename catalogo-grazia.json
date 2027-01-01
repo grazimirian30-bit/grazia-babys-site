@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 12,
+      "nome": "vestido regata esportivos casuais de gola V para meninas, de cor sólida, tecidos, corte solto, e",
+      "preco": 54.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "14 anos",
+      "cor": "Rosa",
+      "descricao": "Poliéster",
+      "imagem_principal": "imagens/grazia/12-1798827444443-sgxnhm.jpg",
+      "imagens": [
+        "imagens/grazia/12-1798827444443-sgxnhm.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-12",
+      "promocao": 0
+    },
+    {
       "id": 11,
       "nome": "vestido regata esportivos casuais de gola V para meninas, de cor sólida, tecidos, corte solto,",
       "preco": 54.9,
