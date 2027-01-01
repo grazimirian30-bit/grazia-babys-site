@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 15,
+      "nome": "Conjuntos de Praia Femininos Primavera Verão Roupa Casual com Estampado e Detalhes, Bustier Slim Fit Camisola Halter Top",
+      "preco": null,
+      "preco_promocional": null,
+      "categoria": "Outros",
+      "tamanho": "G",
+      "cor": "Azul floral",
+      "descricao": "",
+      "imagem_principal": "imagens/grazia/15-1798828600373-0306oy.jpg",
+      "imagens": [
+        "imagens/grazia/15-1798828600373-0306oy.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-15",
+      "promocao": 0
+    },
+    {
       "id": 14,
       "nome": "Vestido de Mulher com Alças em Trapezoidal, Decote em V, Ombros Finos, Estilo A-Line Curto, Saia de Colete para Férias n",
       "preco": 54.9,
