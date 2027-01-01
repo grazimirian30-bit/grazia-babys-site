@@ -57,6 +57,26 @@
   ],
   "produtos": [
     {
+      "id": 9,
+      "nome": "Vestido tomara que caia suplex",
+      "preco": 39.9,
+      "preco_promocional": null,
+      "categoria": "Vestidos",
+      "tamanho": "G",
+      "cor": "Azul",
+      "descricao": "Suplex",
+      "imagem_principal": "imagens/grazia/9-1798826723485-lst1dm.jpg",
+      "imagens": [
+        "imagens/grazia/9-1798826723485-lst1dm.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-9",
+      "promocao": 0
+    },
+    {
       "id": 8,
       "nome": "Body Feminino Mula Manca em Suplex Um Ombro Só Forrado EM BREVE",
       "preco": 39.9,
