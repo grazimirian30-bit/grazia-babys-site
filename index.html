@@ -221,9 +221,9 @@ html,body,main{background:var(--gb-cream)!important;color:var(--gb-text)!importa
 <section id="inicio" class="gb-home-hero gb-home-cover gb-dual-brand-cover" aria-label="Escolha sua coleção">
   <a class="gb-dual-cover-babys" href="#produtos" aria-label="Entrar na Grazia Babys — moda infantil até 14 anos">
     <img class="gb-cover-image" src="Grazia%20Babys_%20Pequenos%20Encantos.png?v=20261213" alt="Crianças vestindo peças Grazia Babys">
-    <span class="gb-dual-cover-label"><strong>GRAZIA BABYS</strong><small>Moda infantil até 13 anos</small></span>
+    <span class="gb-dual-cover-label"><strong>GRAZIA BABYS</strong><small>Moda infantil até 11 anos</small></span>
   </a>
-  <a class="gb-dual-cover-adult" href="grazia.html" aria-label="Entrar na Grazia — moda 14+">
+  <a class="gb-dual-cover-adult" href="grazia.html" aria-label="Entrar na Grazia — moda 12+">
     <span class="gb-adult-wordmark">Grazia</span>
     <span class="gb-adult-age">16+</span>
     <span class="gb-adult-caption">Em breve</span>
@@ -279,7 +279,7 @@ function productCard(p,brand="Grazia Babys"){
   const imageInfo='';
   return '<article class="product-card'+(sold?' sold-out':'')+'"><div class="product-image">'+photo+imageInfo+'</div>'+thumbs+'<div class="product-body"><span class="product-category">'+esc(pieceType(p))+'</span><h3>'+esc(p.nome)+'</h3>'+priceHtml+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.composicao?'<p class="product-composition"><strong>Composição:</strong> '+esc(p.composicao)+'</p>':'')+(p.cor?'<div class="chips"><span>'+esc(p.cor)+'</span></div>':'')+'<div class="product-footer"><a class="wa-product'+(sold?' is-disabled':'')+'" data-name="'+esc(p.nome)+'" data-brand="'+esc(brand)+'" data-size="'+esc(p.tamanho||'A confirmar')+'" data-photo="'+esc(p.imagem_principal?new URL(img(p.imagem_principal),location.href).href:'')+'" href="#" target="_blank" rel="noopener">'+(sold?'Esgotado':'Consultar')+'</a></div></div></article>';
 }
-function isGraziaProduct(p){const size=String(p.tamanho||"").toLowerCase().trim();const category=String(p.categoria||"").toLowerCase();const name=String(p.nome||"").toLowerCase();if(category.includes("adult")||name.includes("adult"))return true;const m=size.match(/^(\d+)(?:\s*-\s*(\d+))?\s*(?:anos?)?$/);return (!!m&&(Number(m[1])>=14||Number(m[2]||m[1])>=14))||/^\d+\s*\+/.test(size)}
+function isGraziaProduct(p){const size=String(p.tamanho||"").toLowerCase().trim();const category=String(p.categoria||"").toLowerCase();const name=String(p.nome||"").toLowerCase();if(category.includes("adult")||name.includes("adult"))return true;const m=size.match(/^(\d+)(?:\s*-\s*(\d+))?\s*(?:anos?)?$/);return (!!m&&(Number(m[1])>=12||Number(m[2]||m[1])>=12))||/^\d+\s*\+/.test(size)}
 function renderGraziaCatalog(){const root=document.getElementById("graziaCatalog");if(!root)return;const items=all.filter(p=>!p.oculto&&isGraziaProduct(p));if(!items.length){root.innerHTML='<div class="gb-grazia-empty"><h3>A coleção está chegando.</h3><p>Em breve, novas peças estarão disponíveis por aqui.</p></div>';return}root.innerHTML='<div class="products-grid">'+items.map(p=>productCard(p,"Grazia")).join("")+'</div>';bindWhatsApp()}
 function renderCatalog(){
  const root=document.getElementById("catalogSections");
