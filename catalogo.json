@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 114,
+      "nome": "Blusa básica aplique urso",
+      "preco": 29.9,
+      "preco_promocional": null,
+      "categoria": "Blusas básicas",
+      "tamanho": "2 anos",
+      "cor": "Marfim",
+      "descricao": "Malhar Premium 100% algodão",
+      "imagem_principal": "imagens/produtos/114-1798854106468-kluzw1.jpg",
+      "imagens": [
+        "imagens/produtos/114-1798854106468-kluzw1.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-114",
+      "promocao": 0
+    },
+    {
       "id": 113,
       "nome": "Blusa básica com aplique de urso",
       "preco": 34.9,
