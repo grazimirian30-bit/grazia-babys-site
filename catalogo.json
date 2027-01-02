@@ -87,6 +87,26 @@
   ],
   "produtos": [
     {
+      "id": 113,
+      "nome": "Blusa básica com aplique de urso",
+      "preco": 34.9,
+      "preco_promocional": null,
+      "categoria": "Blusas básicas",
+      "tamanho": "4 anos",
+      "cor": "Preto",
+      "descricao": "Malha Premium 100% algodão",
+      "imagem_principal": "imagens/produtos/113-1798854023822-php9y4.jpg",
+      "imagens": [
+        "imagens/produtos/113-1798854023822-php9y4.jpg"
+      ],
+      "esgotado": false,
+      "oculto": false,
+      "destaque": 0,
+      "estoque": 1,
+      "slug": "peca-113",
+      "promocao": 0
+    },
+    {
       "id": 112,
       "nome": "Vestido Casual Rosa Floral para Bebé, Verão, Respirável, Infantil, Doce Laço, Roupa de Criança, Festa, Decote Quadrado,",
       "preco": 64.9,
